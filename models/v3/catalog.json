@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795926535195,
+  "generatedAt": 1795940897372,
   "models": [
     {
       "id": "abliterated-model",
@@ -9298,11 +9298,11 @@
       "maxTokens": 235929,
       "name": "Gemma 4 26B A4B IT",
       "pricing": {
-        "cacheRead": 0.022,
+        "cacheRead": 0.024,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.044,
-        "output": 0.157,
+        "input": 0.048,
+        "output": 0.173,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -10724,7 +10724,7 @@
       "input": [
         "text"
       ],
-      "maxTokens": 98304,
+      "maxTokens": 131072,
       "name": "Kimi K2 0711",
       "pricing": {
         "cacheRead": 0,
@@ -36979,6 +36979,18 @@
       "output": 15,
       "source": "modelsDev"
     },
+    "chutes/dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE": {
+      "cacheRead": 0.024999999999999994,
+      "input": 0.25,
+      "output": 1.07,
+      "source": "chutes"
+    },
+    "chutes/orcarouter/Qwen3.8-27B-Uncensored-TEE": {
+      "cacheRead": 0.003899999999999999,
+      "input": 0.039,
+      "output": 1.25,
+      "source": "chutes"
+    },
     "deepinfra/allenai/Olmo-3.1-32B-Instruct": {
       "input": 0.2,
       "output": 0.6,
@@ -38401,9 +38413,9 @@
       "source": "modelsDev"
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.03825,
-      "input": 0.0425,
-      "output": 0.0625,
+      "cacheRead": 0.035,
+      "input": 0.038,
+      "output": 0.057,
       "source": "modelsDev"
     },
     "kilocode/rekaai/reka-flash-3": {
@@ -39059,15 +39071,15 @@
       "source": "openCode"
     },
     "opencode/gemini-4-argon": {
-      "cacheRead": 0.1,
-      "input": 2,
-      "output": 10,
+      "cacheRead": 0.2,
+      "input": 4,
+      "output": 20,
       "source": "openCode"
     },
     "opencode/gemini-4-carbon": {
-      "cacheRead": 0.1,
-      "input": 2,
-      "output": 10,
+      "cacheRead": 0.2,
+      "input": 4,
+      "output": 20,
       "source": "openCode"
     },
     "opencode/gemini-4-hydrogen": {
@@ -43548,9 +43560,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.08499999999999999,
-      "output": 0.125,
+      "cacheRead": 0.063,
+      "input": 0.071,
+      "output": 0.10400000000000001,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -45926,7 +45938,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "f10c999a426c72b77b31088592892b402277c595",
+  "sourceCommit": "5b7efcd4c02e9af90457a19b24f893998c3d05d9",
   "upstreamPricing": {
     "abliteration/abliterated-model": {
       "cacheRead": 0.09999999999999999,
@@ -68799,8 +68811,8 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Flash": {
-      "input": 0.09,
-      "output": 0.18,
+      "input": 0.07,
+      "output": 0.14,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Flash-0731": {
@@ -68854,8 +68866,8 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-3-4b-it": {
-      "input": 0.05,
-      "output": 0.1,
+      "input": 0.04,
+      "output": 0.05,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
@@ -68864,8 +68876,8 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
-      "input": 0.1,
-      "output": 0.34,
+      "input": 0.154,
+      "output": 0.258,
       "source": "modelsDev"
     },
     "huggingface/Gryphe/MythoMax-L2-13b": {
@@ -69024,8 +69036,8 @@
       "source": "modelsDev"
     },
     "huggingface/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
-      "input": 0.07,
-      "output": 0.37,
+      "input": 0.1,
+      "output": 0.4,
       "source": "modelsDev"
     },
     "huggingface/openai/gpt-oss-120b": {
@@ -69155,8 +69167,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-35B-A3B": {
-      "input": 0.1,
-      "output": 0.89,
+      "input": 0.115,
+      "output": 0.861,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.8-2.4T-A95B": {
@@ -76491,9 +76503,9 @@
       "source": "modelsDev"
     },
     "opencode-go/gemini-4-argon": {
-      "cacheRead": 0.1,
-      "input": 2,
-      "output": 10,
+      "cacheRead": 0.2,
+      "input": 4,
+      "output": 20,
       "source": "modelsDev"
     },
     "opencode-go/gemini-4-argon-contributor": {
@@ -80502,9 +80514,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.08499999999999999,
-      "output": 0.125,
+      "cacheRead": 0.063,
+      "input": 0.071,
+      "output": 0.10400000000000001,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
