@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795913287287,
+  "generatedAt": 1795926535195,
   "models": [
     {
       "id": "abliterated-model",
@@ -3063,6 +3063,48 @@
         "currency": "USD",
         "input": 0.030000000000000002,
         "output": 0.13999999999999999,
+        "source": "deepinfra",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "Qwen/Qwen2.5-72B-Instruct",
+      "provider": "deepinfra",
+      "contextWindow": 32768,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 8192,
+      "name": "Qwen2.5 72B Instruct",
+      "pricing": {
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.36,
+        "output": 0.4,
+        "source": "deepinfra",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": false
+    },
+    {
+      "id": "Qwen/Qwen3-14B",
+      "provider": "deepinfra",
+      "contextWindow": 40960,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 32768,
+      "name": "Qwen3 14B",
+      "pricing": {
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.12000000000000001,
+        "output": 0.24000000000000002,
         "source": "deepinfra",
         "status": "known",
         "unit": "million_tokens"
@@ -8897,11 +8939,11 @@
       "maxTokens": 235929,
       "name": "Gemma 4 26B A4B IT",
       "pricing": {
-        "cacheRead": 0.025,
+        "cacheRead": 0.022,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.05,
-        "output": 0.18,
+        "input": 0.044,
+        "output": 0.157,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -10665,7 +10707,7 @@
       "input": [
         "text"
       ],
-      "maxTokens": 16384,
+      "maxTokens": 235929,
       "name": "Nemotron 3 Ultra 550B A55B",
       "pricing": {
         "cacheRead": 0.1,
@@ -12602,7 +12644,7 @@
       "input": [
         "text"
       ],
-      "maxTokens": 117964,
+      "maxTokens": 65536,
       "name": "GPT OSS 20B",
       "pricing": {
         "cacheRead": 0.0085,
@@ -36312,11 +36354,6 @@
       "output": 0.055,
       "source": "deepinfra"
     },
-    "deepinfra/Qwen/Qwen2.5-72B-Instruct": {
-      "input": 0.36,
-      "output": 0.4,
-      "source": "deepinfra"
-    },
     "deepinfra/Qwen/Qwen2.5-7B-Instruct": {
       "input": 0.04,
       "output": 0.1,
@@ -36335,11 +36372,6 @@
     "deepinfra/Qwen/Qwen2.5-VL-32B-Instruct": {
       "input": 0.2,
       "output": 0.6,
-      "source": "deepinfra"
-    },
-    "deepinfra/Qwen/Qwen3-14B": {
-      "input": 0.12000000000000001,
-      "output": 0.24000000000000002,
       "source": "deepinfra"
     },
     "deepinfra/Qwen/Qwen3-235B-A22B": {
@@ -40067,9 +40099,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/mistralai/codestral-2508": {
@@ -40219,11 +40251,6 @@
       "output": 2.5,
       "source": "openRouter"
     },
-    "openrouter/moonshotai/kimi-k2": {
-      "input": 0.5700000000000001,
-      "output": 2.3,
-      "source": "openRouter"
-    },
     "openrouter/moonshotai/kimi-k2-0905": {
       "input": 0.6,
       "output": 2.5,
@@ -40343,8 +40370,8 @@
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
-      "cacheRead": 0.04,
-      "input": 0.07,
+      "cacheRead": 0.01,
+      "input": 0.049999999999999996,
       "output": 0.19999999999999998,
       "source": "openRouter"
     },
@@ -42241,9 +42268,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.06899999999999999,
-      "input": 0.077,
-      "output": 0.113,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -44607,7 +44634,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "935d6230719eb7ec8656c89e49fb38c617889493",
+  "sourceCommit": "f10c999a426c72b77b31088592892b402277c595",
   "upstreamPricing": {
     "abliteration/abliterated-model": {
       "cacheRead": 0.09999999999999999,
@@ -60631,6 +60658,7 @@
     "deepinfra/Qwen/Qwen2.5-72B-Instruct": {
       "input": 0.36,
       "output": 0.39999999999999997,
+      "passthroughOnly": true,
       "source": "liteLLM"
     },
     "deepinfra/Qwen/Qwen2.5-7B-Instruct": {
@@ -60646,6 +60674,7 @@
     "deepinfra/Qwen/Qwen3-14B": {
       "input": 0.12,
       "output": 0.24,
+      "passthroughOnly": true,
       "source": "liteLLM"
     },
     "deepinfra/Qwen/Qwen3-235B-A22B": {
@@ -67461,6 +67490,11 @@
       "output": 0.89,
       "source": "modelsDev"
     },
+    "huggingface/deepseek-ai/DeepSeek-V3-0324": {
+      "input": 1,
+      "output": 2.625,
+      "source": "modelsDev"
+    },
     "huggingface/deepseek-ai/DeepSeek-V3.1": {
       "input": 0.25,
       "output": 0.95,
@@ -67473,8 +67507,8 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Flash": {
-      "input": 0.07,
-      "output": 0.14,
+      "input": 0.09,
+      "output": 0.18,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Flash-0731": {
@@ -67528,8 +67562,8 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-3-4b-it": {
-      "input": 0.04,
-      "output": 0.05,
+      "input": 0.05,
+      "output": 0.1,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
@@ -67538,8 +67572,8 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
-      "input": 0.142,
-      "output": 0.238,
+      "input": 0.1,
+      "output": 0.34,
       "source": "modelsDev"
     },
     "huggingface/Gryphe/MythoMax-L2-13b": {
@@ -67565,6 +67599,11 @@
     "huggingface/inclusionAI/LingSante-3.1-air-VL": {
       "input": 0.06,
       "output": 0.18,
+      "source": "modelsDev"
+    },
+    "huggingface/LiquidAI/LFM2.5-24B-A2B": {
+      "input": 0.05,
+      "output": 0.7,
       "source": "modelsDev"
     },
     "huggingface/meta-llama/Llama-3.1-70B-Instruct": {
@@ -67693,8 +67732,8 @@
       "source": "modelsDev"
     },
     "huggingface/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
-      "input": 0.1,
-      "output": 0.4,
+      "input": 0.07,
+      "output": 0.37,
       "source": "modelsDev"
     },
     "huggingface/openai/gpt-oss-120b": {
@@ -67726,6 +67765,11 @@
     "huggingface/Qwen/Qwen2.5-VL-72B-Instruct": {
       "input": 0.8,
       "output": 1,
+      "source": "modelsDev"
+    },
+    "huggingface/Qwen/Qwen3-14B": {
+      "input": 0.1,
+      "output": 0.22,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-235B-A22B-Instruct-2507": {
@@ -67886,6 +67930,11 @@
     "huggingface/thinkingmachines/Inkling-Small": {
       "input": 0.45,
       "output": 1.2,
+      "source": "modelsDev"
+    },
+    "huggingface/tngtech/DeepSeek-TNG-R1T2-Chimera": {
+      "input": 1,
+      "output": 2.625,
       "source": "modelsDev"
     },
     "huggingface/Undi95/ReMM-SLERP-L2-13B": {
@@ -76964,9 +77013,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/mistralai/codestral-2508": {
@@ -77116,11 +77165,6 @@
       "output": 2.5,
       "source": "openRouter"
     },
-    "openrouter/moonshotai/kimi-k2": {
-      "input": 0.5700000000000001,
-      "output": 2.3,
-      "source": "openRouter"
-    },
     "openrouter/moonshotai/kimi-k2-0905": {
       "input": 0.6,
       "output": 2.5,
@@ -77240,8 +77284,8 @@
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
-      "cacheRead": 0.04,
-      "input": 0.07,
+      "cacheRead": 0.01,
+      "input": 0.049999999999999996,
       "output": 0.19999999999999998,
       "source": "openRouter"
     },
@@ -79166,9 +79210,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.06899999999999999,
-      "input": 0.077,
-      "output": 0.113,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -82852,6 +82896,34 @@
         }
       ]
     },
+    "requesty/claude-haiku-5-5@apac": {
+      "cacheRead": 0.011,
+      "cacheWrite": 0.1375,
+      "input": 0.11,
+      "output": 0.55,
+      "source": "modelsDev",
+      "tieredPricing": [
+        {
+          "cacheRead": 0.011,
+          "cacheWrite": 0.1375,
+          "input": 0.11,
+          "output": 0.55,
+          "range": [
+            0,
+            100000
+          ]
+        },
+        {
+          "cacheRead": 0.055,
+          "cacheWrite": 0.6875,
+          "input": 0.55,
+          "output": 2.75,
+          "range": [
+            100000
+          ]
+        }
+      ]
+    },
     "requesty/claude-haiku-5-5@eu": {
       "cacheRead": 0.02,
       "cacheWrite": 0.14,
@@ -82964,6 +83036,13 @@
       "output": 25,
       "source": "modelsDev"
     },
+    "requesty/claude-opus-4-8@apac": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5,
+      "source": "modelsDev"
+    },
     "requesty/claude-opus-4-8@eu": {
       "cacheRead": 0.55,
       "cacheWrite": 6.875,
@@ -82985,6 +83064,13 @@
       "output": 20,
       "source": "modelsDev"
     },
+    "requesty/claude-opus-5-5@apac": {
+      "cacheRead": 0.22,
+      "cacheWrite": 5.5,
+      "input": 4.4,
+      "output": 22,
+      "source": "modelsDev"
+    },
     "requesty/claude-opus-5-5@eu": {
       "cacheRead": 0.22,
       "cacheWrite": 5.5,
@@ -82997,6 +83083,13 @@
       "cacheWrite": 5.5,
       "input": 4.4,
       "output": 22,
+      "source": "modelsDev"
+    },
+    "requesty/claude-opus-5@apac": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5,
       "source": "modelsDev"
     },
     "requesty/claude-opus-5@eu": {
@@ -83042,14 +83135,14 @@
       ]
     },
     "requesty/claude-sonnet-4-5@eu": {
-      "cacheRead": 0.3,
+      "cacheRead": 0.33,
       "cacheWrite": 4.125,
       "input": 3.3,
       "output": 16.5,
       "source": "modelsDev",
       "tieredPricing": [
         {
-          "cacheRead": 0.3,
+          "cacheRead": 0.33,
           "cacheWrite": 4.125,
           "input": 3.3,
           "output": 16.5,
@@ -83070,14 +83163,14 @@
       ]
     },
     "requesty/claude-sonnet-4-5@us": {
-      "cacheRead": 0.3,
+      "cacheRead": 0.33,
       "cacheWrite": 4.125,
       "input": 3.3,
       "output": 16.5,
       "source": "modelsDev",
       "tieredPricing": [
         {
-          "cacheRead": 0.3,
+          "cacheRead": 0.33,
           "cacheWrite": 4.125,
           "input": 3.3,
           "output": 16.5,
@@ -83105,14 +83198,14 @@
       "source": "modelsDev"
     },
     "requesty/claude-sonnet-4-6@eu": {
-      "cacheRead": 0.3,
+      "cacheRead": 0.33,
       "cacheWrite": 4.125,
       "input": 3.3,
       "output": 16.5,
       "source": "modelsDev"
     },
     "requesty/claude-sonnet-4-6@us": {
-      "cacheRead": 0.3,
+      "cacheRead": 0.33,
       "cacheWrite": 4.125,
       "input": 3.3,
       "output": 16.5,
@@ -83133,6 +83226,13 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
+    "requesty/claude-sonnet-5-5@apac": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11,
+      "source": "modelsDev"
+    },
     "requesty/claude-sonnet-5-5@eu": {
       "cacheRead": 0.11,
       "cacheWrite": 2.75,
@@ -83142,6 +83242,13 @@
     },
     "requesty/claude-sonnet-5-5@us": {
       "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11,
+      "source": "modelsDev"
+    },
+    "requesty/claude-sonnet-5@apac": {
+      "cacheRead": 0.22,
       "cacheWrite": 2.75,
       "input": 2.2,
       "output": 11,
@@ -83316,8 +83423,9 @@
       "source": "modelsDev"
     },
     "requesty/gemini-3.1-flash-image": {
+      "cacheRead": 0.05,
       "input": 0.5,
-      "output": 2,
+      "output": 3,
       "source": "modelsDev"
     },
     "requesty/gemini-3.1-flash-lite": {
@@ -83523,10 +83631,22 @@
       "output": 0.6,
       "source": "modelsDev"
     },
+    "requesty/glm-5.3-flash@apac": {
+      "cacheRead": 0.03,
+      "input": 0.15,
+      "output": 0.5,
+      "source": "modelsDev"
+    },
     "requesty/glm-5.3-flash@eu": {
       "cacheRead": 0.07,
       "input": 0.2,
       "output": 0.6,
+      "source": "modelsDev"
+    },
+    "requesty/glm-5.3@apac": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
       "source": "modelsDev"
     },
     "requesty/glm-5.3@eu": {
@@ -83841,6 +83961,34 @@
           "cacheWrite": 10,
           "input": 8,
           "output": 30,
+          "range": [
+            272000
+          ]
+        }
+      ]
+    },
+    "requesty/gpt-5.6-sol@apac": {
+      "cacheRead": 0.44,
+      "cacheWrite": 5.5,
+      "input": 4.4,
+      "output": 22,
+      "source": "modelsDev",
+      "tieredPricing": [
+        {
+          "cacheRead": 0.44,
+          "cacheWrite": 5.5,
+          "input": 4.4,
+          "output": 22,
+          "range": [
+            0,
+            272000
+          ]
+        },
+        {
+          "cacheRead": 0.88,
+          "cacheWrite": 11,
+          "input": 8.8,
+          "output": 33,
           "range": [
             272000
           ]
@@ -84712,6 +84860,12 @@
       "output": 4,
       "source": "modelsDev"
     },
+    "requesty/kimi-k2.6@eu": {
+      "cacheRead": 0.2,
+      "input": 0.8,
+      "output": 3.5,
+      "source": "modelsDev"
+    },
     "requesty/kimi-k2.7-code": {
       "cacheRead": 0.19,
       "input": 0.95,
@@ -84757,6 +84911,12 @@
       "output": 10,
       "source": "modelsDev"
     },
+    "requesty/kimi-k3@apac": {
+      "cacheRead": 0.3,
+      "input": 3,
+      "output": 15,
+      "source": "modelsDev"
+    },
     "requesty/kimi-k3@eu": {
       "cacheRead": 0.75,
       "input": 3,
@@ -84783,7 +84943,7 @@
       "source": "modelsDev"
     },
     "requesty/mimo-v2.6-flash": {
-      "cacheRead": 0.0027,
+      "cacheRead": 0.0028,
       "input": 0.14,
       "output": 0.28,
       "source": "modelsDev"
@@ -84906,12 +85066,6 @@
       "output": 2.5,
       "source": "modelsDev"
     },
-    "requesty/o4-mini@eu": {
-      "cacheRead": 0.3025,
-      "input": 1.21,
-      "output": 4.84,
-      "source": "modelsDev"
-    },
     "requesty/qwen3.5-27b": {
       "input": 0.26,
       "output": 2.6,
@@ -84996,22 +85150,10 @@
       "output": 4.5,
       "source": "modelsDev"
     },
-    "requesty/seed-1.8": {
-      "cacheRead": 0.05,
-      "input": 0.25,
-      "output": 2,
-      "source": "modelsDev"
-    },
     "requesty/seed-2.0-code": {
       "cacheRead": 0.1,
       "input": 0.5,
       "output": 3,
-      "source": "modelsDev"
-    },
-    "requesty/seed-2.0-mini": {
-      "cacheRead": 0.02,
-      "input": 0.1,
-      "output": 0.4,
       "source": "modelsDev"
     },
     "requesty/seed-2.0-pro": {
