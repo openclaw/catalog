@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796013114313,
+  "generatedAt": 1796027584916,
   "models": [
     {
       "id": "abliterated-model",
@@ -8623,7 +8623,7 @@
         "cacheRead": 0.2,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.881228,
+        "input": 0.888188,
         "output": 1.5069,
         "source": "modelsDev",
         "status": "known",
@@ -9298,11 +9298,11 @@
       "maxTokens": 235929,
       "name": "Gemma 4 26B A4B IT",
       "pricing": {
-        "cacheRead": 0.0125,
+        "cacheRead": 0.024,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.04704,
-        "output": 0.16954,
+        "input": 0.047,
+        "output": 0.17,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -9477,7 +9477,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "kilocode no longer lists this model in its public model inventory."
     },
     {
       "id": "inclusionai/ling-3.1-flash",
@@ -17754,7 +17756,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "novita no longer lists this model in its public model inventory."
     },
     {
       "id": "moonshotai/kimi-k2.6",
@@ -21368,7 +21372,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "opencode-go no longer lists this model in its public model inventory."
     },
     {
       "id": "kimi-k3",
@@ -38360,11 +38366,6 @@
       "output": 3,
       "source": "modelsDev"
     },
-    "kilocode/nvidia/nemotron-3.5-content-safety": {
-      "input": 0.2,
-      "output": 0.2,
-      "source": "modelsDev"
-    },
     "kilocode/openai/gpt-5-image": {
       "cacheRead": 1.25,
       "input": 10,
@@ -38427,8 +38428,8 @@
     },
     "kilocode/qwen/qwen3.5-9b": {
       "cacheRead": 0.033,
-      "input": 0.036,
-      "output": 0.053,
+      "input": 0.037,
+      "output": 0.054,
       "source": "modelsDev"
     },
     "kilocode/rekaai/reka-flash-3": {
@@ -40772,9 +40773,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -41182,9 +41183,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.0375,
-      "input": 0.0675,
-      "output": 0.22499999999999998,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.09,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
@@ -41214,12 +41215,6 @@
       "cacheRead": 0.012,
       "input": 0.06,
       "output": 0.18,
-      "source": "openRouter"
-    },
-    "openrouter/inclusionai/ling-3.0-tiny": {
-      "cacheRead": 0.003,
-      "input": 0.015,
-      "output": 0.045,
       "source": "openRouter"
     },
     "openrouter/inclusionai/ling-3.1-flash": {
@@ -43568,9 +43563,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.07600000000000001,
-      "input": 0.08499999999999999,
-      "output": 0.124,
+      "cacheRead": 0.06599999999999999,
+      "input": 0.074,
+      "output": 0.108,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -44423,12 +44418,6 @@
       "output": 6.8,
       "source": "openRouter"
     },
-    "openrouter/z-ai/glm-5.2:batch": {
-      "cacheRead": 0.109,
-      "input": 0.322,
-      "output": 0.989,
-      "source": "openRouter"
-    },
     "openrouter/z-ai/glm-5.3": {
       "cacheRead": 0.0689,
       "input": 0.0699,
@@ -44436,9 +44425,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash": {
-      "cacheRead": 0.02,
-      "input": 0.105,
-      "output": 0.33999999999999997,
+      "cacheRead": 0.03,
+      "input": 0.0356,
+      "output": 0.08149999999999999,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
@@ -45936,7 +45925,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "bc99f9597b9615292b0657e80dcf7331df777e20",
+  "sourceCommit": "384c03fb3e5bf87b1da5b3da0807cb61c502d224",
   "upstreamPricing": {
     "abliteration/abliterated-model": {
       "cacheRead": 0.09999999999999999,
@@ -68824,7 +68813,7 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "input": 0.881228,
+      "input": 0.888188,
       "output": 1.5069,
       "source": "modelsDev"
     },
@@ -68864,8 +68853,8 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-3-4b-it": {
-      "input": 0.05,
-      "output": 0.1,
+      "input": 0.04,
+      "output": 0.05,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
@@ -68874,8 +68863,8 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
-      "input": 0.133,
-      "output": 0.223,
+      "input": 0.34,
+      "output": 0.1,
       "source": "modelsDev"
     },
     "huggingface/Gryphe/MythoMax-L2-13b": {
@@ -68885,7 +68874,7 @@
     },
     "huggingface/ibm-granite/granite-4.2-8b": {
       "input": 0.06,
-      "output": 0.15,
+      "output": 0.25,
       "source": "modelsDev"
     },
     "huggingface/inclusionAI/Ling-3.0-flash": {
@@ -68924,8 +68913,8 @@
       "source": "modelsDev"
     },
     "huggingface/meta-llama/Llama-3.3-70B-Instruct": {
-      "input": 0.22,
-      "output": 0.5,
+      "input": 0.1,
+      "output": 0.32,
       "source": "modelsDev"
     },
     "huggingface/meta-llama/Llama-4-Maverick-17B-128E-Instruct": {
@@ -69170,8 +69159,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-35B-A3B": {
-      "input": 0.108,
-      "output": 0.809,
+      "input": 0.114,
+      "output": 0.857,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.8-2.4T-A95B": {
@@ -77664,9 +77653,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -78083,9 +78072,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.0375,
-      "input": 0.0675,
-      "output": 0.22499999999999998,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.09,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
@@ -78120,12 +78109,6 @@
       "cacheRead": 0.012,
       "input": 0.06,
       "output": 0.18,
-      "source": "openRouter"
-    },
-    "openrouter/inclusionai/ling-3.0-tiny": {
-      "cacheRead": 0.003,
-      "input": 0.015,
-      "output": 0.045,
       "source": "openRouter"
     },
     "openrouter/inclusionai/ling-3.1-flash": {
@@ -80512,9 +80495,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.07600000000000001,
-      "input": 0.08499999999999999,
-      "output": 0.124,
+      "cacheRead": 0.06599999999999999,
+      "input": 0.074,
+      "output": 0.108,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -81387,12 +81370,6 @@
       "output": 6.8,
       "source": "openRouter"
     },
-    "openrouter/z-ai/glm-5.2:batch": {
-      "cacheRead": 0.109,
-      "input": 0.322,
-      "output": 0.989,
-      "source": "openRouter"
-    },
     "openrouter/z-ai/glm-5.3": {
       "cacheRead": 0.0689,
       "input": 0.0699,
@@ -81400,9 +81377,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash": {
-      "cacheRead": 0.02,
-      "input": 0.105,
-      "output": 0.33999999999999997,
+      "cacheRead": 0.03,
+      "input": 0.0356,
+      "output": 0.08149999999999999,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
