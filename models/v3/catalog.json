@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796027584916,
+  "generatedAt": 1796041962431,
   "models": [
     {
       "id": "abliterated-model",
@@ -6632,13 +6632,15 @@
     {
       "id": "gemini-4-carbon",
       "provider": "google",
+      "compat": {
+        "codeMode": "preferred"
+      },
       "contextWindow": 1048576,
       "input": [
         "text",
-        "image",
-        "document"
+        "image"
       ],
-      "maxTokens": 32768,
+      "maxTokens": 65536,
       "name": "Gemini 4 Carbon",
       "pricing": {
         "cacheRead": 0.1,
@@ -6650,7 +6652,11 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "minimal": null,
+        "xhigh": null
+      }
     },
     {
       "id": "gemini-4-hydrogen",
@@ -6683,11 +6689,13 @@
     {
       "id": "gemini-4-neon",
       "provider": "google",
+      "compat": {
+        "codeMode": "preferred"
+      },
       "contextWindow": 1048576,
       "input": [
         "text",
-        "image",
-        "document"
+        "image"
       ],
       "maxTokens": 65536,
       "name": "Gemini 4 Neon",
@@ -6701,7 +6709,10 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "minimal": null
+      }
     },
     {
       "id": "gemini-decision-1",
@@ -6792,11 +6803,13 @@
     {
       "id": "gemini-flash-lite-latest",
       "provider": "google",
+      "compat": {
+        "codeMode": "preferred"
+      },
       "contextWindow": 1048576,
       "input": [
         "text",
-        "image",
-        "document"
+        "image"
       ],
       "maxTokens": 65536,
       "name": "Gemini Flash-Lite Latest",
@@ -6810,7 +6823,10 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "xhigh": null
+      }
     },
     {
       "id": "gemini-pro-latest",
@@ -40773,9 +40789,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.006,
-      "input": 0.3,
-      "output": 1.2,
+      "cacheRead": 0.003,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -43563,9 +43579,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.06599999999999999,
-      "input": 0.074,
-      "output": 0.108,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -45925,7 +45941,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "384c03fb3e5bf87b1da5b3da0807cb61c502d224",
+  "sourceCommit": "f097c4e57f0354dd4925f16ceb7839c452237241",
   "upstreamPricing": {
     "abliteration/abliterated-model": {
       "cacheRead": 0.09999999999999999,
@@ -63374,6 +63390,12 @@
       "output": 4.05,
       "source": "liteLLM"
     },
+    "fireworks_ai/accounts/fireworks/models/inkling-2-mini": {
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.5,
+      "source": "liteLLM"
+    },
     "fireworks_ai/accounts/fireworks/models/inkling-2-small": {
       "cacheRead": 0.03,
       "input": 0.3,
@@ -77653,9 +77675,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.006,
-      "input": 0.3,
-      "output": 1.2,
+      "cacheRead": 0.003,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -80495,9 +80517,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.06599999999999999,
-      "input": 0.074,
-      "output": 0.108,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
