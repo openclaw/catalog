@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796056161387,
+  "generatedAt": 1796070395719,
   "models": [
     {
       "id": "abliterated-model",
@@ -1414,6 +1414,70 @@
       "reasoning": true
     },
     {
+      "id": "coder3101/gemma-4-31B-it-heretic-TEE",
+      "provider": "chutes",
+      "contextWindow": 131072,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Gemma 4 31B IT Heretic TEE",
+      "pricing": {
+        "cacheRead": 0.011999999999999997,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.12,
+        "output": 0.37,
+        "source": "chutes",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
+      "provider": "chutes",
+      "contextWindow": 1048576,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 393216,
+      "name": "DeepSeek V4.1 Flash 1017 UNCENSORED TEE",
+      "pricing": {
+        "cacheRead": 0.024999999999999994,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.25,
+        "output": 1.07,
+        "source": "chutes",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
+      "provider": "chutes",
+      "contextWindow": 1048576,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 131072,
+      "name": "GLM 5.3 Flash UNCENSORED TEE",
+      "pricing": {
+        "cacheRead": 0.011999999999999997,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.12,
+        "output": 0.45,
+        "source": "chutes",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "deepseek-ai/DeepSeek-V3.2-TEE",
       "provider": "chutes",
       "contextWindow": 131072,
@@ -1580,6 +1644,50 @@
         "currency": "USD",
         "input": 1.85,
         "output": 9.5,
+        "source": "chutes",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "OpenUncensored/Inkling-2-Mini-Uncensored-TEE",
+      "provider": "chutes",
+      "contextWindow": 262144,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Inkling 2 Mini Uncensored TEE",
+      "pricing": {
+        "cacheRead": 0.009999999999999998,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.1,
+        "output": 0.4,
+        "source": "chutes",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE",
+      "provider": "chutes",
+      "contextWindow": 262144,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Qwen3.8 27B Uncensored TEE",
+      "pricing": {
+        "cacheRead": 0.003899999999999999,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.039,
+        "output": 1.25,
         "source": "chutes",
         "status": "known",
         "unit": "million_tokens"
@@ -13098,7 +13206,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "kilocode no longer lists this model in its public model inventory."
     },
     {
       "id": "qwen/qwen-plus",
@@ -15753,28 +15863,6 @@
       }
     },
     {
-      "id": "codestral-2508",
-      "provider": "mistral",
-      "contextWindow": 256000,
-      "input": [
-        "text",
-        "document"
-      ],
-      "maxTokens": 8192,
-      "name": "Codestral 25.08",
-      "pricing": {
-        "cacheRead": 0.03,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.3,
-        "output": 0.9,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": false
-    },
-    {
       "id": "codestral-latest",
       "provider": "mistral",
       "contextWindow": 128000,
@@ -15792,8 +15880,7 @@
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
-      },
-      "reasoning": false
+      }
     },
     {
       "id": "deepseek-v4-1-flash-1017",
@@ -22060,6 +22147,28 @@
       }
     },
     {
+      "id": "step-5",
+      "provider": "stepfun",
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Step 5",
+      "pricing": {
+        "cacheRead": 0.1,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1,
+        "output": 2.7,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "step-5-preview",
       "provider": "stepfun",
       "contextWindow": 1024000,
@@ -22153,6 +22262,21 @@
         "off": "low",
         "xhigh": "high"
       }
+    },
+    {
+      "id": "step-5",
+      "provider": "stepfun-plan",
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Step 5",
+      "pricing": {
+        "status": "unknown"
+      },
+      "reasoning": true
     },
     {
       "id": "step-5-preview",
@@ -23052,27 +23176,6 @@
       "name": "Hy3 (TokenPlan)",
       "pricing": {
         "status": "unknown"
-      },
-      "reasoning": true
-    },
-    {
-      "id": "hy3-202608",
-      "provider": "tencent-tokenplan",
-      "contextWindow": 256000,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 128000,
-      "name": "Hy3 (202608)",
-      "pricing": {
-        "cacheRead": 0.037429,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.149716,
-        "output": 0.598865,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
       },
       "reasoning": true
     },
@@ -27381,7 +27484,7 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": false
     },
     {
       "id": "alibaba/qwen3-coder-next",
@@ -27402,7 +27505,7 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": false
     },
     {
       "id": "alibaba/qwen3-next-80b-a3b-instruct",
@@ -27895,6 +27998,29 @@
         "currency": "USD",
         "input": 1.5,
         "output": 4.5,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "amazon/nova-2-lite",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 65535,
+      "name": "Nova 2 Lite",
+      "pricing": {
+        "cacheRead": 0.0825,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.33,
+        "output": 2.75,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -28574,6 +28700,27 @@
         "unit": "million_tokens"
       },
       "reasoning": true
+    },
+    {
+      "id": "deepseek/deepseek-v3.2",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 128000,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 8000,
+      "name": "DeepSeek V3.2",
+      "pricing": {
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.62,
+        "output": 1.85,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": false
     },
     {
       "id": "deepseek/deepseek-v3.2-thinking",
@@ -29309,7 +29456,7 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": false
+      "reasoning": true
     },
     {
       "id": "humansand/ampersand-v0.1",
@@ -29453,6 +29600,29 @@
         "currency": "USD",
         "input": 0.3,
         "output": 0.9,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "interfaze/interfaze-beta",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 32000,
+      "name": "Interfaze Beta",
+      "pricing": {
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1.5,
+        "output": 3.5,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -29965,6 +30135,29 @@
       "reasoning": false
     },
     {
+      "id": "mistral/ministral-14b",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 262144,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 256000,
+      "name": "Ministral 14B",
+      "pricing": {
+        "cacheRead": 0.02,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.2,
+        "output": 0.2,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": false
+    },
+    {
       "id": "mistral/ministral-3b",
       "provider": "vercel-ai-gateway",
       "contextWindow": 131072,
@@ -30002,6 +30195,28 @@
         "currency": "USD",
         "input": 0.15,
         "output": 0.15,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": false
+    },
+    {
+      "id": "mistral/mistral-large-3",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 262144,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 256000,
+      "name": "Mistral Large 3",
+      "pricing": {
+        "cacheRead": 0.05,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.5,
+        "output": 1.5,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -30311,6 +30526,27 @@
         "currency": "USD",
         "input": 4,
         "output": 20,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 256000,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 32000,
+      "name": "NVIDIA Nemotron 3 Super 120B A12B",
+      "pricing": {
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.15,
+        "output": 0.65,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -32520,7 +32756,7 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": false
+      "reasoning": true
     },
     {
       "id": "quiverai/arrow-2",
@@ -33207,6 +33443,50 @@
         "currency": "USD",
         "input": 0.2,
         "output": 1.15,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "stepfun/step-5",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 64000,
+      "name": "Step 5",
+      "pricing": {
+        "cacheRead": 0.1,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1,
+        "output": 2.7,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "stepfun/step-5-preview",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Step 5 Preview",
+      "pricing": {
+        "cacheRead": 0.1,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1,
+        "output": 2.7,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -35686,36 +35966,6 @@
       "input": 3,
       "output": 15,
       "source": "modelsDev"
-    },
-    "chutes/coder3101/gemma-4-31B-it-heretic-TEE": {
-      "cacheRead": 0.011999999999999997,
-      "input": 0.12,
-      "output": 0.37,
-      "source": "chutes"
-    },
-    "chutes/dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE": {
-      "cacheRead": 0.024999999999999994,
-      "input": 0.25,
-      "output": 1.07,
-      "source": "chutes"
-    },
-    "chutes/dealignai/GLM-5.3-Flash-UNCENSORED-TEE": {
-      "cacheRead": 0.011999999999999997,
-      "input": 0.12,
-      "output": 0.45,
-      "source": "chutes"
-    },
-    "chutes/OpenUncensored/Inkling-2-Mini-Uncensored-TEE": {
-      "cacheRead": 0.009999999999999998,
-      "input": 0.1,
-      "output": 0.4,
-      "source": "chutes"
-    },
-    "chutes/orcarouter/Qwen3.8-27B-Uncensored-TEE": {
-      "cacheRead": 0.003899999999999999,
-      "input": 0.039,
-      "output": 1.25,
-      "source": "chutes"
     },
     "deepinfra/allenai/Olmo-3.1-32B-Instruct": {
       "input": 0.2,
@@ -39231,34 +39481,6 @@
         }
       ]
     },
-    "openrouter/anthropic/claude-sonnet-4.5:batch": {
-      "cacheRead": 0.15,
-      "cacheWrite": 1.875,
-      "input": 1.5,
-      "output": 7.5,
-      "source": "openRouter",
-      "tieredPricing": [
-        {
-          "cacheRead": 0.15,
-          "cacheWrite": 1.875,
-          "input": 1.5,
-          "output": 7.5,
-          "range": [
-            0,
-            200001
-          ]
-        },
-        {
-          "cacheRead": 0.3,
-          "cacheWrite": 3.75,
-          "input": 3,
-          "output": 11.25,
-          "range": [
-            200001
-          ]
-        }
-      ]
-    },
     "openrouter/anthropic/claude-sonnet-4.6": {
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
@@ -39463,9 +39685,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.19999999999999998,
-      "input": 0.7995099999999999,
-      "output": 1.5687,
+      "cacheRead": 0.21,
+      "input": 0.6947,
+      "output": 1.5287000000000002,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -39891,9 +40113,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.049999999999999996,
-      "input": 0.09,
-      "output": 0.3,
+      "cacheRead": 0.042499999999999996,
+      "input": 0.0765,
+      "output": 0.255,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
@@ -39929,6 +40151,12 @@
       "cacheRead": 0.015,
       "input": 0.075,
       "output": 0.22499999999999998,
+      "source": "openRouter"
+    },
+    "openrouter/inclusionai/ling-3.2-air": {
+      "cacheRead": 0.049999999999999996,
+      "input": 0.5,
+      "output": 1,
       "source": "openRouter"
     },
     "openrouter/inclusionai/ling-3.2-flash": {
@@ -43101,7 +43329,7 @@
     "openrouter/z-ai/glm-5.2": {
       "cacheRead": 0.006,
       "input": 0.007,
-      "output": 6.8,
+      "output": 6.3,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3": {
@@ -43176,6 +43404,12 @@
       "output": 20,
       "source": "modelsDev"
     },
+    "qwen-token-plan/kimi/kimi-k3": {
+      "cacheRead": 0.3,
+      "input": 3,
+      "output": 15,
+      "source": "modelsDev"
+    },
     "qwen-token-plan/mindlab/macaron-v1-tall": {
       "cacheRead": 0.08,
       "cacheWrite": 0.08,
@@ -43232,10 +43466,26 @@
         }
       ]
     },
+    "qwen-token-plan/qwen-flash-character": {
+      "cacheRead": 0.01,
+      "input": 0.05,
+      "output": 0.4,
+      "source": "modelsDev"
+    },
     "qwen-token-plan/qwen-max": {
       "cacheRead": 0.32,
       "input": 1.6,
       "output": 6.4,
+      "source": "modelsDev"
+    },
+    "qwen-token-plan/qwen-mt-flash": {
+      "input": 0.16,
+      "output": 0.49,
+      "source": "modelsDev"
+    },
+    "qwen-token-plan/qwen-mt-lite": {
+      "input": 0.12,
+      "output": 0.36,
       "source": "modelsDev"
     },
     "qwen-token-plan/qwen-mt-plus": {
@@ -43270,6 +43520,12 @@
           ]
         }
       ]
+    },
+    "qwen-token-plan/qwen-plus-character": {
+      "cacheRead": 0.1,
+      "input": 0.5,
+      "output": 1.4,
+      "source": "modelsDev"
     },
     "qwen-token-plan/qwen-plus-character-ja": {
       "cacheRead": 0.1,
@@ -43486,6 +43742,18 @@
       "output": 0.47,
       "source": "modelsDev"
     },
+    "qwen-token-plan/ZHIPU/GLM-5.2": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
+      "source": "modelsDev"
+    },
+    "qwen-token-plan/ZHIPU/GLM-5.3": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
+      "source": "modelsDev"
+    },
     "qwen/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
       "input": 0.44,
@@ -43520,6 +43788,12 @@
       "cacheRead": 0.2,
       "input": 4,
       "output": 20,
+      "source": "modelsDev"
+    },
+    "qwen/kimi/kimi-k3": {
+      "cacheRead": 0.3,
+      "input": 3,
+      "output": 15,
       "source": "modelsDev"
     },
     "qwen/mindlab/macaron-v1-tall": {
@@ -43578,10 +43852,26 @@
         }
       ]
     },
+    "qwen/qwen-flash-character": {
+      "cacheRead": 0.01,
+      "input": 0.05,
+      "output": 0.4,
+      "source": "modelsDev"
+    },
     "qwen/qwen-max": {
       "cacheRead": 0.32,
       "input": 1.6,
       "output": 6.4,
+      "source": "modelsDev"
+    },
+    "qwen/qwen-mt-flash": {
+      "input": 0.16,
+      "output": 0.49,
+      "source": "modelsDev"
+    },
+    "qwen/qwen-mt-lite": {
+      "input": 0.12,
+      "output": 0.36,
       "source": "modelsDev"
     },
     "qwen/qwen-mt-plus": {
@@ -43616,6 +43906,12 @@
           ]
         }
       ]
+    },
+    "qwen/qwen-plus-character": {
+      "cacheRead": 0.1,
+      "input": 0.5,
+      "output": 1.4,
+      "source": "modelsDev"
     },
     "qwen/qwen-plus-character-ja": {
       "cacheRead": 0.1,
@@ -43812,6 +44108,18 @@
       "output": 4.5,
       "source": "modelsDev"
     },
+    "qwen/ZHIPU/GLM-5.2": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
+      "source": "modelsDev"
+    },
+    "qwen/ZHIPU/GLM-5.3": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
+      "source": "modelsDev"
+    },
     "venice/deepseek-v4-1-flash": {
       "cacheRead": 0.0075,
       "input": 0.3,
@@ -43954,17 +44262,6 @@
       "output": 4.18,
       "source": "venice"
     },
-    "vercel-ai-gateway/amazon/nova-2-lite": {
-      "cacheRead": 0.0825,
-      "input": 0.33,
-      "output": 2.75,
-      "source": "modelsDev"
-    },
-    "vercel-ai-gateway/deepseek/deepseek-v3.2": {
-      "input": 0.62,
-      "output": 1.85,
-      "source": "modelsDev"
-    },
     "vercel-ai-gateway/elorian/glimpse": {
       "cacheRead": 0.06,
       "input": 0.6,
@@ -44040,23 +44337,6 @@
       "output": 0.15,
       "source": "modelsDev"
     },
-    "vercel-ai-gateway/interfaze/interfaze-beta": {
-      "input": 1.5,
-      "output": 3.5,
-      "source": "modelsDev"
-    },
-    "vercel-ai-gateway/mistral/ministral-14b": {
-      "cacheRead": 0.02,
-      "input": 0.2,
-      "output": 0.2,
-      "source": "modelsDev"
-    },
-    "vercel-ai-gateway/mistral/mistral-large-3": {
-      "cacheRead": 0.05,
-      "input": 0.5,
-      "output": 1.5,
-      "source": "modelsDev"
-    },
     "vercel-ai-gateway/morph/morph-v3-fast": {
       "input": 0.8,
       "output": 1.2,
@@ -44065,11 +44345,6 @@
     "vercel-ai-gateway/morph/morph-v3-large": {
       "input": 0.9,
       "output": 1.9,
-      "source": "modelsDev"
-    },
-    "vercel-ai-gateway/nvidia/nemotron-3-super-120b-a12b": {
-      "input": 0.15,
-      "output": 0.65,
       "source": "modelsDev"
     },
     "vercel-ai-gateway/openai/gpt-4.1-nano": {
@@ -44119,12 +44394,6 @@
     "vercel-ai-gateway/scaledown/scaledown-summarize-1": {
       "input": 0.05,
       "output": 0,
-      "source": "modelsDev"
-    },
-    "vercel-ai-gateway/stepfun/step-5-preview": {
-      "cacheRead": 0.1,
-      "input": 1,
-      "output": 2.7,
       "source": "modelsDev"
     },
     "vercel-ai-gateway/tencent/hy-mt2-lite": {
@@ -44543,12 +44812,14 @@
         "moonshotai/kimi-k3.1-pro",
         "anthropic/claude-haiku-5.5",
         "deepseek/deepseek-v4-pro",
+        "stepfun/step-5-preview",
         "zai/glm-5.3-flash",
         "alibaba/qwen3.8-27b",
         "mistral/mistral-large-4",
         "minimax/minimax-m3",
         "minimax/minimax-m3.1-flash",
-        "nvidia/nemotron-3-ultra-550b-a55b"
+        "nvidia/nemotron-3-ultra-550b-a55b",
+        "nvidia/nemotron-3-super-120b-a12b"
       ]
     },
     "volcengine": {
@@ -44599,7 +44870,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "9be772cf7fa8860ef12544b836e6612046523cf9",
+  "sourceCommit": "09e36d8eba690cb0b2263507d541710e3281f27a",
   "upstreamPricing": {
     "abliteration/abliterated-model": {
       "cacheRead": 0.09999999999999999,
@@ -44701,6 +44972,12 @@
       "output": 2.5,
       "source": "liteLLM"
     },
+    "aiand/deepseek-ai/deepseek-v4-pro-0813": {
+      "cacheRead": 0.25,
+      "input": 1,
+      "output": 2.5,
+      "source": "liteLLM"
+    },
     "aiand/deepseek-ai/deepseek-v4.1-flash": {
       "cacheRead": 0.02,
       "input": 0.3,
@@ -44735,6 +45012,12 @@
       "cacheRead": 0.5,
       "input": 3,
       "output": 12.5,
+      "source": "liteLLM"
+    },
+    "aiand/moonshotai/kimi-k3.1-pro": {
+      "cacheRead": 0.19999999999999998,
+      "input": 2,
+      "output": 10,
       "source": "liteLLM"
     },
     "aiand/motif-technologies/motif-3": {
@@ -45245,6 +45528,12 @@
       "output": 20,
       "source": "modelsDev"
     },
+    "alibaba/kimi/kimi-k3": {
+      "cacheRead": 0.3,
+      "input": 3,
+      "output": 15,
+      "source": "modelsDev"
+    },
     "alibaba/mindlab/macaron-v1-tall": {
       "cacheRead": 0.08,
       "cacheWrite": 0.08,
@@ -45301,10 +45590,26 @@
         }
       ]
     },
+    "alibaba/qwen-flash-character": {
+      "cacheRead": 0.01,
+      "input": 0.05,
+      "output": 0.4,
+      "source": "modelsDev"
+    },
     "alibaba/qwen-max": {
       "cacheRead": 0.32,
       "input": 1.6,
       "output": 6.4,
+      "source": "modelsDev"
+    },
+    "alibaba/qwen-mt-flash": {
+      "input": 0.16,
+      "output": 0.49,
+      "source": "modelsDev"
+    },
+    "alibaba/qwen-mt-lite": {
+      "input": 0.12,
+      "output": 0.36,
       "source": "modelsDev"
     },
     "alibaba/qwen-mt-plus": {
@@ -45339,6 +45644,12 @@
           ]
         }
       ]
+    },
+    "alibaba/qwen-plus-character": {
+      "cacheRead": 0.1,
+      "input": 0.5,
+      "output": 1.4,
+      "source": "modelsDev"
     },
     "alibaba/qwen-plus-character-ja": {
       "cacheRead": 0.1,
@@ -45677,6 +45988,18 @@
       "input": 1.5,
       "output": 4.5,
       "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "alibaba/ZHIPU/GLM-5.2": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
+      "source": "modelsDev"
+    },
+    "alibaba/ZHIPU/GLM-5.3": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
       "source": "modelsDev"
     },
     "amazon-bedrock/amazon.nova-2-lite-v1:0": {
@@ -48344,6 +48667,11 @@
       "output": 0.5,
       "source": "modelsDev"
     },
+    "azure_ai/apac/Microsoft-Decision-1.1": {
+      "input": 0.049999999999999996,
+      "output": 0,
+      "source": "liteLLM"
+    },
     "azure_ai/claude-fable-5": {
       "cacheRead": 1,
       "cacheWrite": 12.5,
@@ -48592,6 +48920,11 @@
     },
     "azure_ai/embed-v-4-0": {
       "input": 0.12,
+      "output": 0,
+      "source": "liteLLM"
+    },
+    "azure_ai/eu/Microsoft-Decision-1.1": {
+      "input": 0.049999999999999996,
       "output": 0,
       "source": "liteLLM"
     },
@@ -48858,6 +49191,20 @@
       "output": 5,
       "source": "liteLLM"
     },
+    "azure_ai/gpt-6.2-astra": {
+      "cacheRead": 0.39999999999999997,
+      "cacheWrite": 10,
+      "input": 8,
+      "output": 40,
+      "source": "liteLLM"
+    },
+    "azure_ai/gpt-6.2-sol": {
+      "cacheRead": 0.09999999999999999,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10,
+      "source": "liteLLM"
+    },
     "azure_ai/gpt-chat-latest": {
       "cacheRead": 0.5,
       "input": 5,
@@ -48994,6 +49341,12 @@
       "output": 1.2,
       "source": "liteLLM"
     },
+    "azure_ai/MAI-Code-2-Flash": {
+      "cacheRead": 0.005,
+      "input": 0.049999999999999996,
+      "output": 0.25,
+      "source": "liteLLM"
+    },
     "azure_ai/MAI-Cyber-1-Flash": {
       "cacheRead": 0.06,
       "input": 0.6,
@@ -49032,6 +49385,7 @@
       "source": "liteLLM"
     },
     "azure_ai/mistral-large-4-latest": {
+      "cacheRead": 0.07,
       "input": 0.7,
       "output": 2.0999999999999996,
       "source": "liteLLM"
@@ -49094,6 +49448,11 @@
     "azure_ai/Phi-4-reasoning": {
       "input": 0.125,
       "output": 0.5,
+      "source": "liteLLM"
+    },
+    "azure_ai/us/Microsoft-Decision-1.1": {
+      "input": 0.046,
+      "output": 0,
       "source": "liteLLM"
     },
     "azure/ada": {
@@ -58906,7 +59265,7 @@
       "source": "liteLLM"
     },
     "cloudflare/@cf/cloudflare/clef-flash": {
-      "input": 0.09,
+      "input": 0.038000000000000006,
       "output": 0,
       "source": "liteLLM"
     },
@@ -59060,7 +59419,7 @@
       "source": "liteLLM"
     },
     "cloudflare/clef-flash": {
-      "input": 0.09,
+      "input": 0.038000000000000006,
       "output": 0,
       "source": "liteLLM"
     },
@@ -67478,8 +67837,8 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Flash": {
-      "input": 0.09,
-      "output": 0.18,
+      "input": 0.07,
+      "output": 0.14,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Flash-0731": {
@@ -67493,8 +67852,8 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "input": 0.888188,
-      "output": 1.5069,
+      "input": 0.76909,
+      "output": 1.5851,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -67523,8 +67882,8 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-3-12b-it": {
-      "input": 0.05,
-      "output": 0.15,
+      "input": 0.35,
+      "output": 0.45,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-3-27b-it": {
@@ -67583,8 +67942,8 @@
       "source": "modelsDev"
     },
     "huggingface/meta-llama/Llama-3.1-8B-Instruct": {
-      "input": 0.02,
-      "output": 0.04,
+      "input": 0.05,
+      "output": 0.08,
       "source": "modelsDev"
     },
     "huggingface/meta-llama/Llama-3.2-3B-Instruct": {
@@ -67593,8 +67952,8 @@
       "source": "modelsDev"
     },
     "huggingface/meta-llama/Llama-3.3-70B-Instruct": {
-      "input": 0.1,
-      "output": 0.32,
+      "input": 0.22,
+      "output": 0.5,
       "source": "modelsDev"
     },
     "huggingface/meta-llama/Llama-4-Maverick-17B-128E-Instruct": {
@@ -67703,7 +68062,7 @@
       "source": "modelsDev"
     },
     "huggingface/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": {
-      "input": 0.06,
+      "input": 0.05,
       "output": 0.16,
       "source": "modelsDev"
     },
@@ -67744,18 +68103,18 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-14B": {
-      "input": 0.1,
-      "output": 0.22,
+      "input": 0.17,
+      "output": 0.34,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-235B-A22B-Instruct-2507": {
-      "input": 0.09,
-      "output": 0.55,
+      "input": 0.15,
+      "output": 0.75,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-30B-A3B": {
-      "input": 0.12,
-      "output": 0.5,
+      "input": 0.18,
+      "output": 0.75,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-30B-A3B-Instruct-2507": {
@@ -67764,8 +68123,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-32B": {
-      "input": 0.08,
-      "output": 0.28,
+      "input": 0.14,
+      "output": 0.4,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-Coder-30B-A3B-Instruct": {
@@ -67774,8 +68133,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-Coder-480B-A35B-Instruct": {
-      "input": 0.3,
-      "output": 1,
+      "input": 0.35,
+      "output": 1.5,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-Coder-Next": {
@@ -67814,8 +68173,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.5-27B": {
-      "input": 0.26,
-      "output": 2.6,
+      "input": 0.39,
+      "output": 3.9,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.5-35B-A3B": {
@@ -67839,8 +68198,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-35B-A3B": {
-      "input": 0.1,
-      "output": 0.89,
+      "input": 0.114,
+      "output": 0.857,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.8-2.4T-A95B": {
@@ -69382,7 +69741,6 @@
       "cacheRead": 0.03,
       "input": 0.3,
       "output": 0.9,
-      "passthroughOnly": true,
       "source": "modelsDev"
     },
     "mistral/codestral-latest": {
@@ -69624,6 +69982,7 @@
       "cacheRead": 0.049999999999999996,
       "input": 0.5,
       "output": 1.5,
+      "passthroughOnly": true,
       "source": "liteLLM"
     },
     "mistral/mistral-large-4": {
@@ -70203,6 +70562,12 @@
       "cacheRead": 0.006,
       "input": 0.3,
       "output": 1.2,
+      "source": "liteLLM"
+    },
+    "nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast": {
+      "cacheRead": 0.012,
+      "input": 0.6,
+      "output": 2.4,
       "source": "liteLLM"
     },
     "nebius/google/gemma-3-27b-it": {
@@ -76075,34 +76440,6 @@
         }
       ]
     },
-    "openrouter/anthropic/claude-sonnet-4.5:batch": {
-      "cacheRead": 0.15,
-      "cacheWrite": 1.875,
-      "input": 1.5,
-      "output": 7.5,
-      "source": "openRouter",
-      "tieredPricing": [
-        {
-          "cacheRead": 0.15,
-          "cacheWrite": 1.875,
-          "input": 1.5,
-          "output": 7.5,
-          "range": [
-            0,
-            200001
-          ]
-        },
-        {
-          "cacheRead": 0.3,
-          "cacheWrite": 3.75,
-          "input": 3,
-          "output": 11.25,
-          "range": [
-            200001
-          ]
-        }
-      ]
-    },
     "openrouter/anthropic/claude-sonnet-4.6": {
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
@@ -76333,9 +76670,9 @@
           "source": "liteLLM"
         }
       ],
-      "cacheRead": 0.19999999999999998,
-      "input": 0.7995099999999999,
-      "output": 1.5687,
+      "cacheRead": 0.21,
+      "input": 0.6947,
+      "output": 1.5287000000000002,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -76770,9 +77107,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.049999999999999996,
-      "input": 0.09,
-      "output": 0.3,
+      "cacheRead": 0.042499999999999996,
+      "input": 0.0765,
+      "output": 0.255,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
@@ -76813,6 +77150,12 @@
       "cacheRead": 0.015,
       "input": 0.075,
       "output": 0.22499999999999998,
+      "source": "openRouter"
+    },
+    "openrouter/inclusionai/ling-3.2-air": {
+      "cacheRead": 0.049999999999999996,
+      "input": 0.5,
+      "output": 1,
       "source": "openRouter"
     },
     "openrouter/inclusionai/ling-3.2-flash": {
@@ -80043,7 +80386,7 @@
     "openrouter/z-ai/glm-5.2": {
       "cacheRead": 0.006,
       "input": 0.007,
-      "output": 6.8,
+      "output": 6.3,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3": {
@@ -80642,6 +80985,12 @@
       "output": 7.5,
       "source": "liteLLM"
     },
+    "perplexity/google/gemini-4-neon": {
+      "cacheRead": 0.15,
+      "input": 3,
+      "output": 15,
+      "source": "liteLLM"
+    },
     "perplexity/llama-2-70b-chat": {
       "input": 0.7,
       "output": 2.8,
@@ -80877,11 +81226,6 @@
       "output": 0.28,
       "source": "liteLLM"
     },
-    "perplexity/pplx-decider-flash-latest": {
-      "input": 0.01,
-      "output": 0,
-      "source": "liteLLM"
-    },
     "perplexity/pplx-decider-flash-v1.2": {
       "input": 0.01,
       "output": 0,
@@ -80889,11 +81233,6 @@
     },
     "perplexity/pplx-decider-flash-v1.3": {
       "input": 0.01,
-      "output": 0,
-      "source": "liteLLM"
-    },
-    "perplexity/pplx-decider-latest": {
-      "input": 0.02,
       "output": 0,
       "source": "liteLLM"
     },
@@ -81252,6 +81591,12 @@
       "output": 20,
       "source": "modelsDev"
     },
+    "qwen-token-plan/kimi/kimi-k3": {
+      "cacheRead": 0.3,
+      "input": 3,
+      "output": 15,
+      "source": "modelsDev"
+    },
     "qwen-token-plan/mindlab/macaron-v1-tall": {
       "cacheRead": 0.08,
       "cacheWrite": 0.08,
@@ -81308,10 +81653,26 @@
         }
       ]
     },
+    "qwen-token-plan/qwen-flash-character": {
+      "cacheRead": 0.01,
+      "input": 0.05,
+      "output": 0.4,
+      "source": "modelsDev"
+    },
     "qwen-token-plan/qwen-max": {
       "cacheRead": 0.32,
       "input": 1.6,
       "output": 6.4,
+      "source": "modelsDev"
+    },
+    "qwen-token-plan/qwen-mt-flash": {
+      "input": 0.16,
+      "output": 0.49,
+      "source": "modelsDev"
+    },
+    "qwen-token-plan/qwen-mt-lite": {
+      "input": 0.12,
+      "output": 0.36,
       "source": "modelsDev"
     },
     "qwen-token-plan/qwen-mt-plus": {
@@ -81346,6 +81707,12 @@
           ]
         }
       ]
+    },
+    "qwen-token-plan/qwen-plus-character": {
+      "cacheRead": 0.1,
+      "input": 0.5,
+      "output": 1.4,
+      "source": "modelsDev"
     },
     "qwen-token-plan/qwen-plus-character-ja": {
       "cacheRead": 0.1,
@@ -81681,6 +82048,18 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
+    "qwen-token-plan/ZHIPU/GLM-5.2": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
+      "source": "modelsDev"
+    },
+    "qwen-token-plan/ZHIPU/GLM-5.3": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
+      "source": "modelsDev"
+    },
     "qwen/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
       "input": 0.44,
@@ -81715,6 +82094,12 @@
       "cacheRead": 0.2,
       "input": 4,
       "output": 20,
+      "source": "modelsDev"
+    },
+    "qwen/kimi/kimi-k3": {
+      "cacheRead": 0.3,
+      "input": 3,
+      "output": 15,
       "source": "modelsDev"
     },
     "qwen/mindlab/macaron-v1-tall": {
@@ -81773,10 +82158,26 @@
         }
       ]
     },
+    "qwen/qwen-flash-character": {
+      "cacheRead": 0.01,
+      "input": 0.05,
+      "output": 0.4,
+      "source": "modelsDev"
+    },
     "qwen/qwen-max": {
       "cacheRead": 0.32,
       "input": 1.6,
       "output": 6.4,
+      "source": "modelsDev"
+    },
+    "qwen/qwen-mt-flash": {
+      "input": 0.16,
+      "output": 0.49,
+      "source": "modelsDev"
+    },
+    "qwen/qwen-mt-lite": {
+      "input": 0.12,
+      "output": 0.36,
       "source": "modelsDev"
     },
     "qwen/qwen-mt-plus": {
@@ -81812,6 +82213,12 @@
           ]
         }
       ]
+    },
+    "qwen/qwen-plus-character": {
+      "cacheRead": 0.1,
+      "input": 0.5,
+      "output": 1.4,
+      "source": "modelsDev"
     },
     "qwen/qwen-plus-character-ja": {
       "cacheRead": 0.1,
@@ -82156,6 +82563,18 @@
       "input": 1.5,
       "output": 4.5,
       "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "qwen/ZHIPU/GLM-5.2": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
+      "source": "modelsDev"
+    },
+    "qwen/ZHIPU/GLM-5.3": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
       "source": "modelsDev"
     },
     "qwencloud/deepseek-v4-flash": {
@@ -83483,29 +83902,29 @@
       "source": "modelsDev"
     },
     "requesty/gemini-4-argon": {
-      "cacheRead": 0.1,
-      "input": 2,
-      "output": 10,
+      "cacheRead": 0.2,
+      "input": 4,
+      "output": 20,
       "source": "modelsDev"
     },
     "requesty/gemini-4-argon@eu": {
-      "cacheRead": 0.11,
-      "input": 2.2,
-      "output": 11,
+      "cacheRead": 0.22,
+      "input": 4.4,
+      "output": 22,
       "source": "modelsDev"
     },
     "requesty/gemini-4-carbon": {
-      "cacheRead": 0.1,
-      "cacheWrite": 2,
-      "input": 2,
-      "output": 10,
+      "cacheRead": 0.2,
+      "cacheWrite": 4,
+      "input": 4,
+      "output": 20,
       "source": "modelsDev"
     },
     "requesty/gemini-4-carbon@eu": {
-      "cacheRead": 0.11,
-      "cacheWrite": 2.2,
-      "input": 2.2,
-      "output": 11,
+      "cacheRead": 0.22,
+      "cacheWrite": 4.4,
+      "input": 4.4,
+      "output": 22,
       "source": "modelsDev"
     },
     "requesty/gemini-4-hydrogen": {
@@ -84945,18 +85364,6 @@
       "output": 2.09,
       "source": "modelsDev"
     },
-    "requesty/mistral-medium-3-5": {
-      "cacheRead": 1.65,
-      "input": 1.65,
-      "output": 8.25,
-      "source": "modelsDev"
-    },
-    "requesty/mistral-medium-3-5@eu": {
-      "cacheRead": 1.65,
-      "input": 1.65,
-      "output": 8.25,
-      "source": "modelsDev"
-    },
     "requesty/mistral-medium-latest": {
       "cacheRead": 0.44,
       "input": 0.44,
@@ -85652,6 +86059,12 @@
       "output": 1.15,
       "source": "modelsDev"
     },
+    "stepfun-ai/step-5": {
+      "cacheRead": 0.1,
+      "input": 1,
+      "output": 2.7,
+      "source": "modelsDev"
+    },
     "stepfun-ai/step-5-preview": {
       "cacheRead": 0.1,
       "input": 1,
@@ -85689,6 +86102,13 @@
       "cacheRead": 0.04,
       "input": 0.2,
       "output": 1.15,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "stepfun/step-5": {
+      "cacheRead": 0.1,
+      "input": 1,
+      "output": 2.7,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
@@ -86321,7 +86741,6 @@
       "cacheRead": 0.037429,
       "input": 0.149716,
       "output": 0.598865,
-      "passthroughOnly": true,
       "source": "modelsDev"
     },
     "tencent-tokenplan/hy4": {
@@ -88570,11 +88989,13 @@
       "source": "liteLLM"
     },
     "vertex_ai/gemini-2.0-flash": {
+      "cacheRead": 0.0375,
       "input": 0.15,
       "output": 0.6,
       "source": "liteLLM"
     },
     "vertex_ai/gemini-2.0-flash-lite": {
+      "cacheRead": 0.01875,
       "input": 0.075,
       "output": 0.3,
       "source": "liteLLM"
