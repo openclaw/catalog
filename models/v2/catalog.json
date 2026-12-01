@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796070395719,
+  "generatedAt": 1796086906108,
   "models": [
     {
       "id": "abliterated-model",
@@ -3623,7 +3623,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": false
+      "reasoning": false,
+      "status": "deprecated",
+      "statusReason": "deepinfra no longer lists this model in its public model inventory."
     },
     {
       "id": "tencent/Hy4",
@@ -24884,11 +24886,11 @@
       "maxTokens": 65536,
       "name": "Gemini 4 Argon",
       "pricing": {
-        "cacheRead": 0.125,
+        "cacheRead": 0.25,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 2.5,
-        "output": 12.5,
+        "input": 5,
+        "output": 25,
         "source": "venice",
         "status": "known",
         "unit": "million_tokens"
@@ -24906,11 +24908,11 @@
       "maxTokens": 65536,
       "name": "Gemini 4 Carbon",
       "pricing": {
-        "cacheRead": 0.125,
+        "cacheRead": 0.25,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 2.5,
-        "output": 12.5,
+        "input": 5,
+        "output": 25,
         "source": "venice",
         "status": "known",
         "unit": "million_tokens"
@@ -35967,6 +35969,12 @@
       "output": 15,
       "source": "modelsDev"
     },
+    "chutes/deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE": {
+      "cacheRead": 0.024999999999999994,
+      "input": 0.25,
+      "output": 1.07,
+      "source": "chutes"
+    },
     "deepinfra/allenai/Olmo-3.1-32B-Instruct": {
       "input": 0.2,
       "output": 0.6,
@@ -38976,9 +38984,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.01,
-      "input": 0.036,
-      "output": 0.5,
+      "cacheRead": 0.001,
+      "input": 0.02,
+      "output": 0.19999999999999998,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
@@ -38988,9 +38996,16 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-v4-flash-latest": {
-      "cacheRead": 0.001442,
-      "input": 0.04532,
-      "output": 0.13596,
+      "cacheRead": 0.035,
+      "input": 0.045599999999999995,
+      "output": 0.27,
+      "source": "openRouter"
+    },
+    "openrouter/~google/gemini-carbon-latest": {
+      "cacheRead": 0.09999999999999999,
+      "cacheWrite": 0.1875,
+      "input": 2,
+      "output": 10,
       "source": "openRouter"
     },
     "openrouter/~google/gemini-flash-latest": {
@@ -38998,6 +39013,20 @@
       "cacheWrite": 0.0833333333333333,
       "input": 1.5,
       "output": 7.5,
+      "source": "openRouter"
+    },
+    "openrouter/~google/gemini-hydrogen-latest": {
+      "cacheRead": 0.075,
+      "cacheWrite": 0.0833333333333333,
+      "input": 1.5,
+      "output": 7.5,
+      "source": "openRouter"
+    },
+    "openrouter/~google/gemini-neon-latest": {
+      "cacheRead": 0.15,
+      "cacheWrite": 0.0833333333333333,
+      "input": 3,
+      "output": 15,
       "source": "openRouter"
     },
     "openrouter/~google/gemini-pro-latest": {
@@ -39685,15 +39714,15 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.21,
-      "input": 0.6947,
-      "output": 1.5287000000000002,
+      "cacheRead": 0.19999999999999998,
+      "input": 0.888188,
+      "output": 1.5082,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
-      "cacheRead": 0.0999,
-      "input": 0.0999,
-      "output": 5,
+      "cacheRead": 0.09699999999999999,
+      "input": 0.111,
+      "output": 4.300000000000001,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
@@ -39703,9 +39732,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.001,
+      "input": 0.02,
+      "output": 0.19999999999999998,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -40102,8 +40131,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-3-27b-it": {
+      "cacheRead": 0.04,
       "input": 0.08,
-      "output": 0.16,
+      "output": 0.44999999999999996,
       "source": "openRouter"
     },
     "openrouter/google/gemma-3-4b-it": {
@@ -40581,7 +40611,7 @@
     "openrouter/nvidia/nemotron-3.5-super-vl": {
       "cacheRead": 0.02,
       "input": 0.15,
-      "output": 0.44999999999999996,
+      "output": 0.47,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-3.5-turbo-0613": {
@@ -42471,9 +42501,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.08499999999999999,
-      "output": 0.125,
+      "cacheRead": 0.072,
+      "input": 0.08,
+      "output": 0.118,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -42738,8 +42768,8 @@
       "source": "openRouter"
     },
     "openrouter/reflection/beam-1.0-501b-a23b": {
-      "cacheRead": 0.04,
-      "input": 0.3,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.25,
       "output": 1,
       "source": "openRouter"
     },
@@ -42889,9 +42919,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy3": {
-      "cacheRead": 0.020625,
-      "input": 0.0825,
-      "output": 0.33,
+      "cacheRead": 0.032999999999999995,
+      "input": 0.13199999999999998,
+      "output": 0.5279999999999999,
       "source": "openRouter"
     },
     "openrouter/tencent/hy4": {
@@ -42907,9 +42937,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy4-preview": {
-      "cacheRead": 0.0378,
-      "input": 0.7505999999999999,
-      "output": 2.2509,
+      "cacheRead": 0.041999999999999996,
+      "input": 0.834,
+      "output": 2.501,
       "source": "openRouter"
     },
     "openrouter/thedrummer/cydonia-24b-v4.1": {
@@ -43329,7 +43359,7 @@
     "openrouter/z-ai/glm-5.2": {
       "cacheRead": 0.006,
       "input": 0.007,
-      "output": 6.3,
+      "output": 5.800000000000001,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3": {
@@ -44183,11 +44213,6 @@
       "output": 0.9,
       "source": "venice"
     },
-    "venice/gemma-4-uncensored": {
-      "input": 0.1625,
-      "output": 0.5,
-      "source": "venice"
-    },
     "venice/grok-4-20-multi-agent": {
       "cacheRead": 0.23,
       "input": 1.42,
@@ -44221,12 +44246,6 @@
       "output": 3.12625,
       "source": "venice"
     },
-    "venice/kimi-k2-7-code": {
-      "cacheRead": 0.16,
-      "input": 0.75,
-      "output": 3.5,
-      "source": "venice"
-    },
     "venice/minimax-m25": {
       "cacheRead": 0.03,
       "input": 0.27,
@@ -44248,12 +44267,6 @@
       "cacheRead": 0.08,
       "input": 0.4,
       "output": 2,
-      "source": "venice"
-    },
-    "venice/zai-org-glm-5": {
-      "cacheRead": 0.2,
-      "input": 1,
-      "output": 3.2,
       "source": "venice"
     },
     "venice/zai-org-glm-5-1": {
@@ -44870,7 +44883,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "09e36d8eba690cb0b2263507d541710e3281f27a",
+  "sourceCommit": "4055a3de0809de3394d82b52a97fe5f244bf80c6",
   "upstreamPricing": {
     "abliteration/abliterated-model": {
       "cacheRead": 0.09999999999999999,
@@ -52835,9 +52848,9 @@
       "source": "liteLLM"
     },
     "bedrock_converse/us-gov.openai.gpt-5.4": {
-      "cacheRead": 0.33,
-      "input": 3.3000000000000003,
-      "output": 19.8,
+      "cacheRead": 0.3375,
+      "input": 3.375,
+      "output": 20.25,
       "source": "liteLLM"
     },
     "bedrock_converse/us-gov.openai.gpt-5.6-cyber": {
@@ -52848,17 +52861,17 @@
       "source": "liteLLM"
     },
     "bedrock_converse/us-gov.openai.gpt-5.6-luna": {
-      "cacheRead": 0.0264,
-      "cacheWrite": 0.33,
-      "input": 0.26399999999999996,
-      "output": 1.584,
+      "cacheRead": 0.027,
+      "cacheWrite": 0.3375,
+      "input": 0.27,
+      "output": 1.6199999999999999,
       "source": "liteLLM"
     },
     "bedrock_converse/us-gov.openai.gpt-5.6-terra": {
-      "cacheRead": 0.26399999999999996,
-      "cacheWrite": 3.3000000000000003,
-      "input": 2.64,
-      "output": 15.840000000000002,
+      "cacheRead": 0.27,
+      "cacheWrite": 3.375,
+      "input": 2.7,
+      "output": 16.2,
       "source": "liteLLM"
     },
     "bedrock_converse/us-gov.openai.gpt-oss-120b-1:0": {
@@ -55335,9 +55348,9 @@
       "source": "liteLLM"
     },
     "bedrock_mantle/us-gov-east-1/openai.gpt-5.4": {
-      "cacheRead": 0.33,
-      "input": 3.3000000000000003,
-      "output": 19.8,
+      "cacheRead": 0.3375,
+      "input": 3.375,
+      "output": 20.25,
       "source": "liteLLM"
     },
     "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-cyber": {
@@ -55348,17 +55361,17 @@
       "source": "liteLLM"
     },
     "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-luna": {
-      "cacheRead": 0.0264,
-      "cacheWrite": 0.33,
-      "input": 0.26399999999999996,
-      "output": 1.584,
+      "cacheRead": 0.027,
+      "cacheWrite": 0.3375,
+      "input": 0.27,
+      "output": 1.6199999999999999,
       "source": "liteLLM"
     },
     "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-terra": {
-      "cacheRead": 0.26399999999999996,
-      "cacheWrite": 3.3000000000000003,
-      "input": 2.64,
-      "output": 15.840000000000002,
+      "cacheRead": 0.27,
+      "cacheWrite": 3.375,
+      "input": 2.7,
+      "output": 16.2,
       "source": "liteLLM"
     },
     "bedrock_mantle/us-gov-east-1/openai.gpt-oss-120b": {
@@ -55468,23 +55481,23 @@
       "source": "liteLLM"
     },
     "bedrock_mantle/us-gov-west-1/openai.gpt-5.4": {
-      "cacheRead": 0.33,
-      "input": 3.3000000000000003,
-      "output": 19.8,
+      "cacheRead": 0.3375,
+      "input": 3.375,
+      "output": 20.25,
       "source": "liteLLM"
     },
     "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-luna": {
-      "cacheRead": 0.0264,
-      "cacheWrite": 0.33,
-      "input": 0.26399999999999996,
-      "output": 1.584,
+      "cacheRead": 0.027,
+      "cacheWrite": 0.3375,
+      "input": 0.27,
+      "output": 1.6199999999999999,
       "source": "liteLLM"
     },
     "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-terra": {
-      "cacheRead": 0.26399999999999996,
-      "cacheWrite": 3.3000000000000003,
-      "input": 2.64,
-      "output": 15.840000000000002,
+      "cacheRead": 0.27,
+      "cacheWrite": 3.375,
+      "input": 2.7,
+      "output": 16.2,
       "source": "liteLLM"
     },
     "bedrock_mantle/us-gov-west-1/openai.gpt-oss-120b": {
@@ -64576,15 +64589,15 @@
       "source": "liteLLM"
     },
     "gemini/gemini-4-argon": {
-      "cacheRead": 0.09999999999999999,
-      "input": 2,
-      "output": 10,
+      "cacheRead": 0.19999999999999998,
+      "input": 4,
+      "output": 20,
       "source": "liteLLM"
     },
     "gemini/gemini-4-carbon": {
-      "cacheRead": 0.09999999999999999,
-      "input": 2,
-      "output": 10,
+      "cacheRead": 0.19999999999999998,
+      "input": 4,
+      "output": 20,
       "source": "liteLLM"
     },
     "gemini/gemini-4-hydrogen": {
@@ -64802,9 +64815,9 @@
       "source": "liteLLM"
     },
     "github_copilot/gemini-4-carbon": {
-      "cacheRead": 0.09999999999999999,
-      "input": 2,
-      "output": 10,
+      "cacheRead": 0.19999999999999998,
+      "input": 4,
+      "output": 20,
       "source": "liteLLM"
     },
     "github_copilot/gemini-4-hydrogen": {
@@ -75253,9 +75266,9 @@
       "source": "liteLLM"
     },
     "opencode_go/gemini-4-argon": {
-      "cacheRead": 0.09999999999999999,
-      "input": 2,
-      "output": 10,
+      "cacheRead": 0.19999999999999998,
+      "input": 4,
+      "output": 20,
       "source": "liteLLM"
     },
     "opencode_go/glm-5.2": {
@@ -75921,9 +75934,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.01,
-      "input": 0.036,
-      "output": 0.5,
+      "cacheRead": 0.001,
+      "input": 0.02,
+      "output": 0.19999999999999998,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
@@ -75933,9 +75946,16 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-v4-flash-latest": {
-      "cacheRead": 0.001442,
-      "input": 0.04532,
-      "output": 0.13596,
+      "cacheRead": 0.035,
+      "input": 0.045599999999999995,
+      "output": 0.27,
+      "source": "openRouter"
+    },
+    "openrouter/~google/gemini-carbon-latest": {
+      "cacheRead": 0.09999999999999999,
+      "cacheWrite": 0.1875,
+      "input": 2,
+      "output": 10,
       "source": "openRouter"
     },
     "openrouter/~google/gemini-flash-latest": {
@@ -75943,6 +75963,20 @@
       "cacheWrite": 0.0833333333333333,
       "input": 1.5,
       "output": 7.5,
+      "source": "openRouter"
+    },
+    "openrouter/~google/gemini-hydrogen-latest": {
+      "cacheRead": 0.075,
+      "cacheWrite": 0.0833333333333333,
+      "input": 1.5,
+      "output": 7.5,
+      "source": "openRouter"
+    },
+    "openrouter/~google/gemini-neon-latest": {
+      "cacheRead": 0.15,
+      "cacheWrite": 0.0833333333333333,
+      "input": 3,
+      "output": 15,
       "source": "openRouter"
     },
     "openrouter/~google/gemini-pro-latest": {
@@ -76670,15 +76704,15 @@
           "source": "liteLLM"
         }
       ],
-      "cacheRead": 0.21,
-      "input": 0.6947,
-      "output": 1.5287000000000002,
+      "cacheRead": 0.19999999999999998,
+      "input": 0.888188,
+      "output": 1.5082,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
-      "cacheRead": 0.0999,
-      "input": 0.0999,
-      "output": 5,
+      "cacheRead": 0.09699999999999999,
+      "input": 0.111,
+      "output": 4.300000000000001,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
@@ -76688,9 +76722,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.001,
+      "input": 0.02,
+      "output": 0.19999999999999998,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -77096,8 +77130,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-3-27b-it": {
+      "cacheRead": 0.04,
       "input": 0.08,
-      "output": 0.16,
+      "output": 0.44999999999999996,
       "source": "openRouter"
     },
     "openrouter/google/gemma-3-4b-it": {
@@ -77590,7 +77625,7 @@
     "openrouter/nvidia/nemotron-3.5-super-vl": {
       "cacheRead": 0.02,
       "input": 0.15,
-      "output": 0.44999999999999996,
+      "output": 0.47,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-3.5-turbo-0613": {
@@ -79508,9 +79543,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.08499999999999999,
-      "output": 0.125,
+      "cacheRead": 0.072,
+      "input": 0.08,
+      "output": 0.118,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -79775,8 +79810,8 @@
       "source": "openRouter"
     },
     "openrouter/reflection/beam-1.0-501b-a23b": {
-      "cacheRead": 0.04,
-      "input": 0.3,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.25,
       "output": 1,
       "source": "openRouter"
     },
@@ -79931,9 +79966,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy3": {
-      "cacheRead": 0.020625,
-      "input": 0.0825,
-      "output": 0.33,
+      "cacheRead": 0.032999999999999995,
+      "input": 0.13199999999999998,
+      "output": 0.5279999999999999,
       "source": "openRouter"
     },
     "openrouter/tencent/hy4": {
@@ -79949,9 +79984,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy4-preview": {
-      "cacheRead": 0.0378,
-      "input": 0.7505999999999999,
-      "output": 2.2509,
+      "cacheRead": 0.041999999999999996,
+      "input": 0.834,
+      "output": 2.501,
       "source": "openRouter"
     },
     "openrouter/thedrummer/cydonia-24b-v4.1": {
@@ -80386,7 +80421,7 @@
     "openrouter/z-ai/glm-5.2": {
       "cacheRead": 0.006,
       "input": 0.007,
-      "output": 6.3,
+      "output": 5.800000000000001,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3": {
@@ -82862,8 +82897,8 @@
       "source": "liteLLM"
     },
     "replicate/google/gemini-4-carbon": {
-      "input": 2,
-      "output": 10,
+      "input": 4,
+      "output": 20,
       "source": "liteLLM"
     },
     "replicate/ibm-granite/granite-20b-code-instruct-8k": {
@@ -89163,9 +89198,9 @@
       "source": "liteLLM"
     },
     "vertex_ai/gemini-4-argon": {
-      "cacheRead": 0.09999999999999999,
-      "input": 2,
-      "output": 10,
+      "cacheRead": 0.19999999999999998,
+      "input": 4,
+      "output": 20,
       "source": "liteLLM"
     },
     "vertex_ai/gemini-4-argon-cyber-permissive": {
@@ -89175,9 +89210,9 @@
       "source": "liteLLM"
     },
     "vertex_ai/gemini-4-carbon": {
-      "cacheRead": 0.09999999999999999,
-      "input": 2,
-      "output": 10,
+      "cacheRead": 0.19999999999999998,
+      "input": 4,
+      "output": 20,
       "source": "liteLLM"
     },
     "vertex_ai/gemini-4-carbon-cyber-permissive": {
