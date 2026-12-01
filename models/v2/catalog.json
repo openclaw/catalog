@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796086906108,
+  "generatedAt": 1796099824693,
   "models": [
     {
       "id": "abliterated-model",
@@ -1440,7 +1440,8 @@
       "provider": "chutes",
       "contextWindow": 1048576,
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "maxTokens": 393216,
       "name": "DeepSeek V4.1 Flash 1017 UNCENSORED TEE",
@@ -1556,6 +1557,28 @@
         "currency": "USD",
         "input": 0.3,
         "output": 1.2,
+        "source": "chutes",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
+      "provider": "chutes",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 393216,
+      "name": "DeepSeek V4.1 Flash 1017 TEE",
+      "pricing": {
+        "cacheRead": 0.024999999999999994,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.25,
+        "output": 1.07,
         "source": "chutes",
         "status": "known",
         "unit": "million_tokens"
@@ -3605,27 +3628,26 @@
       "reasoning": true
     },
     {
-      "id": "Sao10K/L3.1-70B-Euryale-v2.2",
+      "id": "RadixArk/DaisyRose-27B",
       "provider": "deepinfra",
-      "contextWindow": 131072,
+      "contextWindow": 262144,
       "input": [
-        "text"
+        "text",
+        "image"
       ],
-      "maxTokens": 16384,
-      "name": "Llama 3.1 Euryale 70B v2.2",
+      "maxTokens": 262144,
+      "name": "DaisyRose-27B",
       "pricing": {
-        "cacheRead": 0,
+        "cacheRead": 0.037500000000000006,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.8500000000000001,
-        "output": 0.8500000000000001,
+        "input": 0.15000000000000002,
+        "output": 1.875,
         "source": "deepinfra",
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": false,
-      "status": "deprecated",
-      "statusReason": "deepinfra no longer lists this model in its public model inventory."
+      "reasoning": true
     },
     {
       "id": "tencent/Hy4",
@@ -6764,12 +6786,12 @@
       "maxTokens": 16384,
       "name": "Qwen 3.6 27B",
       "pricing": {
-        "cacheRead": 0.3,
+        "cacheRead": 0,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.6,
         "output": 3,
-        "source": "modelsDev",
+        "source": "manifest",
         "status": "known",
         "unit": "million_tokens"
       },
@@ -14316,12 +14338,12 @@
     {
       "id": "stepfun/step-5-preview",
       "provider": "kilocode",
-      "contextWindow": 1000000,
+      "contextWindow": 262144,
       "input": [
         "text",
         "image"
       ],
-      "maxTokens": 64000,
+      "maxTokens": 32768,
       "name": "Step 5 Preview",
       "pricing": {
         "cacheRead": 0.1,
@@ -16521,22 +16543,6 @@
       }
     },
     {
-      "id": "apodex/apodex-1.1-mini",
-      "provider": "novita",
-      "contextWindow": 262144,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 262144,
-      "name": "Apodex 1.1 Mini",
-      "pricing": {
-        "status": "unknown"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
       "id": "baidu/cobuddy",
       "provider": "novita",
       "contextWindow": 131072,
@@ -16556,52 +16562,6 @@
         "unit": "million_tokens"
       },
       "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
-      "id": "baidu/ernie-4.5-21B-a3b",
-      "provider": "novita",
-      "contextWindow": 120000,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 8000,
-      "name": "ERNIE 4.5 21B A3B",
-      "pricing": {
-        "cacheRead": 0,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.07,
-        "output": 0.28,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": false,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
-      "id": "deepseek/deepseek_v3",
-      "provider": "novita",
-      "contextWindow": 64000,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 16000,
-      "name": "DeepSeek-V3",
-      "pricing": {
-        "cacheRead": 0,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.89,
-        "output": 0.89,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": false,
       "status": "deprecated",
       "statusReason": "novita no longer lists this model in its public model inventory."
     },
@@ -16762,54 +16722,6 @@
       "reasoning": true
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "provider": "novita",
-      "contextWindow": 262144,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 131072,
-      "name": "Gemma 4 26B A4B IT",
-      "pricing": {
-        "cacheRead": 0,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.13,
-        "output": 0.4,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
-      "id": "google/gemma-4-31b-it",
-      "provider": "novita",
-      "contextWindow": 262144,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 131072,
-      "name": "Gemma 4 31B IT",
-      "pricing": {
-        "cacheRead": 0,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.14,
-        "output": 0.4,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
       "id": "inclusionai/ling-3.0-flash",
       "provider": "novita",
       "contextWindow": 262144,
@@ -16914,29 +16826,6 @@
         "unit": "million_tokens"
       },
       "reasoning": true
-    },
-    {
-      "id": "meta-llama/llama-3.3-70b-instruct",
-      "provider": "novita",
-      "contextWindow": 12288,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 12288,
-      "name": "Llama-3.3-70B-Instruct",
-      "pricing": {
-        "cacheRead": 0,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.135,
-        "output": 0.4,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": false,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
     },
     {
       "id": "mindai/macaron-v1-tall",
@@ -17119,29 +17008,6 @@
       "statusReason": "novita no longer lists this model in its public model inventory."
     },
     {
-      "id": "minimaxai/minimax-m1-80k",
-      "provider": "novita",
-      "contextWindow": 1000000,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 40000,
-      "name": "MiniMax M1 80K",
-      "pricing": {
-        "cacheRead": 0,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.55,
-        "output": 2.2,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
       "id": "moonshotai/kimi-k2-0905",
       "provider": "novita",
       "contextWindow": 262144,
@@ -17198,30 +17064,6 @@
         "currency": "USD",
         "input": 0.6,
         "output": 2.5,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
-      "id": "moonshotai/kimi-k2.5",
-      "provider": "novita",
-      "contextWindow": 262144,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 262144,
-      "name": "Kimi K2.5",
-      "pricing": {
-        "cacheRead": 0.1,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.6,
-        "output": 3,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -17344,29 +17186,6 @@
         "unit": "million_tokens"
       },
       "reasoning": true
-    },
-    {
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "provider": "novita",
-      "contextWindow": 262144,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 32768,
-      "name": "Nemotron 3 Nano 30B A3B",
-      "pricing": {
-        "cacheRead": 0,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.05,
-        "output": 0.2,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
     },
     {
       "id": "openai/gpt-6.1-terra",
@@ -17500,53 +17319,6 @@
             ]
           }
         ],
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
-      "id": "openai/gpt-oss-120b",
-      "provider": "novita",
-      "contextWindow": 131072,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 32768,
-      "name": "GPT OSS 120B",
-      "pricing": {
-        "cacheRead": 0,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.05,
-        "output": 0.25,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
-      "id": "qwen/qwen3-omni-30b-a3b-thinking",
-      "provider": "novita",
-      "contextWindow": 65536,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 16384,
-      "name": "Qwen3 Omni 30B A3B Thinking",
-      "pricing": {
-        "cacheRead": 0,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.25,
-        "output": 0.97,
-        "source": "modelsDev",
-        "status": "known",
         "unit": "million_tokens"
       },
       "reasoning": true,
@@ -17708,30 +17480,6 @@
       ],
       "maxTokens": 65536,
       "name": "Qwen3.5 397B-A17B",
-      "pricing": {
-        "cacheRead": 0,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.6,
-        "output": 3.6,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
-      "id": "qwen/qwen3.6-27b",
-      "provider": "novita",
-      "contextWindow": 262144,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 65536,
-      "name": "Qwen3.6 27B",
       "pricing": {
         "cacheRead": 0,
         "cacheWrite": 0,
@@ -18035,53 +17783,6 @@
       "statusReason": "novita no longer lists this model in its public model inventory."
     },
     {
-      "id": "xiaomimimo/mimo-v2.5",
-      "provider": "novita",
-      "contextWindow": 1048576,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 131072,
-      "name": "MiMo-V2.5",
-      "pricing": {
-        "cacheRead": 0.0034,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.168,
-        "output": 0.336,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
-      "id": "xiaomimimo/mimo-v2.5-pro",
-      "provider": "novita",
-      "contextWindow": 1048576,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 131072,
-      "name": "MiMo-V2.5-Pro",
-      "pricing": {
-        "cacheRead": 0.0043,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.522,
-        "output": 1.044,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
       "id": "xiaomimimo/mimo-v2.6-flash",
       "provider": "novita",
       "contextWindow": 1048576,
@@ -18147,30 +17848,6 @@
       "reasoning": true
     },
     {
-      "id": "zai-org/glm-4.5v",
-      "provider": "novita",
-      "contextWindow": 65536,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 16384,
-      "name": "GLM-4.5V",
-      "pricing": {
-        "cacheRead": 0.11,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.6,
-        "output": 1.8,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
       "id": "zai-org/glm-4.6",
       "provider": "novita",
       "contextWindow": 204800,
@@ -18192,30 +17869,6 @@
       "reasoning": true
     },
     {
-      "id": "zai-org/glm-4.6v",
-      "provider": "novita",
-      "contextWindow": 131072,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 32768,
-      "name": "GLM-4.6V",
-      "pricing": {
-        "cacheRead": 0.055,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.3,
-        "output": 0.9,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
-    },
-    {
       "id": "zai-org/glm-4.7",
       "provider": "novita",
       "contextWindow": 204800,
@@ -18235,29 +17888,6 @@
         "unit": "million_tokens"
       },
       "reasoning": true
-    },
-    {
-      "id": "zai-org/glm-4.7-flash",
-      "provider": "novita",
-      "contextWindow": 200000,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 128000,
-      "name": "GLM-4.7-Flash",
-      "pricing": {
-        "cacheRead": 0.01,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.07,
-        "output": 0.4,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "novita no longer lists this model in its public model inventory."
     },
     {
       "id": "zai-org/glm-5",
@@ -20793,7 +20423,7 @@
         "currency": "USD",
         "input": 0.95,
         "output": 4,
-        "source": "modelsDev",
+        "source": "manifest",
         "status": "known",
         "unit": "million_tokens"
       },
@@ -24234,28 +23864,6 @@
       "reasoning": true
     },
     {
-      "id": "claude-opus-4-5",
-      "provider": "venice",
-      "contextWindow": 198000,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 32768,
-      "name": "Claude Opus 4.5",
-      "pricing": {
-        "cacheRead": 0.5,
-        "cacheWrite": 6.25,
-        "currency": "USD",
-        "input": 5,
-        "output": 25,
-        "source": "venice",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true
-    },
-    {
       "id": "claude-opus-4-6",
       "provider": "venice",
       "contextWindow": 1000000,
@@ -25692,50 +25300,6 @@
       "reasoning": true
     },
     {
-      "id": "openai-gpt-4o-2024-11-20",
-      "provider": "venice",
-      "contextWindow": 128000,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 16384,
-      "name": "GPT-4o",
-      "pricing": {
-        "cacheRead": 1.25,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 2.5,
-        "output": 10,
-        "source": "venice",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": false
-    },
-    {
-      "id": "openai-gpt-4o-mini-2024-07-18",
-      "provider": "venice",
-      "contextWindow": 128000,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 16384,
-      "name": "GPT-4o Mini",
-      "pricing": {
-        "cacheRead": 0.075,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.15,
-        "output": 0.6,
-        "source": "venice",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": false
-    },
-    {
       "id": "openai-gpt-52",
       "provider": "venice",
       "contextWindow": 256000,
@@ -25744,28 +25308,6 @@
       ],
       "maxTokens": 65536,
       "name": "GPT-5.2",
-      "pricing": {
-        "cacheRead": 0.175,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 1.75,
-        "output": 14,
-        "source": "venice",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true
-    },
-    {
-      "id": "openai-gpt-53-codex",
-      "provider": "venice",
-      "contextWindow": 400000,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 128000,
-      "name": "GPT-5.3 Codex",
       "pricing": {
         "cacheRead": 0.175,
         "cacheWrite": 0,
@@ -32966,11 +32508,11 @@
       "maxTokens": 65536,
       "name": "Sakana Namazu",
       "pricing": {
-        "cacheRead": 0.15,
+        "cacheRead": 0.3,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.95,
-        "output": 4,
+        "input": 1.9,
+        "output": 6,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -35960,20 +35502,14 @@
       "cacheWrite": 3.75,
       "input": 3,
       "output": 15,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "anthropic/claude-sonnet-4-5-20250929": {
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
       "input": 3,
       "output": 15,
-      "source": "modelsDev"
-    },
-    "chutes/deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE": {
-      "cacheRead": 0.024999999999999994,
-      "input": 0.25,
-      "output": 1.07,
-      "source": "chutes"
+      "source": "liteLLM"
     },
     "deepinfra/allenai/Olmo-3.1-32B-Instruct": {
       "input": 0.2,
@@ -36732,12 +36268,6 @@
       "output": 0.18,
       "source": "deepinfra"
     },
-    "deepinfra/RadixArk/DaisyRose-27B": {
-      "cacheRead": 0.037500000000000006,
-      "input": 0.15000000000000002,
-      "output": 1.875,
-      "source": "deepinfra"
-    },
     "deepinfra/Sao10K/L3-70B-Euryale-v2.1": {
       "input": 0.7,
       "output": 0.8,
@@ -36751,6 +36281,11 @@
     "deepinfra/Sao10K/L3-8B-Lunaris-v1-Turbo": {
       "input": 0.04,
       "output": 0.05,
+      "source": "deepinfra"
+    },
+    "deepinfra/Sao10K/L3.1-70B-Euryale-v2.2": {
+      "input": 0.8500000000000001,
+      "output": 0.8500000000000001,
       "source": "deepinfra"
     },
     "deepinfra/Sao10K/L3.3-70B-Euryale-v2.3": {
@@ -38639,12 +38174,6 @@
       "output": 4,
       "source": "openCode"
     },
-    "opencode/kimi-k2.7-code": {
-      "cacheRead": 0.19,
-      "input": 0.95,
-      "output": 4,
-      "source": "openCode"
-    },
     "opencode/kimi-k3.1-pro": {
       "cacheRead": 0.2,
       "cacheWrite": 2,
@@ -40137,9 +39666,8 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-3-4b-it": {
-      "cacheRead": 0.02,
-      "input": 0.04,
-      "output": 0.049999999999999996,
+      "input": 0.049999999999999996,
+      "output": 0.09999999999999999,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
@@ -40365,9 +39893,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/mistralai/codestral-2508": {
@@ -42231,9 +41759,9 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-20b": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.09,
+      "input": 0.16999999999999998,
+      "output": 0.36,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-20b:batch": {
@@ -42242,9 +41770,9 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-safeguard-20b": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.09,
+      "input": 0.16999999999999998,
+      "output": 0.36,
       "source": "openRouter"
     },
     "openrouter/openai/o3": {
@@ -42501,9 +42029,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.072,
-      "input": 0.08,
-      "output": 0.118,
+      "cacheRead": 0.074,
+      "input": 0.082,
+      "output": 0.12100000000000001,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -44150,6 +43678,13 @@
       "output": 4.4,
       "source": "modelsDev"
     },
+    "venice/claude-opus-4-5": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25,
+      "source": "venice"
+    },
     "venice/deepseek-v4-1-flash": {
       "cacheRead": 0.0075,
       "input": 0.3,
@@ -44261,6 +43796,24 @@
     "venice/nvidia-nemotron-3-nano-30b-a3b": {
       "input": 0.075,
       "output": 0.3,
+      "source": "venice"
+    },
+    "venice/openai-gpt-4o-2024-11-20": {
+      "cacheRead": 1.25,
+      "input": 2.5,
+      "output": 10,
+      "source": "venice"
+    },
+    "venice/openai-gpt-4o-mini-2024-07-18": {
+      "cacheRead": 0.075,
+      "input": 0.15,
+      "output": 0.6,
+      "source": "venice"
+    },
+    "venice/openai-gpt-53-codex": {
+      "cacheRead": 0.175,
+      "input": 1.75,
+      "output": 14,
       "source": "venice"
     },
     "venice/xiaomi-mimo-v2-5": {
@@ -44883,7 +44436,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "4055a3de0809de3394d82b52a97fe5f244bf80c6",
+  "sourceCommit": "8955a36d0f2a5fadadb5f49bddc88101daff13d6",
   "upstreamPricing": {
     "abliteration/abliterated-model": {
       "cacheRead": 0.09999999999999999,
@@ -48472,36 +48025,18 @@
       "source": "modelsDev"
     },
     "anthropic/claude-sonnet-4-5": {
-      "alternatives": [
-        {
-          "cacheRead": 0.3,
-          "cacheWrite": 3.75,
-          "input": 3,
-          "output": 15,
-          "source": "liteLLM"
-        }
-      ],
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
       "input": 3,
       "output": 15,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "anthropic/claude-sonnet-4-5-20250929": {
-      "alternatives": [
-        {
-          "cacheRead": 0.3,
-          "cacheWrite": 3.75,
-          "input": 3,
-          "output": 15,
-          "source": "liteLLM"
-        }
-      ],
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
       "input": 3,
       "output": 15,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "anthropic/claude-sonnet-4-6": {
       "alternatives": [
@@ -61173,7 +60708,6 @@
     "deepinfra/Sao10K/L3.1-70B-Euryale-v2.2": {
       "input": 0.85,
       "output": 0.85,
-      "passthroughOnly": true,
       "source": "liteLLM"
     },
     "deepinfra/Sao10K/L3.3-70B-Euryale-v2.3": {
@@ -66919,54 +66453,15 @@
       "output": 1.2,
       "source": "modelsDev"
     },
-    "google-vertex/gemini-2.5-flash": {
-      "cacheRead": 0.03,
-      "input": 0.3,
-      "output": 2.5,
-      "source": "modelsDev"
-    },
     "google-vertex/gemini-2.5-flash-image": {
       "input": 0.3,
       "output": 2.5,
-      "source": "modelsDev"
-    },
-    "google-vertex/gemini-2.5-flash-lite": {
-      "cacheRead": 0.01,
-      "input": 0.1,
-      "output": 0.4,
       "source": "modelsDev"
     },
     "google-vertex/gemini-2.5-flash-tts": {
       "input": 0.5,
       "output": 10,
       "source": "modelsDev"
-    },
-    "google-vertex/gemini-2.5-pro": {
-      "cacheRead": 0.125,
-      "input": 1.25,
-      "output": 10,
-      "source": "modelsDev",
-      "tieredPricing": [
-        {
-          "cacheRead": 0.125,
-          "cacheWrite": 0,
-          "input": 1.25,
-          "output": 10,
-          "range": [
-            0,
-            200000
-          ]
-        },
-        {
-          "cacheRead": 0.25,
-          "cacheWrite": 0,
-          "input": 2.5,
-          "output": 15,
-          "range": [
-            200000
-          ]
-        }
-      ]
     },
     "google-vertex/gemini-2.5-pro-tts": {
       "input": 1,
@@ -67151,18 +66646,6 @@
     "google-vertex/openai/gpt-oss-120b-maas": {
       "input": 0.09,
       "output": 0.36,
-      "source": "modelsDev"
-    },
-    "google-vertex/xai/grok-4.1-fast-non-reasoning": {
-      "cacheRead": 0.05,
-      "input": 0.2,
-      "output": 0.5,
-      "source": "modelsDev"
-    },
-    "google-vertex/xai/grok-4.1-fast-reasoning": {
-      "cacheRead": 0.05,
-      "input": 0.2,
-      "output": 0.5,
       "source": "modelsDev"
     },
     "google-vertex/xai/grok-4.20-non-reasoning": {
@@ -67741,13 +67224,6 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
-    "groq/qwen/qwen3.6-27b": {
-      "cacheRead": 0.3,
-      "input": 0.6,
-      "output": 3,
-      "passthroughOnly": true,
-      "source": "modelsDev"
-    },
     "groq/qwen/qwen3.8-27b": {
       "alternatives": [
         {
@@ -67865,8 +67341,8 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "input": 0.76909,
-      "output": 1.5851,
+      "input": 0.888188,
+      "output": 1.5082,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -67880,8 +67356,8 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
-      "input": 0.04,
-      "output": 0.1,
+      "input": 0.02,
+      "output": 0.2,
       "source": "modelsDev"
     },
     "huggingface/dphn/Dolphin-Mistral-24B-Venice-Edition": {
@@ -67895,8 +67371,8 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-3-12b-it": {
-      "input": 0.35,
-      "output": 0.45,
+      "input": 0.05,
+      "output": 0.15,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-3-27b-it": {
@@ -67955,8 +67431,8 @@
       "source": "modelsDev"
     },
     "huggingface/meta-llama/Llama-3.1-8B-Instruct": {
-      "input": 0.05,
-      "output": 0.08,
+      "input": 0.02,
+      "output": 0.04,
       "source": "modelsDev"
     },
     "huggingface/meta-llama/Llama-3.2-3B-Instruct": {
@@ -67965,8 +67441,8 @@
       "source": "modelsDev"
     },
     "huggingface/meta-llama/Llama-3.3-70B-Instruct": {
-      "input": 0.22,
-      "output": 0.5,
+      "input": 0.1,
+      "output": 0.32,
       "source": "modelsDev"
     },
     "huggingface/meta-llama/Llama-4-Maverick-17B-128E-Instruct": {
@@ -68015,8 +67491,8 @@
       "source": "modelsDev"
     },
     "huggingface/MiniMaxAI/MiniMax-M3.1-Flash": {
-      "input": 0.075,
-      "output": 0.3,
+      "input": 0.135,
+      "output": 0.54,
       "source": "modelsDev"
     },
     "huggingface/mistralai/Mistral-Large-4-1T-A52B": {
@@ -68116,18 +67592,18 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-14B": {
-      "input": 0.17,
-      "output": 0.34,
+      "input": 0.12,
+      "output": 0.24,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-235B-A22B-Instruct-2507": {
-      "input": 0.15,
-      "output": 0.75,
+      "input": 0.09,
+      "output": 0.55,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-30B-A3B": {
-      "input": 0.18,
-      "output": 0.75,
+      "input": 0.12,
+      "output": 0.5,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-30B-A3B-Instruct-2507": {
@@ -68136,8 +67612,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-32B": {
-      "input": 0.14,
-      "output": 0.4,
+      "input": 0.08,
+      "output": 0.28,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-Coder-30B-A3B-Instruct": {
@@ -68146,8 +67622,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-Coder-480B-A35B-Instruct": {
-      "input": 0.35,
-      "output": 1.5,
+      "input": 0.3,
+      "output": 1,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-Coder-Next": {
@@ -68166,13 +67642,13 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-Next-80B-A3B-Instruct": {
-      "input": 0.1,
+      "input": 0.09,
       "output": 1.1,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-VL-235B-A22B-Instruct": {
-      "input": 0.21,
-      "output": 1.9,
+      "input": 0.2,
+      "output": 0.88,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-VL-30B-A3B-Instruct": {
@@ -68186,8 +67662,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.5-27B": {
-      "input": 0.39,
-      "output": 3.9,
+      "input": 0.26,
+      "output": 2.6,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.5-35B-A3B": {
@@ -68201,8 +67677,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.5-9B": {
-      "input": 0.085,
-      "output": 0.125,
+      "input": 0.08,
+      "output": 0.118,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-27B": {
@@ -68211,8 +67687,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-35B-A3B": {
-      "input": 0.114,
-      "output": 0.857,
+      "input": 0.1,
+      "output": 0.89,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.8-2.4T-A95B": {
@@ -68225,9 +67701,9 @@
       "output": 1.35,
       "source": "modelsDev"
     },
-    "huggingface/Qwen/Qwen3.8-Flash-Next": {
+    "huggingface/RadixArk/DaisyRose-27B": {
       "input": 0.15,
-      "output": 0.5,
+      "output": 1.875,
       "source": "modelsDev"
     },
     "huggingface/reflection/Beam-1.0-501B-A23B": {
@@ -68253,11 +67729,6 @@
     "huggingface/tencent/Hy4-flash": {
       "input": 0.05,
       "output": 0.2,
-      "source": "modelsDev"
-    },
-    "huggingface/tencent/Hy4-preview": {
-      "input": 1.0425,
-      "output": 3.12625,
       "source": "modelsDev"
     },
     "huggingface/thinkingmachines/Inkling": {
@@ -68288,11 +67759,6 @@
     "huggingface/Undi95/ReMM-SLERP-L2-13B": {
       "input": 0.3,
       "output": 0.5,
-      "source": "modelsDev"
-    },
-    "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-MOPD": {
-      "input": 0.5,
-      "output": 1,
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
@@ -69812,18 +69278,10 @@
       "source": "liteLLM"
     },
     "mistral/glm-5-2": {
-      "alternatives": [
-        {
-          "cacheRead": 0.14,
-          "input": 1.4,
-          "output": 4.4,
-          "source": "liteLLM"
-        }
-      ],
       "cacheRead": 0.14,
       "input": 1.4,
       "output": 4.4,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "mistral/magistral-medium-latest": {
       "alternatives": [
@@ -70196,18 +69654,10 @@
       "source": "liteLLM"
     },
     "mistral/zai-glm-5-2": {
-      "alternatives": [
-        {
-          "cacheRead": 0.14,
-          "input": 1.4,
-          "output": 4.4,
-          "source": "liteLLM"
-        }
-      ],
       "cacheRead": 0.14,
       "input": 1.4,
       "output": 4.4,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "mistral/zai-glm-5-3": {
       "alternatives": [
@@ -70899,11 +70349,6 @@
       "output": 0,
       "source": "modelsDev"
     },
-    "novita-ai/baai/bge-reranker-v2-m3": {
-      "input": 0.01,
-      "output": 0,
-      "source": "modelsDev"
-    },
     "novita-ai/baichuan/baichuan-m2-32b": {
       "input": 0.07,
       "output": 0.07,
@@ -70913,21 +70358,6 @@
       "cacheRead": 0.07,
       "input": 0.28,
       "output": 1.13,
-      "source": "modelsDev"
-    },
-    "novita-ai/baidu/ernie-4.5-21B-a3b": {
-      "input": 0.07,
-      "output": 0.28,
-      "source": "modelsDev"
-    },
-    "novita-ai/deepseek/deepseek_v3": {
-      "input": 0.89,
-      "output": 0.89,
-      "source": "modelsDev"
-    },
-    "novita-ai/deepseek/deepseek-ocr-2": {
-      "input": 0.03,
-      "output": 0.03,
       "source": "modelsDev"
     },
     "novita-ai/deepseek/deepseek-r1-0528": {
@@ -70981,21 +70411,6 @@
       "output": 0.1,
       "source": "modelsDev"
     },
-    "novita-ai/google/gemma-3-27b-it": {
-      "input": 0.119,
-      "output": 0.2,
-      "source": "modelsDev"
-    },
-    "novita-ai/google/gemma-4-26b-a4b-it": {
-      "input": 0.13,
-      "output": 0.4,
-      "source": "modelsDev"
-    },
-    "novita-ai/google/gemma-4-31b-it": {
-      "input": 0.14,
-      "output": 0.4,
-      "source": "modelsDev"
-    },
     "novita-ai/gryphe/mythomax-l2-13b": {
       "input": 0.09,
       "output": 0.09,
@@ -71034,21 +70449,6 @@
     "novita-ai/meta-llama/llama-3.1-8b-instruct": {
       "input": 0.02,
       "output": 0.05,
-      "source": "modelsDev"
-    },
-    "novita-ai/meta-llama/llama-3.2-1b-instruct": {
-      "input": 0.02,
-      "output": 0.02,
-      "source": "modelsDev"
-    },
-    "novita-ai/meta-llama/llama-3.3-70b-instruct": {
-      "input": 0.135,
-      "output": 0.4,
-      "source": "modelsDev"
-    },
-    "novita-ai/meta-llama/llama-4-maverick-17b-128e-instruct-fp8": {
-      "input": 0.27,
-      "output": 0.85,
       "source": "modelsDev"
     },
     "novita-ai/meta-llama/llama-4-scout-17b-16e-instruct": {
@@ -71125,11 +70525,6 @@
       "output": 0.6,
       "source": "modelsDev"
     },
-    "novita-ai/minimaxai/minimax-m1-80k": {
-      "input": 0.55,
-      "output": 2.2,
-      "source": "modelsDev"
-    },
     "novita-ai/moonshotai/kimi-k2-0905": {
       "input": 0.6,
       "output": 2.5,
@@ -71144,12 +70539,6 @@
       "cacheRead": 0.15,
       "input": 0.6,
       "output": 2.5,
-      "source": "modelsDev"
-    },
-    "novita-ai/moonshotai/kimi-k2.5": {
-      "cacheRead": 0.1,
-      "input": 0.6,
-      "output": 3,
       "source": "modelsDev"
     },
     "novita-ai/moonshotai/kimi-k2.6": {
@@ -71188,11 +70577,6 @@
     "novita-ai/nousresearch/hermes-2-pro-llama-3-8b": {
       "input": 0.14,
       "output": 0.14,
-      "source": "modelsDev"
-    },
-    "novita-ai/nvidia/nemotron-3-nano-30b-a3b": {
-      "input": 0.05,
-      "output": 0.2,
       "source": "modelsDev"
     },
     "novita-ai/openai/gpt-6.1-terra": {
@@ -71276,11 +70660,6 @@
         }
       ]
     },
-    "novita-ai/openai/gpt-oss-120b": {
-      "input": 0.05,
-      "output": 0.25,
-      "source": "modelsDev"
-    },
     "novita-ai/paddlepaddle/paddleocr-vl": {
       "input": 0.02,
       "output": 0.02,
@@ -71293,16 +70672,6 @@
     },
     "novita-ai/qwen/qwen3-embedding-8b": {
       "input": 0.07,
-      "output": 0,
-      "source": "modelsDev"
-    },
-    "novita-ai/qwen/qwen3-omni-30b-a3b-thinking": {
-      "input": 0.25,
-      "output": 0.97,
-      "source": "modelsDev"
-    },
-    "novita-ai/qwen/qwen3-reranker-8b": {
-      "input": 0.05,
       "output": 0,
       "source": "modelsDev"
     },
@@ -71365,11 +70734,6 @@
       "source": "modelsDev"
     },
     "novita-ai/qwen/qwen3.5-397b-a17b": {
-      "input": 0.6,
-      "output": 3.6,
-      "source": "modelsDev"
-    },
-    "novita-ai/qwen/qwen3.6-27b": {
       "input": 0.6,
       "output": 3.6,
       "source": "modelsDev"
@@ -71455,18 +70819,6 @@
       "output": 2.501,
       "source": "modelsDev"
     },
-    "novita-ai/xiaomimimo/mimo-v2.5": {
-      "cacheRead": 0.0034,
-      "input": 0.168,
-      "output": 0.336,
-      "source": "modelsDev"
-    },
-    "novita-ai/xiaomimimo/mimo-v2.5-pro": {
-      "cacheRead": 0.0043,
-      "input": 0.522,
-      "output": 1.044,
-      "source": "modelsDev"
-    },
     "novita-ai/xiaomimimo/mimo-v2.6-flash": {
       "cacheRead": 0.0028,
       "input": 0.14,
@@ -71479,21 +70831,10 @@
       "output": 0.87,
       "source": "modelsDev"
     },
-    "novita-ai/zai-org/autoglm-phone-9b-multilingual": {
-      "input": 0.035,
-      "output": 0.138,
-      "source": "modelsDev"
-    },
     "novita-ai/zai-org/glm-4.5-air": {
       "cacheRead": 0.025,
       "input": 0.13,
       "output": 0.85,
-      "source": "modelsDev"
-    },
-    "novita-ai/zai-org/glm-4.5v": {
-      "cacheRead": 0.11,
-      "input": 0.6,
-      "output": 1.8,
       "source": "modelsDev"
     },
     "novita-ai/zai-org/glm-4.6": {
@@ -71502,22 +70843,10 @@
       "output": 2.2,
       "source": "modelsDev"
     },
-    "novita-ai/zai-org/glm-4.6v": {
-      "cacheRead": 0.055,
-      "input": 0.3,
-      "output": 0.9,
-      "source": "modelsDev"
-    },
     "novita-ai/zai-org/glm-4.7": {
       "cacheRead": 0.11,
       "input": 0.6,
       "output": 2.2,
-      "source": "modelsDev"
-    },
-    "novita-ai/zai-org/glm-4.7-flash": {
-      "cacheRead": 0.01,
-      "input": 0.07,
-      "output": 0.4,
       "source": "modelsDev"
     },
     "novita-ai/zai-org/glm-5": {
@@ -71569,16 +70898,9 @@
       "source": "modelsDev"
     },
     "novita/baai/bge-reranker-v2-m3": {
-      "alternatives": [
-        {
-          "input": 0.01,
-          "output": 0.01,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.01,
-      "output": 0,
-      "source": "modelsDev"
+      "output": 0.01,
+      "source": "liteLLM"
     },
     "novita/baichuan/baichuan-m2-32b": {
       "alternatives": [
@@ -71608,17 +70930,9 @@
       "source": "modelsDev"
     },
     "novita/baidu/ernie-4.5-21B-a3b": {
-      "alternatives": [
-        {
-          "input": 0.07,
-          "output": 0.28,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.07,
       "output": 0.28,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/baidu/ernie-4.5-21B-a3b-thinking": {
       "input": 0.07,
@@ -71646,17 +70960,9 @@
       "source": "liteLLM"
     },
     "novita/deepseek/deepseek_v3": {
-      "alternatives": [
-        {
-          "input": 0.89,
-          "output": 0.89,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.89,
       "output": 0.89,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/deepseek/deepseek-ocr": {
       "input": 0.03,
@@ -71664,16 +70970,9 @@
       "source": "liteLLM"
     },
     "novita/deepseek/deepseek-ocr-2": {
-      "alternatives": [
-        {
-          "input": 0.03,
-          "output": 0.03,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.03,
       "output": 0.03,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/deepseek/deepseek-prover-v2-671b": {
       "input": 0.7,
@@ -71868,42 +71167,19 @@
       "source": "modelsDev"
     },
     "novita/google/gemma-3-27b-it": {
-      "alternatives": [
-        {
-          "input": 0.119,
-          "output": 0.19999999999999998,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.119,
-      "output": 0.2,
-      "source": "modelsDev"
+      "output": 0.19999999999999998,
+      "source": "liteLLM"
     },
     "novita/google/gemma-4-26b-a4b-it": {
-      "alternatives": [
-        {
-          "input": 0.13,
-          "output": 0.4,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.13,
       "output": 0.4,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/google/gemma-4-31b-it": {
-      "alternatives": [
-        {
-          "input": 0.14,
-          "output": 0.4,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.14,
       "output": 0.4,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/gryphe/mythomax-l2-13b": {
       "alternatives": [
@@ -71995,16 +71271,9 @@
       "source": "modelsDev"
     },
     "novita/meta-llama/llama-3.2-1b-instruct": {
-      "alternatives": [
-        {
-          "input": 0.02,
-          "output": 0.02,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.02,
       "output": 0.02,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/meta-llama/llama-3.2-3b-instruct": {
       "input": 0.03,
@@ -72012,29 +71281,14 @@
       "source": "liteLLM"
     },
     "novita/meta-llama/llama-3.3-70b-instruct": {
-      "alternatives": [
-        {
-          "input": 0.135,
-          "output": 0.39999999999999997,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.135,
-      "output": 0.4,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "output": 0.39999999999999997,
+      "source": "liteLLM"
     },
     "novita/meta-llama/llama-4-maverick-17b-128e-instruct-fp8": {
-      "alternatives": [
-        {
-          "input": 0.27,
-          "output": 0.85,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.27,
       "output": 0.85,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/meta-llama/llama-4-scout-17b-16e-instruct": {
       "alternatives": [
@@ -72198,17 +71452,9 @@
       "source": "modelsDev"
     },
     "novita/minimaxai/minimax-m1-80k": {
-      "alternatives": [
-        {
-          "input": 0.55,
-          "output": 2.2,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.55,
       "output": 2.2,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/mistralai/mistral-nemo": {
       "input": 0.04,
@@ -72257,19 +71503,10 @@
       "source": "modelsDev"
     },
     "novita/moonshotai/kimi-k2.5": {
-      "alternatives": [
-        {
-          "cacheRead": 0.1,
-          "input": 0.6,
-          "output": 3,
-          "source": "liteLLM"
-        }
-      ],
       "cacheRead": 0.1,
       "input": 0.6,
       "output": 3,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/moonshotai/kimi-k2.6": {
       "alternatives": [
@@ -72346,17 +71583,9 @@
       "source": "modelsDev"
     },
     "novita/nvidia/nemotron-3-nano-30b-a3b": {
-      "alternatives": [
-        {
-          "input": 0.05,
-          "output": 0.2,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.05,
       "output": 0.2,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/openai/gpt-6.1-terra": {
       "cacheRead": 0.05,
@@ -72443,17 +71672,9 @@
       ]
     },
     "novita/openai/gpt-oss-120b": {
-      "alternatives": [
-        {
-          "input": 0.049999999999999996,
-          "output": 0.25,
-          "source": "liteLLM"
-        }
-      ],
-      "input": 0.05,
+      "input": 0.049999999999999996,
       "output": 0.25,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/openai/gpt-oss-20b": {
       "input": 0.04,
@@ -72587,29 +71808,14 @@
       "source": "liteLLM"
     },
     "novita/qwen/qwen3-omni-30b-a3b-thinking": {
-      "alternatives": [
-        {
-          "input": 0.25,
-          "output": 0.9700000000000001,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.25,
-      "output": 0.97,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "output": 0.9700000000000001,
+      "source": "liteLLM"
     },
     "novita/qwen/qwen3-reranker-8b": {
-      "alternatives": [
-        {
-          "input": 0.049999999999999996,
-          "output": 0.049999999999999996,
-          "source": "liteLLM"
-        }
-      ],
-      "input": 0.05,
-      "output": 0,
-      "source": "modelsDev"
+      "input": 0.049999999999999996,
+      "output": 0.049999999999999996,
+      "source": "liteLLM"
     },
     "novita/qwen/qwen3-vl-235b-a22b-instruct": {
       "input": 0.3,
@@ -72736,17 +71942,9 @@
       "source": "modelsDev"
     },
     "novita/qwen/qwen3.6-27b": {
-      "alternatives": [
-        {
-          "input": 0.6,
-          "output": 3.6,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.6,
       "output": 3.6,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/qwen/qwen3.6-35b-a3b": {
       "alternatives": [
@@ -72918,34 +72116,16 @@
       "source": "liteLLM"
     },
     "novita/xiaomimimo/mimo-v2.5": {
-      "alternatives": [
-        {
-          "cacheRead": 0.0034,
-          "input": 0.168,
-          "output": 0.336,
-          "source": "liteLLM"
-        }
-      ],
       "cacheRead": 0.0034,
       "input": 0.168,
       "output": 0.336,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/xiaomimimo/mimo-v2.5-pro": {
-      "alternatives": [
-        {
-          "cacheRead": 0.0043,
-          "input": 0.522,
-          "output": 1.044,
-          "source": "liteLLM"
-        }
-      ],
       "cacheRead": 0.0043,
       "input": 0.522,
       "output": 1.044,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/xiaomimimo/mimo-v2.6-flash": {
       "cacheRead": 0.0028,
@@ -72962,16 +72142,9 @@
       "source": "modelsDev"
     },
     "novita/zai-org/autoglm-phone-9b-multilingual": {
-      "alternatives": [
-        {
-          "input": 0.035,
-          "output": 0.13799999999999998,
-          "source": "liteLLM"
-        }
-      ],
       "input": 0.035,
-      "output": 0.138,
-      "source": "modelsDev"
+      "output": 0.13799999999999998,
+      "source": "liteLLM"
     },
     "novita/zai-org/glm-4.5": {
       "cacheRead": 0.11,
@@ -72995,19 +72168,10 @@
       "source": "modelsDev"
     },
     "novita/zai-org/glm-4.5v": {
-      "alternatives": [
-        {
-          "cacheRead": 0.11,
-          "input": 0.6,
-          "output": 1.7999999999999998,
-          "source": "liteLLM"
-        }
-      ],
       "cacheRead": 0.11,
       "input": 0.6,
-      "output": 1.8,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "output": 1.7999999999999998,
+      "source": "liteLLM"
     },
     "novita/zai-org/glm-4.6": {
       "alternatives": [
@@ -73025,19 +72189,10 @@
       "source": "modelsDev"
     },
     "novita/zai-org/glm-4.6v": {
-      "alternatives": [
-        {
-          "cacheRead": 0.055,
-          "input": 0.3,
-          "output": 0.8999999999999999,
-          "source": "liteLLM"
-        }
-      ],
       "cacheRead": 0.055,
       "input": 0.3,
-      "output": 0.9,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "output": 0.8999999999999999,
+      "source": "liteLLM"
     },
     "novita/zai-org/glm-4.7": {
       "alternatives": [
@@ -73055,19 +72210,10 @@
       "source": "modelsDev"
     },
     "novita/zai-org/glm-4.7-flash": {
-      "alternatives": [
-        {
-          "cacheRead": 0.01,
-          "input": 0.07,
-          "output": 0.4,
-          "source": "liteLLM"
-        }
-      ],
       "cacheRead": 0.01,
       "input": 0.07,
       "output": 0.4,
-      "passthroughOnly": true,
-      "source": "modelsDev"
+      "source": "liteLLM"
     },
     "novita/zai-org/glm-4.7-h": {
       "cacheRead": 0.11,
@@ -75691,13 +74837,6 @@
       "output": 2.501,
       "source": "modelsDev"
     },
-    "opencode-go/kimi-k2.7-code": {
-      "cacheRead": 0.19,
-      "input": 0.95,
-      "output": 4,
-      "passthroughOnly": true,
-      "source": "modelsDev"
-    },
     "opencode-go/kimi-k3": {
       "cacheRead": 0.3,
       "cacheWrite": 3,
@@ -77136,9 +76275,8 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-3-4b-it": {
-      "cacheRead": 0.02,
-      "input": 0.04,
-      "output": 0.049999999999999996,
+      "input": 0.049999999999999996,
+      "output": 0.09999999999999999,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
@@ -77379,9 +76517,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/mistralai/codestral-2508": {
@@ -79268,9 +78406,9 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-20b": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.09,
+      "input": 0.16999999999999998,
+      "output": 0.36,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-20b:batch": {
@@ -79279,9 +78417,9 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-safeguard-20b": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.09,
+      "input": 0.16999999999999998,
+      "output": 0.36,
       "source": "openRouter"
     },
     "openrouter/openai/o3": {
@@ -79543,9 +78681,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.072,
-      "input": 0.08,
-      "output": 0.118,
+      "cacheRead": 0.074,
+      "input": 0.082,
+      "output": 0.12100000000000001,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -86321,12 +85459,6 @@
       "cacheRead": 0.03,
       "input": 0.6,
       "output": 1.2,
-      "source": "modelsDev"
-    },
-    "synthetic/hf:moonshotai/Kimi-K3": {
-      "cacheRead": 0.45,
-      "input": 3,
-      "output": 15,
       "source": "modelsDev"
     },
     "synthetic/hf:moonshotai/Kimi-K3.1-Pro": {
