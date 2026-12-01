@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796099824693,
+  "generatedAt": 1796114293370,
   "models": [
     {
       "id": "abliterated-model",
@@ -3546,7 +3546,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 32768,
+      "maxTokens": 131072,
       "name": "Qwen3.8 27B",
       "pricing": {
         "cacheRead": 0.037500000000000006,
@@ -3723,7 +3723,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 131072,
+      "maxTokens": 262144,
       "name": "Inkling 2 Small",
       "pricing": {
         "cacheRead": 0.028499999999999998,
@@ -4267,7 +4267,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 131072,
+      "maxTokens": 262144,
       "name": "Inkling 2 Small",
       "pricing": {
         "cacheRead": 0.03,
@@ -6692,11 +6692,11 @@
       "maxTokens": 65536,
       "name": "GPT OSS 120B",
       "pricing": {
-        "cacheRead": 0.075,
+        "cacheRead": 0.17,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.15,
-        "output": 0.6,
+        "input": 0.33,
+        "output": 0.71,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -6720,11 +6720,11 @@
       "maxTokens": 65536,
       "name": "GPT OSS 20B",
       "pricing": {
-        "cacheRead": 0.0375,
+        "cacheRead": 0.09,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.075,
-        "output": 0.3,
+        "input": 0.17,
+        "output": 0.36,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -6748,11 +6748,11 @@
       "maxTokens": 65536,
       "name": "Safety GPT OSS 20B",
       "pricing": {
-        "cacheRead": 0.0375,
+        "cacheRead": 0.09,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.075,
-        "output": 0.3,
+        "input": 0.17,
+        "output": 0.36,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -6984,7 +6984,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 943718,
+      "maxTokens": 384000,
       "name": "DeepSeek: DeepSeek Flash Latest",
       "pricing": {
         "cacheRead": 0.007,
@@ -7008,11 +7008,11 @@
       "maxTokens": 393216,
       "name": "DeepSeek: DeepSeek Pro Latest",
       "pricing": {
-        "cacheRead": 0.0999,
+        "cacheRead": 0.097,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.0999,
-        "output": 5,
+        "input": 0.111,
+        "output": 4.3,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -7041,6 +7041,29 @@
       "reasoning": true
     },
     {
+      "id": "~google/gemini-carbon-latest",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "document",
+        "image",
+        "text"
+      ],
+      "maxTokens": 943718,
+      "name": "Google: Gemini Carbon Latest",
+      "pricing": {
+        "cacheRead": 0.1,
+        "cacheWrite": 0.1875,
+        "currency": "USD",
+        "input": 2,
+        "output": 10,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "~google/gemini-flash-latest",
       "provider": "kilocode",
       "contextWindow": 1048576,
@@ -7057,6 +7080,52 @@
         "currency": "USD",
         "input": 1.5,
         "output": 7.5,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "~google/gemini-hydrogen-latest",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "document",
+        "image",
+        "text"
+      ],
+      "maxTokens": 943718,
+      "name": "Google: Gemini Hydrogen Latest",
+      "pricing": {
+        "cacheRead": 0.075,
+        "cacheWrite": 0.041667,
+        "currency": "USD",
+        "input": 1.5,
+        "output": 7.5,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "~google/gemini-neon-latest",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "document",
+        "image",
+        "text"
+      ],
+      "maxTokens": 65536,
+      "name": "Google: Gemini Neon Latest",
+      "pricing": {
+        "cacheRead": 0.15,
+        "cacheWrite": 0.041667,
+        "currency": "USD",
+        "input": 3,
+        "output": 15,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -7102,6 +7171,28 @@
         "currency": "USD",
         "input": 3,
         "output": 15,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 943718,
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "pricing": {
+        "cacheRead": 0.2,
+        "cacheWrite": 5,
+        "currency": "USD",
+        "input": 4,
+        "output": 20,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -8413,7 +8504,7 @@
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.888188,
-        "output": 1.5069,
+        "output": 1.5082,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -8427,14 +8518,14 @@
       "input": [
         "text"
       ],
-      "maxTokens": 393216,
+      "maxTokens": 943718,
       "name": "DeepSeek V4 Pro 0813",
       "pricing": {
-        "cacheRead": 0.0999,
+        "cacheRead": 0.097,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.0999,
-        "output": 5,
+        "input": 0.111,
+        "output": 4.3,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -8471,7 +8562,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 393216,
+      "maxTokens": 384000,
       "name": "DeepSeek V4.1 Flash 1017",
       "pricing": {
         "cacheRead": 0.007,
@@ -9062,7 +9153,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 16384,
+      "maxTokens": 117964,
       "name": "Gemma 3 27B IT",
       "pricing": {
         "cacheRead": 0,
@@ -9087,11 +9178,11 @@
       "maxTokens": 235929,
       "name": "Gemma 4 26B A4B IT",
       "pricing": {
-        "cacheRead": 0.0125,
+        "cacheRead": 0.021,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.04704,
-        "output": 0.16954,
+        "input": 0.041,
+        "output": 0.148,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -9283,6 +9374,28 @@
         "currency": "USD",
         "input": 0.3,
         "output": 0.9,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "inclusionai/ling-3.2-air",
+      "provider": "kilocode",
+      "contextWindow": 262144,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 32768,
+      "name": "inclusionAI: Ling 3.2 Air",
+      "pricing": {
+        "cacheRead": 0.05,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.5,
+        "output": 1,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -10582,11 +10695,11 @@
       "maxTokens": 235929,
       "name": "Kimi K2.7 Code",
       "pricing": {
-        "cacheRead": 0.12,
+        "cacheRead": 0.15,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.6,
-        "output": 3,
+        "input": 0.63,
+        "output": 3.5,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -10727,54 +10840,6 @@
       "reasoning": true
     },
     {
-      "id": "nex-agi/nex-n2.5-pro",
-      "provider": "kilocode",
-      "contextWindow": 262144,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 235929,
-      "name": "Nex AGI: Nex-N2.5-Pro",
-      "pricing": {
-        "cacheRead": 0.015,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.075,
-        "output": 0.25,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "kilocode no longer lists this model in its public model inventory."
-    },
-    {
-      "id": "nex-agi/nex-n2.6",
-      "provider": "kilocode",
-      "contextWindow": 262144,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 235929,
-      "name": "Nex AGI: Nex-N2.6",
-      "pricing": {
-        "cacheRead": 0.03,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.15,
-        "output": 0.5,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "kilocode no longer lists this model in its public model inventory."
-    },
-    {
       "id": "nvidia/nemotron-3-nano-30b-a3b",
       "provider": "kilocode",
       "contextWindow": 262144,
@@ -10909,7 +10974,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 131072,
+      "maxTokens": 943718,
       "name": "NVIDIA: Nemotron 3.5 Super VL",
       "pricing": {
         "cacheRead": 0.01,
@@ -13212,29 +13277,6 @@
       "reasoning": false
     },
     {
-      "id": "qwen/qwen-3-14b",
-      "provider": "kilocode",
-      "contextWindow": 40960,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 16384,
-      "name": "Qwen: Qwen3-14B",
-      "pricing": {
-        "cacheRead": 0,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.12,
-        "output": 0.24,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "kilocode no longer lists this model in its public model inventory."
-    },
-    {
       "id": "qwen/qwen-plus",
       "provider": "kilocode",
       "contextWindow": 1000000,
@@ -13268,8 +13310,8 @@
         "cacheRead": 0,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.096,
-        "output": 0.192,
+        "input": 0.12,
+        "output": 0.24,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -14116,7 +14158,7 @@
       "input": [
         "text"
       ],
-      "maxTokens": 943718,
+      "maxTokens": 131072,
       "name": "Reflection: Beam 1.0 501B A23B",
       "pricing": {
         "cacheRead": 0.05,
@@ -14288,11 +14330,11 @@
       "maxTokens": 65536,
       "name": "Sakana Namazu",
       "pricing": {
-        "cacheRead": 0.15,
+        "cacheRead": 0.3,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.95,
-        "output": 4,
+        "input": 1.9,
+        "output": 6,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -14329,6 +14371,28 @@
         "currency": "USD",
         "input": 0.2,
         "output": 1.15,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "stepfun/step-5",
+      "provider": "kilocode",
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 64000,
+      "name": "StepFun: Step 5",
+      "pricing": {
+        "cacheRead": 0.1,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1,
+        "output": 2.7,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -14414,8 +14478,8 @@
         "cacheRead": 0.003,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.07,
-        "output": 0.281,
+        "input": 0.05,
+        "output": 0.2,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -15176,11 +15240,11 @@
       "maxTokens": 943718,
       "name": "GLM-5.2",
       "pricing": {
-        "cacheRead": 0.14,
+        "cacheRead": 0.006,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 1.4,
-        "output": 4.4,
+        "input": 0.007,
+        "output": 5.8,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -18421,7 +18485,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 131072,
+      "maxTokens": 262144,
       "name": "Inkling 2 Small",
       "pricing": {
         "status": "unknown"
@@ -23542,7 +23606,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 131072,
+      "maxTokens": 262144,
       "name": "Inkling 2 Small",
       "pricing": {
         "cacheRead": 0.03,
@@ -27400,7 +27464,7 @@
         "image",
         "document"
       ],
-      "maxTokens": 32768,
+      "maxTokens": 131072,
       "name": "Qwen3.8 27B",
       "pricing": {
         "cacheRead": 0.059,
@@ -36704,10 +36768,10 @@
       "source": "modelsDev"
     },
     "kilocode/google/gemini-2.5-flash": {
-      "cacheRead": 0.03,
+      "cacheRead": 0.015,
       "cacheWrite": 0.041667,
-      "input": 0.3,
-      "output": 2.5,
+      "input": 0.15,
+      "output": 1.25,
       "source": "modelsDev"
     },
     "kilocode/google/gemini-2.5-flash-image": {
@@ -36725,10 +36789,10 @@
       "source": "modelsDev"
     },
     "kilocode/google/gemini-2.5-pro": {
-      "cacheRead": 0.125,
+      "cacheRead": 0.0625,
       "cacheWrite": 0.1875,
-      "input": 1.25,
-      "output": 10,
+      "input": 0.625,
+      "output": 5,
       "source": "modelsDev"
     },
     "kilocode/google/gemini-3-pro-image-preview": {
@@ -36829,16 +36893,6 @@
       "output": 6,
       "source": "modelsDev"
     },
-    "kilocode/moondream/moondream3-preview": {
-      "input": 0.3,
-      "output": 2.5,
-      "source": "modelsDev"
-    },
-    "kilocode/moondream/moondream3.1-9b-a2b": {
-      "input": 0.3,
-      "output": 2.5,
-      "source": "modelsDev"
-    },
     "kilocode/morph/morph-v3-fast": {
       "input": 0.8,
       "output": 1.2,
@@ -36847,12 +36901,6 @@
     "kilocode/morph/morph-v3-large": {
       "input": 0.9,
       "output": 1.9,
-      "source": "modelsDev"
-    },
-    "kilocode/nex-agi/nex-n2.5-mini": {
-      "cacheRead": 0.0025,
-      "input": 0.025,
-      "output": 0.1,
       "source": "modelsDev"
     },
     "kilocode/nousresearch/hermes-4-405b": {
@@ -36922,9 +36970,9 @@
       "source": "modelsDev"
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.03825,
-      "input": 0.0425,
-      "output": 0.0625,
+      "cacheRead": 0.027,
+      "input": 0.03,
+      "output": 0.044,
       "source": "modelsDev"
     },
     "kilocode/rekaai/reka-flash-3": {
@@ -39671,9 +39719,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.042499999999999996,
-      "input": 0.0765,
-      "output": 0.255,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.09,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
@@ -42029,9 +42077,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.074,
-      "input": 0.082,
-      "output": 0.12100000000000001,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -44436,7 +44484,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "8955a36d0f2a5fadadb5f49bddc88101daff13d6",
+  "sourceCommit": "d55ddb60fdefbb5ffe7223853488116a987c7472",
   "upstreamPricing": {
     "abliteration/abliterated-model": {
       "cacheRead": 0.09999999999999999,
@@ -67188,9 +67236,9 @@
           "source": "liteLLM"
         }
       ],
-      "cacheRead": 0.075,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.17,
+      "input": 0.33,
+      "output": 0.71,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
@@ -67203,9 +67251,9 @@
           "source": "liteLLM"
         }
       ],
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.09,
+      "input": 0.17,
+      "output": 0.36,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
@@ -67218,9 +67266,9 @@
           "source": "liteLLM"
         }
       ],
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.09,
+      "input": 0.17,
+      "output": 0.36,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
@@ -67326,8 +67374,8 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Flash": {
-      "input": 0.07,
-      "output": 0.14,
+      "input": 0.09,
+      "output": 0.18,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Flash-0731": {
@@ -67491,8 +67539,8 @@
       "source": "modelsDev"
     },
     "huggingface/MiniMaxAI/MiniMax-M3.1-Flash": {
-      "input": 0.135,
-      "output": 0.54,
+      "input": 0.075,
+      "output": 0.3,
       "source": "modelsDev"
     },
     "huggingface/mistralai/Mistral-Large-4-1T-A52B": {
@@ -67592,8 +67640,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-14B": {
-      "input": 0.12,
-      "output": 0.24,
+      "input": 0.17,
+      "output": 0.34,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-235B-A22B-Instruct-2507": {
@@ -67677,8 +67725,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.5-9B": {
-      "input": 0.08,
-      "output": 0.118,
+      "input": 0.085,
+      "output": 0.125,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-27B": {
@@ -67792,8 +67840,8 @@
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.2": {
-      "input": 0.0069,
-      "output": 2.61,
+      "input": 0.5625,
+      "output": 1.8,
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.3": {
@@ -76280,9 +76328,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.042499999999999996,
-      "input": 0.0765,
-      "output": 0.255,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.09,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
@@ -78681,9 +78729,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.074,
-      "input": 0.082,
-      "output": 0.12100000000000001,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
