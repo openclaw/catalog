@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796186168156,
+  "generatedAt": 1796200716486,
   "models": [
     {
       "id": "abliterated-model",
@@ -7681,7 +7681,8 @@
       "provider": "kilocode",
       "contextWindow": 1048576,
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "maxTokens": 131072,
       "name": "Z.ai: GLM Latest",
@@ -8838,11 +8839,11 @@
       "maxTokens": 393216,
       "name": "DeepSeek V4 Pro",
       "pricing": {
-        "cacheRead": 0.21,
+        "cacheRead": 0.2,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.75386,
-        "output": 1.5099,
+        "input": 0.888188,
+        "output": 1.5082,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -9741,30 +9742,6 @@
       "reasoning": true
     },
     {
-      "id": "inclusionai/ling-3.2-flash",
-      "provider": "kilocode",
-      "contextWindow": 1048576,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 262144,
-      "name": "inclusionAI: Ling 3.2 Flash",
-      "pricing": {
-        "cacheRead": 0.06,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.3,
-        "output": 0.9,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "kilocode no longer lists this model in its public model inventory."
-    },
-    {
       "id": "inclusionai/lingsante-3.1-air-vl",
       "provider": "kilocode",
       "contextWindow": 131072,
@@ -10421,11 +10398,11 @@
       "maxTokens": 131072,
       "name": "MiniMax: MiniMax M3.1 Flash",
       "pricing": {
-        "cacheRead": 0.0075,
+        "cacheRead": 0.011,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.075,
-        "output": 0.3,
+        "input": 0.11,
+        "output": 0.44,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -14955,7 +14932,7 @@
         "text"
       ],
       "maxTokens": 131072,
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "pricing": {
         "cacheRead": 0.01,
         "cacheWrite": 0,
@@ -15747,6 +15724,28 @@
         "currency": "USD",
         "input": 1.68,
         "output": 5.28,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 943718,
+      "name": "Z.ai: GLM 5.4",
+      "pricing": {
+        "cacheRead": 0.26,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1.4,
+        "output": 4.4,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -25589,27 +25588,6 @@
       "reasoning": true
     },
     {
-      "id": "deepseek-v4-flash-0731",
-      "provider": "venice",
-      "contextWindow": 1000000,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 262144,
-      "name": "DeepSeek V4 Flash 0731",
-      "pricing": {
-        "cacheRead": 0.028,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.13,
-        "output": 0.26,
-        "source": "venice",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true
-    },
-    {
       "id": "deepseek-v4-flash-0731-fast",
       "provider": "venice",
       "contextWindow": 1000000,
@@ -26616,27 +26594,6 @@
         "currency": "USD",
         "input": 0.2,
         "output": 0.5,
-        "source": "venice",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true
-    },
-    {
-      "id": "nvidia-nemotron-3-ultra-550b-a55b",
-      "provider": "venice",
-      "contextWindow": 256000,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 32768,
-      "name": "NVIDIA Nemotron 3 Ultra",
-      "pricing": {
-        "cacheRead": 0.1,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.5,
-        "output": 2.2,
         "source": "venice",
         "status": "known",
         "unit": "million_tokens"
@@ -35047,6 +35004,28 @@
       "reasoning": true
     },
     {
+      "id": "zai/glm-5.4",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 262144,
+      "name": "GLM 5.4",
+      "pricing": {
+        "cacheRead": 0.14,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1.4,
+        "output": 4.4,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "zai/glm-5v-turbo",
       "provider": "vercel-ai-gateway",
       "contextWindow": 200000,
@@ -36824,7 +36803,14 @@
       "maxTokens": 131072,
       "name": "GLM-5.4",
       "pricing": {
-        "status": "unknown"
+        "cacheRead": 0.26,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1.4,
+        "output": 4.4,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
       },
       "reasoning": true,
       "thinkingLevelMap": {
@@ -38244,9 +38230,9 @@
       "source": "modelsDev"
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.034,
-      "input": 0.038,
-      "output": 0.056,
+      "cacheRead": 0.03825,
+      "input": 0.0425,
+      "output": 0.0625,
       "source": "modelsDev"
     },
     "kilocode/rekaai/reka-flash-3": {
@@ -39923,9 +39909,9 @@
       "source": "openRouter"
     },
     "openrouter/~z-ai/glm-latest": {
-      "cacheRead": 0.0703,
-      "input": 0.0698,
-      "output": 1.32,
+      "cacheRead": 0.07440000000000001,
+      "input": 0.39999999999999997,
+      "output": 2.464,
       "source": "openRouter"
     },
     "openrouter/aion-labs/aion-2.0": {
@@ -40836,9 +40822,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.042499999999999996,
-      "input": 0.0765,
-      "output": 0.255,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.09,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
@@ -40970,9 +40956,9 @@
       "source": "openRouter"
     },
     "openrouter/meta/muse-glimmer-30b": {
-      "cacheRead": 0.04,
-      "input": 0.3,
-      "output": 1.2,
+      "cacheRead": 0.03,
+      "input": 0.25,
+      "output": 1.1,
       "source": "openRouter"
     },
     "openrouter/meta/muse-glimmer-30b:batch": {
@@ -41316,11 +41302,6 @@
       "output": 60,
       "source": "openRouter"
     },
-    "openrouter/openai/gpt-4-turbo:batch": {
-      "input": 5,
-      "output": 15,
-      "source": "openRouter"
-    },
     "openrouter/openai/gpt-4.1": {
       "cacheRead": 0.5,
       "input": 2,
@@ -41343,12 +41324,6 @@
       "cacheRead": 0.03,
       "input": 0.09999999999999999,
       "output": 0.39999999999999997,
-      "source": "openRouter"
-    },
-    "openrouter/openai/gpt-4.1-nano:batch": {
-      "cacheRead": 0.012499999999999999,
-      "input": 0.049999999999999996,
-      "output": 0.19999999999999998,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-4.1:batch": {
@@ -42934,12 +42909,6 @@
       "output": 8,
       "source": "openRouter"
     },
-    "openrouter/openai/o3-mini:batch": {
-      "cacheRead": 0.275,
-      "input": 0.55,
-      "output": 2.2,
-      "source": "openRouter"
-    },
     "openrouter/openai/o3-pro": {
       "input": 20,
       "output": 80,
@@ -42949,12 +42918,6 @@
       "cacheRead": 0.25,
       "input": 1,
       "output": 4,
-      "source": "openRouter"
-    },
-    "openrouter/openai/o4-mini:batch": {
-      "cacheRead": 0.1375,
-      "input": 0.55,
-      "output": 2.2,
       "source": "openRouter"
     },
     "openrouter/particle-ai/particle-1": {
@@ -44081,6 +44044,12 @@
       "output": 1.249,
       "source": "openRouter"
     },
+    "openrouter/z-ai/glm-5.4": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
+      "source": "openRouter"
+    },
     "openrouter/z-ai/glm-5v-turbo": {
       "cacheRead": 0.24,
       "input": 1.2,
@@ -44860,6 +44829,12 @@
       "output": 1.2,
       "source": "venice"
     },
+    "venice/deepseek-v4-flash-0731": {
+      "cacheRead": 0.028,
+      "input": 0.13,
+      "output": 0.26,
+      "source": "venice"
+    },
     "venice/e2ee-deepseek-v4-1-flash-1017": {
       "cacheRead": 0.006,
       "input": 0.3,
@@ -44959,6 +44934,12 @@
     "venice/nvidia-nemotron-3-nano-30b-a3b": {
       "input": 0.075,
       "output": 0.3,
+      "source": "venice"
+    },
+    "venice/nvidia-nemotron-3-ultra-550b-a55b": {
+      "cacheRead": 0.1,
+      "input": 0.5,
+      "output": 2.2,
       "source": "venice"
     },
     "venice/openai-gpt-4o-2024-11-20": {
@@ -45286,10 +45267,12 @@
         "google/gemini-3.8-flash",
         "openai/gpt-6-luna",
         "qwen/qwen4-max",
+        "z-ai/glm-5.4",
         "moonshotai/kimi-k3.1-pro",
         "anthropic/claude-haiku-5.5",
         "deepseek/deepseek-v4-pro",
         "stepfun/step-5",
+        "amazon/ergo-1.0",
         "z-ai/glm-5.3-flash",
         "qwen/qwen3.8-27b",
         "mistralai/mistral-large-4-0",
@@ -45525,10 +45508,12 @@
         "google/gemini-3.8-flash",
         "openai/gpt-6-luna",
         "alibaba/qwen4-max",
+        "zai/glm-5.4",
         "moonshotai/kimi-k3.1-pro",
         "anthropic/claude-haiku-5.5",
         "deepseek/deepseek-v4-pro",
         "stepfun/step-5",
+        "amazon/ergo-1.0",
         "zai/glm-5.3-flash",
         "alibaba/qwen3.8-27b",
         "mistral/mistral-large-4",
@@ -45586,7 +45571,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "28eea3b956bf3db91cfce90e5b35ad9e08f5cc41",
+  "sourceCommit": "93f05596e9da9430b181de2dcc186f93bed22691",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -51331,8 +51316,8 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Flash": {
-      "input": 0.09,
-      "output": 0.18,
+      "input": 0.025,
+      "output": 0.225,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Flash-0731": {
@@ -51346,8 +51331,8 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "input": 0.75386,
-      "output": 1.5099,
+      "input": 0.888188,
+      "output": 1.5082,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -51496,8 +51481,8 @@
       "source": "modelsDev"
     },
     "huggingface/MiniMaxAI/MiniMax-M3.1-Flash": {
-      "input": 0.075,
-      "output": 0.3,
+      "input": 0.11,
+      "output": 0.44,
       "source": "modelsDev"
     },
     "huggingface/mistralai/Mistral-Large-4-1T-A52B": {
@@ -51682,8 +51667,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.5-9B": {
-      "input": 0.085,
-      "output": 0.125,
+      "input": 0.083,
+      "output": 0.122,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-27B": {
@@ -54772,9 +54757,9 @@
       "source": "openRouter"
     },
     "openrouter/~z-ai/glm-latest": {
-      "cacheRead": 0.0703,
-      "input": 0.0698,
-      "output": 1.32,
+      "cacheRead": 0.07440000000000001,
+      "input": 0.39999999999999997,
+      "output": 2.464,
       "source": "openRouter"
     },
     "openrouter/aion-labs/aion-2.0": {
@@ -55685,9 +55670,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.042499999999999996,
-      "input": 0.0765,
-      "output": 0.255,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.09,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
@@ -55819,9 +55804,9 @@
       "source": "openRouter"
     },
     "openrouter/meta/muse-glimmer-30b": {
-      "cacheRead": 0.04,
-      "input": 0.3,
-      "output": 1.2,
+      "cacheRead": 0.03,
+      "input": 0.25,
+      "output": 1.1,
       "source": "openRouter"
     },
     "openrouter/meta/muse-glimmer-30b:batch": {
@@ -56165,11 +56150,6 @@
       "output": 60,
       "source": "openRouter"
     },
-    "openrouter/openai/gpt-4-turbo:batch": {
-      "input": 5,
-      "output": 15,
-      "source": "openRouter"
-    },
     "openrouter/openai/gpt-4.1": {
       "cacheRead": 0.5,
       "input": 2,
@@ -56192,12 +56172,6 @@
       "cacheRead": 0.03,
       "input": 0.09999999999999999,
       "output": 0.39999999999999997,
-      "source": "openRouter"
-    },
-    "openrouter/openai/gpt-4.1-nano:batch": {
-      "cacheRead": 0.012499999999999999,
-      "input": 0.049999999999999996,
-      "output": 0.19999999999999998,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-4.1:batch": {
@@ -57783,12 +57757,6 @@
       "output": 8,
       "source": "openRouter"
     },
-    "openrouter/openai/o3-mini:batch": {
-      "cacheRead": 0.275,
-      "input": 0.55,
-      "output": 2.2,
-      "source": "openRouter"
-    },
     "openrouter/openai/o3-pro": {
       "input": 20,
       "output": 80,
@@ -57798,12 +57766,6 @@
       "cacheRead": 0.25,
       "input": 1,
       "output": 4,
-      "source": "openRouter"
-    },
-    "openrouter/openai/o4-mini:batch": {
-      "cacheRead": 0.1375,
-      "input": 0.55,
-      "output": 2.2,
       "source": "openRouter"
     },
     "openrouter/particle-ai/particle-1": {
@@ -58928,6 +58890,12 @@
       "cacheRead": 0.061000000000000006,
       "input": 0.28,
       "output": 1.249,
+      "source": "openRouter"
+    },
+    "openrouter/z-ai/glm-5.4": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5v-turbo": {
@@ -63869,6 +63837,13 @@
       "cacheRead": 0.075,
       "input": 0.37,
       "output": 1.25,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "zai/glm-5.4": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
