@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796157208519,
+  "generatedAt": 1796173106016,
   "models": [
     {
       "id": "abliterated-model",
@@ -7803,6 +7803,27 @@
       "reasoning": true
     },
     {
+      "id": "amazon/ergo-1.0",
+      "provider": "kilocode",
+      "contextWindow": 1048568,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 131072,
+      "name": "Ergo 1.0",
+      "pricing": {
+        "cacheRead": 0.03,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1,
+        "output": 3,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "amazon/nova-2-lite-v1",
       "provider": "kilocode",
       "contextWindow": 1000000,
@@ -14503,7 +14524,9 @@
       "pricing": {
         "status": "unknown"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "kilocode no longer lists this model in its public model inventory."
     },
     {
       "id": "rekaai/reka-edge",
@@ -15495,7 +15518,7 @@
     {
       "id": "z-ai/glm-4.7-flashx",
       "provider": "kilocode",
-      "contextWindow": 200000,
+      "contextWindow": 202752,
       "input": [
         "text"
       ],
@@ -18510,7 +18533,7 @@
     {
       "id": "zai-org/glm-4.6",
       "provider": "novita",
-      "contextWindow": 204800,
+      "contextWindow": 202752,
       "input": [
         "text"
       ],
@@ -18531,7 +18554,7 @@
     {
       "id": "zai-org/glm-4.7",
       "provider": "novita",
-      "contextWindow": 204800,
+      "contextWindow": 202752,
       "input": [
         "text"
       ],
@@ -18772,6 +18795,20 @@
       ],
       "maxTokens": 8192,
       "name": "Nemotron 3 Ultra 550B",
+      "pricing": {
+        "status": "unknown"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "nvidia/nemotron-3.5-bolt-e4b",
+      "provider": "nvidia",
+      "contextWindow": 65536,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 65536,
+      "name": "Nemotron 3.5 Bolt E4B",
       "pricing": {
         "status": "unknown"
       },
@@ -28156,7 +28193,7 @@
     {
       "id": "z-ai-glm-5-turbo",
       "provider": "venice",
-      "contextWindow": 200000,
+      "contextWindow": 202752,
       "input": [
         "text"
       ],
@@ -28177,7 +28214,7 @@
     {
       "id": "z-ai-glm-5v-turbo",
       "provider": "venice",
-      "contextWindow": 200000,
+      "contextWindow": 202752,
       "input": [
         "text",
         "image"
@@ -33731,7 +33768,9 @@
       "pricing": {
         "status": "unknown"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "vercel-ai-gateway no longer lists this model in its public model inventory."
     },
     {
       "id": "sakana/fugu-max",
@@ -34746,7 +34785,7 @@
     {
       "id": "zai/glm-4.7-flash",
       "provider": "vercel-ai-gateway",
-      "contextWindow": 200000,
+      "contextWindow": 202752,
       "input": [
         "text"
       ],
@@ -34767,7 +34806,7 @@
     {
       "id": "zai/glm-4.7-flashx",
       "provider": "vercel-ai-gateway",
-      "contextWindow": 200000,
+      "contextWindow": 202752,
       "input": [
         "text"
       ],
@@ -35001,7 +35040,7 @@
     {
       "id": "zai/glm-5v-turbo",
       "provider": "vercel-ai-gateway",
-      "contextWindow": 200000,
+      "contextWindow": 202752,
       "input": [
         "text",
         "image",
@@ -36447,7 +36486,7 @@
     {
       "id": "glm-4.6",
       "provider": "zai",
-      "contextWindow": 204800,
+      "contextWindow": 202752,
       "input": [
         "text"
       ],
@@ -36468,7 +36507,7 @@
     {
       "id": "glm-4.6v",
       "provider": "zai",
-      "contextWindow": 128000,
+      "contextWindow": 131072,
       "input": [
         "text",
         "image"
@@ -36490,7 +36529,7 @@
     {
       "id": "glm-4.6v-flash",
       "provider": "zai",
-      "contextWindow": 128000,
+      "contextWindow": 131072,
       "input": [
         "text",
         "image"
@@ -36505,7 +36544,7 @@
     {
       "id": "glm-4.7",
       "provider": "zai",
-      "contextWindow": 204800,
+      "contextWindow": 202752,
       "input": [
         "text"
       ],
@@ -36526,7 +36565,7 @@
     {
       "id": "glm-4.7-flash",
       "provider": "zai",
-      "contextWindow": 200000,
+      "contextWindow": 202752,
       "input": [
         "text"
       ],
@@ -36540,7 +36579,7 @@
     {
       "id": "glm-4.7-flashx",
       "provider": "zai",
-      "contextWindow": 200000,
+      "contextWindow": 202752,
       "input": [
         "text"
       ],
@@ -36561,7 +36600,7 @@
     {
       "id": "glm-5",
       "provider": "zai",
-      "contextWindow": 204800,
+      "contextWindow": 202752,
       "input": [
         "text"
       ],
@@ -36702,11 +36741,13 @@
     {
       "id": "glm-5.3-flashx",
       "provider": "zai",
-      "contextWindow": 1000000,
+      "compat": {
+        "codeMode": "preferred"
+      },
+      "contextWindow": 1048576,
       "input": [
         "text",
-        "image",
-        "document"
+        "image"
       ],
       "maxTokens": 131072,
       "name": "GLM-5.3-FlashX",
@@ -36725,11 +36766,13 @@
     {
       "id": "glm-5.3-flashx-legal",
       "provider": "zai",
-      "contextWindow": 1000000,
+      "compat": {
+        "codeMode": "preferred"
+      },
+      "contextWindow": 1048576,
       "input": [
         "text",
-        "image",
-        "document"
+        "image"
       ],
       "maxTokens": 131072,
       "name": "GLM-5.3-FlashX-Legal",
@@ -37966,13 +38009,6 @@
     "kilocode/aion-labs/aion-rp-llama-3.1-8b": {
       "input": 0.8,
       "output": 1.6,
-      "source": "modelsDev"
-    },
-    "kilocode/amazon/ergo-1.0": {
-      "cacheRead": 0.03,
-      "cacheWrite": 1.25,
-      "input": 1,
-      "output": 3,
       "source": "modelsDev"
     },
     "kilocode/amazon/nova-premier-v1": {
@@ -39668,9 +39704,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-v4-flash-latest": {
-      "cacheRead": 0.001442,
-      "input": 0.04532,
-      "output": 0.13596,
+      "cacheRead": 0.035,
+      "input": 0.045599999999999995,
+      "output": 0.27,
       "source": "openRouter"
     },
     "openrouter/~google/gemini-carbon-latest": {
@@ -40368,9 +40404,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-flash": {
-      "cacheRead": 0.018,
-      "input": 0.09,
-      "output": 0.18,
+      "cacheRead": 0.024,
+      "input": 0.12,
+      "output": 0.16999999999999998,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-flash-0731": {
@@ -40392,9 +40428,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.19999999999999998,
-      "input": 0.80627,
-      "output": 1.5510000000000002,
+      "cacheRead": 0.21,
+      "input": 0.75386,
+      "output": 1.5099,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -41245,9 +41281,9 @@
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
-      "cacheRead": 0.04,
-      "input": 0.07,
-      "output": 0.19999999999999998,
+      "cacheRead": 0.01,
+      "input": 0.049999999999999996,
+      "output": 0.16,
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-super-vl": {
@@ -42856,9 +42892,9 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-120b": {
-      "cacheRead": 0.049999999999999996,
-      "input": 0.049999999999999996,
-      "output": 0.25,
+      "cacheRead": 0.03,
+      "input": 0.03,
+      "output": 0.187,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-120b:batch": {
@@ -43137,9 +43173,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.074,
-      "input": 0.083,
-      "output": 0.12200000000000001,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -43201,8 +43237,9 @@
       ]
     },
     "openrouter/qwen/qwen3.6-27b": {
-      "input": 0.32,
-      "output": 3.1999999999999997,
+      "cacheRead": 0.024999999999999998,
+      "input": 0.25,
+      "output": 2,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
@@ -43550,9 +43587,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy3": {
-      "cacheRead": 0.020625,
-      "input": 0.0825,
-      "output": 0.33,
+      "cacheRead": 0.032999999999999995,
+      "input": 0.13199999999999998,
+      "output": 0.5279999999999999,
       "source": "openRouter"
     },
     "openrouter/tencent/hy4": {
@@ -43568,9 +43605,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy4-preview": {
-      "cacheRead": 0.0378,
-      "input": 0.7505999999999999,
-      "output": 2.2509,
+      "cacheRead": 0.041999999999999996,
+      "input": 0.834,
+      "output": 2.501,
       "source": "openRouter"
     },
     "openrouter/thedrummer/cydonia-24b-v4.1": {
@@ -44001,8 +44038,8 @@
     },
     "openrouter/z-ai/glm-5.3-flash": {
       "cacheRead": 0.03,
-      "input": 0.0356,
-      "output": 0.08149999999999999,
+      "input": 0.15,
+      "output": 0.5,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
@@ -44801,6 +44838,12 @@
       "output": 4.4,
       "source": "modelsDev"
     },
+    "venice/amazon-ergo-1-0": {
+      "cacheRead": 0.03,
+      "input": 1,
+      "output": 3,
+      "source": "venice"
+    },
     "venice/claude-opus-4-5": {
       "cacheRead": 0.5,
       "cacheWrite": 6.25,
@@ -44897,12 +44940,6 @@
           ]
         }
       ]
-    },
-    "venice/hy4-preview": {
-      "cacheRead": 0.0525,
-      "input": 1.0425,
-      "output": 3.12625,
-      "source": "venice"
     },
     "venice/minimax-m25": {
       "cacheRead": 0.03,
@@ -45546,7 +45583,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "40e7309c0b3aba2cf190df6a6223286586156735",
+  "sourceCommit": "dcd902b6a6ee7a8c417c0f59a531046f6767773e",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -46537,6 +46574,13 @@
     "amazon-bedrock/eu.mistral.pixtral-large-2502-v1:0": {
       "input": 2,
       "output": 6,
+      "source": "modelsDev"
+    },
+    "amazon-bedrock/global.amazon.ergo-1.0": {
+      "cacheRead": 0.03,
+      "cacheWrite": 1.25,
+      "input": 1,
+      "output": 3,
       "source": "modelsDev"
     },
     "amazon-bedrock/global.amazon.nova-2-lite-v1:0": {
@@ -47662,6 +47706,13 @@
     "amazon-bedrock/us-gov.openai.gpt-oss-20b-1:0": {
       "input": 0.084,
       "output": 0.36,
+      "source": "modelsDev"
+    },
+    "amazon-bedrock/us.amazon.ergo-1.0": {
+      "cacheRead": 0.033,
+      "cacheWrite": 1.375,
+      "input": 1.1,
+      "output": 3.3,
       "source": "modelsDev"
     },
     "amazon-bedrock/us.amazon.nova-2-lite-v1:0": {
@@ -54509,9 +54560,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-v4-flash-latest": {
-      "cacheRead": 0.001442,
-      "input": 0.04532,
-      "output": 0.13596,
+      "cacheRead": 0.035,
+      "input": 0.045599999999999995,
+      "output": 0.27,
       "source": "openRouter"
     },
     "openrouter/~google/gemini-carbon-latest": {
@@ -55209,9 +55260,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-flash": {
-      "cacheRead": 0.018,
-      "input": 0.09,
-      "output": 0.18,
+      "cacheRead": 0.024,
+      "input": 0.12,
+      "output": 0.16999999999999998,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-flash-0731": {
@@ -55233,9 +55284,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.19999999999999998,
-      "input": 0.80627,
-      "output": 1.5510000000000002,
+      "cacheRead": 0.21,
+      "input": 0.75386,
+      "output": 1.5099,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -56086,9 +56137,9 @@
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
-      "cacheRead": 0.04,
-      "input": 0.07,
-      "output": 0.19999999999999998,
+      "cacheRead": 0.01,
+      "input": 0.049999999999999996,
+      "output": 0.16,
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-super-vl": {
@@ -57697,9 +57748,9 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-120b": {
-      "cacheRead": 0.049999999999999996,
-      "input": 0.049999999999999996,
-      "output": 0.25,
+      "cacheRead": 0.03,
+      "input": 0.03,
+      "output": 0.187,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-120b:batch": {
@@ -57978,9 +58029,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.074,
-      "input": 0.083,
-      "output": 0.12200000000000001,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -58042,8 +58093,9 @@
       ]
     },
     "openrouter/qwen/qwen3.6-27b": {
-      "input": 0.32,
-      "output": 3.1999999999999997,
+      "cacheRead": 0.024999999999999998,
+      "input": 0.25,
+      "output": 2,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
@@ -58391,9 +58443,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy3": {
-      "cacheRead": 0.020625,
-      "input": 0.0825,
-      "output": 0.33,
+      "cacheRead": 0.032999999999999995,
+      "input": 0.13199999999999998,
+      "output": 0.5279999999999999,
       "source": "openRouter"
     },
     "openrouter/tencent/hy4": {
@@ -58409,9 +58461,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy4-preview": {
-      "cacheRead": 0.0378,
-      "input": 0.7505999999999999,
-      "output": 2.2509,
+      "cacheRead": 0.041999999999999996,
+      "input": 0.834,
+      "output": 2.501,
       "source": "openRouter"
     },
     "openrouter/thedrummer/cydonia-24b-v4.1": {
@@ -58842,8 +58894,8 @@
     },
     "openrouter/z-ai/glm-5.3-flash": {
       "cacheRead": 0.03,
-      "input": 0.0356,
-      "output": 0.08149999999999999,
+      "input": 0.15,
+      "output": 0.5,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
