@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796473827547,
+  "generatedAt": 1796487974041,
   "models": [
     {
       "id": "abliterated-model",
@@ -9060,11 +9060,11 @@
       "maxTokens": 393216,
       "name": "DeepSeek V4 Pro",
       "pricing": {
-        "cacheRead": 0.23,
+        "cacheRead": 0.24,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.43278,
-        "output": 1.5356,
+        "input": 0.28068,
+        "output": 1.5638,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -15537,30 +15537,6 @@
         "unit": "million_tokens"
       },
       "reasoning": true
-    },
-    {
-      "id": "xiaomi/mimo-v2.6-flash-mopd",
-      "provider": "kilocode",
-      "contextWindow": 1048576,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 32768,
-      "name": "MiMo-V2.6-Flash-MOPD",
-      "pricing": {
-        "cacheRead": 0.05,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.5,
-        "output": 1,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "kilocode no longer lists this model in its public model inventory."
     },
     {
       "id": "xiaomi/mimo-v2.6-pro",
@@ -41059,9 +41035,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v3.2": {
-      "cacheRead": 0.14,
-      "input": 0.25899999999999995,
-      "output": 0.7999999999999999,
+      "cacheRead": 0.028,
+      "input": 0.28,
+      "output": 0.42,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v3.2-exp": {
@@ -41094,9 +41070,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.24,
-      "input": 0.27054,
-      "output": 1.5637999999999999,
+      "cacheRead": 0.19999999999999998,
+      "input": 0.8899999999999999,
+      "output": 1.5069,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -41701,9 +41677,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -43579,9 +43555,9 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-20b": {
-      "cacheRead": 0.09,
-      "input": 0.16999999999999998,
-      "output": 0.36,
+      "cacheRead": 0.03,
+      "input": 0.03,
+      "output": 0.13,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-20b:batch": {
@@ -43907,9 +43883,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.098,
-      "input": 0.109,
-      "output": 0.8150000000000001,
+      "cacheRead": 0.092,
+      "input": 0.102,
+      "output": 0.765,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -44251,9 +44227,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy3": {
-      "cacheRead": 0.032999999999999995,
-      "input": 0.13199999999999998,
-      "output": 0.5279999999999999,
+      "cacheRead": 0.020625,
+      "input": 0.0825,
+      "output": 0.33,
       "source": "openRouter"
     },
     "openrouter/tencent/hy4": {
@@ -44269,9 +44245,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy4-preview": {
-      "cacheRead": 0.041999999999999996,
-      "input": 0.834,
-      "output": 2.501,
+      "cacheRead": 0.0378,
+      "input": 0.7505999999999999,
+      "output": 2.2509,
       "source": "openRouter"
     },
     "openrouter/thedrummer/cydonia-24b-v4.1": {
@@ -44597,6 +44573,12 @@
       "cacheRead": 0.0028,
       "input": 0.14,
       "output": 0.28,
+      "source": "openRouter"
+    },
+    "openrouter/xiaomi/mimo-v2.6-flash-mopd": {
+      "cacheRead": 0.024999999999999998,
+      "input": 0.25,
+      "output": 0.5,
       "source": "openRouter"
     },
     "openrouter/xiaomi/mimo-v2.6-pro": {
@@ -46252,7 +46234,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "27248d724ca28dde4cb47ee427f2d82a72331489",
+  "sourceCommit": "d85e7260003906657add460b2ce9810f58f94f7c",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -52064,9 +52046,9 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "cacheRead": 0.23,
-      "input": 0.44292,
-      "output": 1.5356,
+      "cacheRead": 0.24,
+      "input": 0.28068,
+      "output": 1.5497,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -52082,9 +52064,9 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
-      "cacheRead": 0.001,
-      "input": 0.02,
-      "output": 0.2,
+      "cacheRead": 0.0021,
+      "input": 0.051,
+      "output": 0.25,
       "source": "modelsDev"
     },
     "huggingface/dphn/Dolphin-Mistral-24B-Venice-Edition": {
@@ -52341,8 +52323,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-14B": {
-      "input": 0.17,
-      "output": 0.34,
+      "input": 0.12,
+      "output": 0.24,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-235B-A22B-Instruct-2507": {
@@ -52433,9 +52415,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.071,
-      "input": 0.079,
-      "output": 0.116,
+      "cacheRead": 0.0765,
+      "input": 0.085,
+      "output": 0.125,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-27B": {
@@ -52444,9 +52426,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-35B-A3B": {
-      "cacheRead": 0.098,
-      "input": 0.109,
-      "output": 0.815,
+      "cacheRead": 0.093,
+      "input": 0.103,
+      "output": 0.775,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.8-2.4T-A95B": {
@@ -56086,9 +56068,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v3.2": {
-      "cacheRead": 0.14,
-      "input": 0.25899999999999995,
-      "output": 0.7999999999999999,
+      "cacheRead": 0.028,
+      "input": 0.28,
+      "output": 0.42,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v3.2-exp": {
@@ -56121,9 +56103,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.24,
-      "input": 0.27054,
-      "output": 1.5637999999999999,
+      "cacheRead": 0.19999999999999998,
+      "input": 0.8899999999999999,
+      "output": 1.5069,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -56728,9 +56710,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -58606,9 +58588,9 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-20b": {
-      "cacheRead": 0.09,
-      "input": 0.16999999999999998,
-      "output": 0.36,
+      "cacheRead": 0.03,
+      "input": 0.03,
+      "output": 0.13,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-20b:batch": {
@@ -58934,9 +58916,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.098,
-      "input": 0.109,
-      "output": 0.8150000000000001,
+      "cacheRead": 0.092,
+      "input": 0.102,
+      "output": 0.765,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -59278,9 +59260,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy3": {
-      "cacheRead": 0.032999999999999995,
-      "input": 0.13199999999999998,
-      "output": 0.5279999999999999,
+      "cacheRead": 0.020625,
+      "input": 0.0825,
+      "output": 0.33,
       "source": "openRouter"
     },
     "openrouter/tencent/hy4": {
@@ -59296,9 +59278,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy4-preview": {
-      "cacheRead": 0.041999999999999996,
-      "input": 0.834,
-      "output": 2.501,
+      "cacheRead": 0.0378,
+      "input": 0.7505999999999999,
+      "output": 2.2509,
       "source": "openRouter"
     },
     "openrouter/thedrummer/cydonia-24b-v4.1": {
@@ -59624,6 +59606,12 @@
       "cacheRead": 0.0028,
       "input": 0.14,
       "output": 0.28,
+      "source": "openRouter"
+    },
+    "openrouter/xiaomi/mimo-v2.6-flash-mopd": {
+      "cacheRead": 0.024999999999999998,
+      "input": 0.25,
+      "output": 0.5,
       "source": "openRouter"
     },
     "openrouter/xiaomi/mimo-v2.6-pro": {
