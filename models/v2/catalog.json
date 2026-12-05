@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796431461871,
+  "generatedAt": 1796444916271,
   "models": [
     {
       "id": "abliterated-model",
@@ -1972,6 +1972,27 @@
         "currency": "USD",
         "input": 1.25,
         "output": 3.95,
+        "source": "chutes",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "zai-org/GLM-5.2-W4AFP8-TEE",
+      "provider": "chutes",
+      "contextWindow": 1048576,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 65535,
+      "name": "GLM 5.2 W4AFP8 TEE",
+      "pricing": {
+        "cacheRead": 0.10499999999999998,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1.05,
+        "output": 3.35,
         "source": "chutes",
         "status": "known",
         "unit": "million_tokens"
@@ -6939,7 +6960,7 @@
       "maxTokens": 8192,
       "name": "GPT-OSS 120B",
       "pricing": {
-        "cacheRead": 0.03,
+        "cacheRead": 0.015,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.03,
@@ -7632,8 +7653,8 @@
         "cacheRead": 0,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.3,
-        "output": 2.5,
+        "input": 0.33,
+        "output": 2.75,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -7881,6 +7902,75 @@
         "currency": "USD",
         "input": 0.1,
         "output": 0.5,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "anthropic/claude-mythos-5",
+      "provider": "kilocode",
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 128000,
+      "name": "Anthropic: Claude Mythos 5",
+      "pricing": {
+        "cacheRead": 1,
+        "cacheWrite": 12.5,
+        "currency": "USD",
+        "input": 10,
+        "output": 50,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "anthropic/claude-mythos-5.1",
+      "provider": "kilocode",
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 128000,
+      "name": "Anthropic: Claude Mythos 5.1",
+      "pricing": {
+        "cacheRead": 0.25,
+        "cacheWrite": 12.5,
+        "currency": "USD",
+        "input": 10,
+        "output": 50,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "anthropic/claude-mythos-5.2",
+      "provider": "kilocode",
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 128000,
+      "name": "Anthropic: Claude Mythos 5.2",
+      "pricing": {
+        "cacheRead": 0.2,
+        "cacheWrite": 10,
+        "currency": "USD",
+        "input": 8,
+        "output": 40,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -8505,11 +8595,11 @@
       "maxTokens": 147456,
       "name": "DeepSeek V3.2",
       "pricing": {
-        "cacheRead": 0.13,
+        "cacheRead": 0.14,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.26,
-        "output": 0.38,
+        "input": 0.259,
+        "output": 0.8,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -8632,11 +8722,11 @@
       "maxTokens": 393216,
       "name": "DeepSeek V4 Pro",
       "pricing": {
-        "cacheRead": 0.21,
+        "cacheRead": 0.22,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.75726,
-        "output": 1.5005,
+        "input": 0.59502,
+        "output": 1.5216,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -9332,11 +9422,11 @@
       "maxTokens": 235929,
       "name": "Gemma 4 26B A4B IT",
       "pricing": {
-        "cacheRead": 0.0125,
+        "cacheRead": 0.023,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.04704,
-        "output": 0.16954,
+        "input": 0.047,
+        "output": 0.169,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -10806,11 +10896,11 @@
       "maxTokens": 235929,
       "name": "Kimi K2.6",
       "pricing": {
-        "cacheRead": 0.15,
+        "cacheRead": 0.16,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.65,
-        "output": 3.41,
+        "input": 0.95,
+        "output": 4,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -14634,7 +14724,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 65536,
+      "maxTokens": 943718,
       "name": "Tencent: Hy4",
       "pricing": {
         "cacheRead": 0.042,
@@ -23936,27 +24026,6 @@
         "currency": "USD",
         "input": 1.5,
         "output": 4.5,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true
-    },
-    {
-      "id": "reflection/Beam-1.0-501B-A23B",
-      "provider": "together",
-      "contextWindow": 1048576,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 131072,
-      "name": "Beam 1.0 501B A23B",
-      "pricing": {
-        "cacheRead": 0.04,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.4,
-        "output": 1.2,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -34272,7 +34341,7 @@
       "maxTokens": 262144,
       "name": "GLM 5.4",
       "pricing": {
-        "cacheRead": 0.14,
+        "cacheRead": 0.18,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 1.4,
@@ -36148,12 +36217,6 @@
       "output": 25,
       "source": "modelsDev"
     },
-    "chutes/zai-org/GLM-5.2-W4AFP8-TEE": {
-      "cacheRead": 0.10499999999999998,
-      "input": 1.05,
-      "output": 3.35,
-      "source": "chutes"
-    },
     "deepinfra/allenai/Olmo-3.1-32B-Instruct": {
       "input": 0.2,
       "output": 0.6,
@@ -37308,12 +37371,6 @@
       "output": 12.5,
       "source": "modelsDev"
     },
-    "kilocode/anthracite-org/magnum-v4-72b": {
-      "cacheRead": 2.5,
-      "input": 2.5,
-      "output": 5,
-      "source": "modelsDev"
-    },
     "kilocode/bytedance/ui-tars-1.5-7b": {
       "cacheRead": 0.1,
       "input": 0.1,
@@ -37416,12 +37473,6 @@
       "cacheRead": 0.03,
       "input": 0.03,
       "output": 0.15,
-      "source": "modelsDev"
-    },
-    "kilocode/mancer/weaver": {
-      "cacheRead": 0.3,
-      "input": 0.3,
-      "output": 0.5,
       "source": "modelsDev"
     },
     "kilocode/meta-llama/llama-3.2-3b-instruct": {
@@ -37617,12 +37668,6 @@
       "cacheRead": 0.02,
       "input": 1,
       "output": 2.625,
-      "source": "modelsDev"
-    },
-    "kilocode/undi95/remm-slerp-l2-13b": {
-      "cacheRead": 0.2,
-      "input": 0.3,
-      "output": 0.5,
       "source": "modelsDev"
     },
     "kilocode/writer/palmyra-x5": {
@@ -39763,9 +39808,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.22,
-      "input": 0.59502,
-      "output": 1.5216,
+      "cacheRead": 0.22999999999999998,
+      "input": 0.49362000000000006,
+      "output": 1.5851000000000002,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -40370,9 +40415,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -42506,9 +42551,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.075,
-      "input": 0.083,
-      "output": 0.12200000000000001,
+      "cacheRead": 0.071,
+      "input": 0.079,
+      "output": 0.116,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -42576,9 +42621,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.108,
-      "input": 0.12,
-      "output": 0.8999999999999999,
+      "cacheRead": 0.092,
+      "input": 0.102,
+      "output": 0.765,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -44915,7 +44960,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "962d60f6b101d74e74fc59a93c11a22a5420dc76",
+  "sourceCommit": "92e9e7690840c32e87a2d33cbb2873f51157f188",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -50727,9 +50772,9 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "cacheRead": 0.21,
-      "input": 0.7674,
-      "output": 1.571,
+      "cacheRead": 0.22,
+      "input": 0.6153,
+      "output": 1.5075,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -50777,9 +50822,9 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.046,
-      "input": 0.07,
-      "output": 0.24,
+      "cacheRead": 0.0375,
+      "input": 0.0675,
+      "output": 0.225,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
@@ -50970,7 +51015,7 @@
       "source": "modelsDev"
     },
     "huggingface/openai/gpt-oss-120b": {
-      "cacheRead": 0.03,
+      "cacheRead": 0.015,
       "input": 0.03,
       "output": 0.15,
       "passthroughOnly": true,
@@ -54784,9 +54829,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.22,
-      "input": 0.59502,
-      "output": 1.5216,
+      "cacheRead": 0.22999999999999998,
+      "input": 0.49362000000000006,
+      "output": 1.5851000000000002,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -55391,9 +55436,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -57527,9 +57572,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.075,
-      "input": 0.083,
-      "output": 0.12200000000000001,
+      "cacheRead": 0.071,
+      "input": 0.079,
+      "output": 0.116,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -57597,9 +57642,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.108,
-      "input": 0.12,
-      "output": 0.8999999999999999,
+      "cacheRead": 0.092,
+      "input": 0.102,
+      "output": 0.765,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -62711,7 +62756,6 @@
       "cacheRead": 0.04,
       "input": 0.4,
       "output": 1.2,
-      "passthroughOnly": true,
       "source": "modelsDev"
     },
     "together/ricursive-ai/Ripple-65B-Preview": {
