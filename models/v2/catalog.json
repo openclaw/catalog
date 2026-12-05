@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796444916271,
+  "generatedAt": 1796459264457,
   "models": [
     {
       "id": "abliterated-model",
@@ -7627,11 +7627,11 @@
       "maxTokens": 131072,
       "name": "Ergo 1.0",
       "pricing": {
-        "cacheRead": 0.085,
+        "cacheRead": 0.03,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.85,
-        "output": 2.65,
+        "input": 0.8,
+        "output": 2.5,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -8722,11 +8722,11 @@
       "maxTokens": 393216,
       "name": "DeepSeek V4 Pro",
       "pricing": {
-        "cacheRead": 0.22,
+        "cacheRead": 0.23,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.59502,
-        "output": 1.5216,
+        "input": 0.43278,
+        "output": 1.5356,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -9422,11 +9422,11 @@
       "maxTokens": 235929,
       "name": "Gemma 4 26B A4B IT",
       "pricing": {
-        "cacheRead": 0.023,
+        "cacheRead": 0.0125,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.047,
-        "output": 0.169,
+        "input": 0.04704,
+        "output": 0.16954,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -10303,11 +10303,11 @@
       "maxTokens": 524288,
       "name": "MiniMax: MiniMax M3.1 Flash",
       "pricing": {
-        "cacheRead": 0.015,
+        "cacheRead": 0.0135,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.15,
-        "output": 0.6,
+        "input": 0.135,
+        "output": 0.54,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -14601,6 +14601,22 @@
       ],
       "maxTokens": 256000,
       "name": "Glyph Cluster",
+      "pricing": {
+        "status": "unknown"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 943718,
+      "name": "Tinsel Alpha",
       "pricing": {
         "status": "unknown"
       },
@@ -33639,6 +33655,22 @@
       "reasoning": true
     },
     {
+      "id": "stealth/tinsel-alpha",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 1048576,
+      "name": "Tinsel Alpha",
+      "pricing": {
+        "status": "unknown"
+      },
+      "reasoning": true
+    },
+    {
       "id": "stepfun/step-3.7-flash",
       "provider": "vercel-ai-gateway",
       "contextWindow": 256000,
@@ -37571,9 +37603,9 @@
       "source": "modelsDev"
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.03825,
-      "input": 0.0425,
-      "output": 0.0625,
+      "cacheRead": 0.036,
+      "input": 0.04,
+      "output": 0.059,
       "source": "modelsDev"
     },
     "kilocode/rekaai/reka-flash-3": {
@@ -39808,9 +39840,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.22999999999999998,
-      "input": 0.49362000000000006,
-      "output": 1.5851000000000002,
+      "cacheRead": 0.24,
+      "input": 0.37194,
+      "output": 1.578,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -42551,9 +42583,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.071,
-      "input": 0.079,
-      "output": 0.116,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -42621,9 +42653,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.092,
-      "input": 0.102,
-      "output": 0.765,
+      "cacheRead": 0.103,
+      "input": 0.114,
+      "output": 0.8560000000000001,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -44960,7 +44992,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "92e9e7690840c32e87a2d33cbb2873f51157f188",
+  "sourceCommit": "868e7b476d3939a4b50ade2a56e32d1acecc642d",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -50706,9 +50738,9 @@
       "source": "modelsDev"
     },
     "huggingface/Amazon-FMR/Ergo": {
-      "cacheRead": 0.027,
-      "input": 0.9,
-      "output": 2.7,
+      "cacheRead": 0.03,
+      "input": 0.8,
+      "output": 2.5,
       "source": "modelsDev"
     },
     "huggingface/anthracite-org/magnum-v4-72b": {
@@ -50772,9 +50804,9 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "cacheRead": 0.22,
-      "input": 0.6153,
-      "output": 1.5075,
+      "cacheRead": 0.23,
+      "input": 0.44292,
+      "output": 1.5356,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -51049,8 +51081,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-14B": {
-      "input": 0.12,
-      "output": 0.24,
+      "input": 0.17,
+      "output": 0.34,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-235B-A22B-Instruct-2507": {
@@ -51141,9 +51173,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125,
+      "cacheRead": 0.071,
+      "input": 0.079,
+      "output": 0.116,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-27B": {
@@ -51152,9 +51184,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-35B-A3B": {
-      "cacheRead": 0.035,
-      "input": 0.1,
-      "output": 0.89,
+      "cacheRead": 0.098,
+      "input": 0.109,
+      "output": 0.815,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.8-2.4T-A95B": {
@@ -54829,9 +54861,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.22999999999999998,
-      "input": 0.49362000000000006,
-      "output": 1.5851000000000002,
+      "cacheRead": 0.24,
+      "input": 0.37194,
+      "output": 1.578,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -57572,9 +57604,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.071,
-      "input": 0.079,
-      "output": 0.116,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -57642,9 +57674,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.092,
-      "input": 0.102,
-      "output": 0.765,
+      "cacheRead": 0.103,
+      "input": 0.114,
+      "output": 0.8560000000000001,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
