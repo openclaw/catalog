@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796560274243,
+  "generatedAt": 1796574391997,
   "models": [
     {
       "id": "abliterated-model",
@@ -7342,7 +7342,7 @@
       "maxTokens": 8192,
       "name": "GPT-OSS 120B",
       "pricing": {
-        "cacheRead": 0.015,
+        "cacheRead": 0.03,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.03,
@@ -8970,18 +8970,18 @@
     {
       "id": "deepseek/deepseek-v3.2",
       "provider": "kilocode",
-      "contextWindow": 163840,
+      "contextWindow": 131072,
       "input": [
         "text"
       ],
-      "maxTokens": 147456,
+      "maxTokens": 65536,
       "name": "DeepSeek V3.2",
       "pricing": {
-        "cacheRead": 0.14,
+        "cacheRead": 0.028,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.259,
-        "output": 0.8,
+        "input": 0.28,
+        "output": 0.42,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -9804,11 +9804,11 @@
       "maxTokens": 235929,
       "name": "Gemma 4 26B A4B IT",
       "pricing": {
-        "cacheRead": 0.024,
+        "cacheRead": 0.02,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.047,
-        "output": 0.17,
+        "input": 0.041,
+        "output": 0.147,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -15036,11 +15036,11 @@
       "maxTokens": 65536,
       "name": "Thinking Machines: Inkling 2 Mini",
       "pricing": {
-        "cacheRead": 0.01176,
+        "cacheRead": 0.0025,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.02625,
-        "output": 0.105,
+        "input": 0.025,
+        "output": 0.1,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -38745,9 +38745,9 @@
       "source": "modelsDev"
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.035,
-      "input": 0.039,
-      "output": 0.057,
+      "cacheRead": 0.031,
+      "input": 0.035,
+      "output": 0.051,
       "source": "modelsDev"
     },
     "kilocode/rekaai/reka-flash-3": {
@@ -41589,9 +41589,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -44094,9 +44094,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy3": {
-      "cacheRead": 0.032999999999999995,
-      "input": 0.13199999999999998,
-      "output": 0.5279999999999999,
+      "cacheRead": 0.020625,
+      "input": 0.0825,
+      "output": 0.33,
       "source": "openRouter"
     },
     "openrouter/tencent/hy4": {
@@ -44112,9 +44112,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy4-preview": {
-      "cacheRead": 0.041999999999999996,
-      "input": 0.834,
-      "output": 2.501,
+      "cacheRead": 0.0378,
+      "input": 0.7505999999999999,
+      "output": 2.2509,
       "source": "openRouter"
     },
     "openrouter/thedrummer/cydonia-24b-v4.1": {
@@ -46108,7 +46108,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "15fb8b145c0140e562ff507c9251236e101a730c",
+  "sourceCommit": "442b2db488921f0a9fc4130ab9c07ddf9633fede",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -51938,9 +51938,9 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4.1-Flash": {
-      "cacheRead": 0.018,
-      "input": 0.0503,
-      "output": 0.48,
+      "cacheRead": 0.002,
+      "input": 0.08,
+      "output": 0.33,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
@@ -52169,7 +52169,7 @@
       "source": "modelsDev"
     },
     "huggingface/openai/gpt-oss-120b": {
-      "cacheRead": 0.015,
+      "cacheRead": 0.03,
       "input": 0.03,
       "output": 0.15,
       "passthroughOnly": true,
@@ -52234,9 +52234,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-Coder-480B-A35B-Instruct": {
-      "cacheRead": 0.04,
-      "input": 0.35,
-      "output": 1.5,
+      "cacheRead": 0.1,
+      "input": 0.3,
+      "output": 1,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-Coder-Next": {
@@ -56590,9 +56590,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -59095,9 +59095,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy3": {
-      "cacheRead": 0.032999999999999995,
-      "input": 0.13199999999999998,
-      "output": 0.5279999999999999,
+      "cacheRead": 0.020625,
+      "input": 0.0825,
+      "output": 0.33,
       "source": "openRouter"
     },
     "openrouter/tencent/hy4": {
@@ -59113,9 +59113,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy4-preview": {
-      "cacheRead": 0.041999999999999996,
-      "input": 0.834,
-      "output": 2.501,
+      "cacheRead": 0.0378,
+      "input": 0.7505999999999999,
+      "output": 2.2509,
       "source": "openRouter"
     },
     "openrouter/thedrummer/cydonia-24b-v4.1": {
