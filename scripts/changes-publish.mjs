@@ -101,7 +101,8 @@ const failGate = gateShouldFail({
 if (failGate) {
   for (const jump of report.jumps) console.error(formatJump(jump));
   const shown = report.jumpCount > report.jumps.length ? ` showing ${report.jumps.length} of ${report.jumpCount}.` : "";
-  console.error(`::error::price jump: ${report.jumpCount} known rates moved by more than 10x.${shown} Correct the upstream price, or rerun the manual publish with allow_price_jump if this change is intended.`);
+  const noun = report.jumpCount === 1 ? "rate" : "rates";
+  console.error(`::error::price jump: ${report.jumpCount} known ${noun} moved by more than 10x.${shown} Correct the upstream price, or rerun the manual publish with allow_price_jump if this change is intended.`);
   process.exit(1);
 }
 
