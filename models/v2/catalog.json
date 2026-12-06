@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796531310553,
+  "generatedAt": 1796545738982,
   "models": [
     {
       "id": "abliterated-model",
@@ -1607,22 +1607,26 @@
       "reasoning": true
     },
     {
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
+      "id": "google/gemma-4-26B-A4B-it-TEE",
       "provider": "chutes",
-      "contextWindow": 1048576,
+      "contextWindow": 262144,
       "input": [
         "text",
         "image"
       ],
-      "maxTokens": 393216,
-      "name": "DeepSeek V4.1 Flash 1017 TEE",
+      "maxTokens": 65536,
+      "name": "Gemma 4 26B A4B IT TEE",
       "pricing": {
+        "cacheRead": 0.003999999999999999,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.04,
+        "output": 0.15,
         "source": "chutes",
-        "status": "unavailable"
+        "status": "known",
+        "unit": "million_tokens"
       },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "chutes no longer lists this model in its public model inventory."
+      "reasoning": true
     },
     {
       "id": "google/gemma-4-31B-turbo-TEE",
@@ -1890,6 +1894,28 @@
       "reasoning": true
     },
     {
+      "id": "Qwen/Qwen4-35B-A3B-TEE",
+      "provider": "chutes",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Qwen4 35B A3B TEE",
+      "pricing": {
+        "cacheRead": 0.0029999999999999983,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.04,
+        "output": 0.25,
+        "source": "chutes",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "Qwen/Qwen4-Max",
       "provider": "chutes",
       "contextWindow": 1000000,
@@ -1905,6 +1931,28 @@
         "currency": "USD",
         "input": 1.5,
         "output": 4.5,
+        "source": "chutes",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini-TEE",
+      "provider": "chutes",
+      "contextWindow": 262144,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Inkling 2 Mini TEE",
+      "pricing": {
+        "cacheRead": 0.0034999999999999996,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.035,
+        "output": 0.14,
         "source": "chutes",
         "status": "known",
         "unit": "million_tokens"
@@ -9418,11 +9466,11 @@
       "maxTokens": 235929,
       "name": "Gemma 4 26B A4B IT",
       "pricing": {
-        "cacheRead": 0.022,
+        "cacheRead": 0.024,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.044,
-        "output": 0.158,
+        "input": 0.047,
+        "output": 0.17,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -10299,11 +10347,11 @@
       "maxTokens": 524288,
       "name": "MiniMax: MiniMax M3.1 Flash",
       "pricing": {
-        "cacheRead": 0.015,
+        "cacheRead": 0.0135,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.15,
-        "output": 0.6,
+        "input": 0.135,
+        "output": 0.54,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -36091,24 +36139,6 @@
       "output": 25,
       "source": "modelsDev"
     },
-    "chutes/google/gemma-4-26B-A4B-it-TEE": {
-      "cacheRead": 0.003999999999999999,
-      "input": 0.04,
-      "output": 0.15,
-      "source": "chutes"
-    },
-    "chutes/Qwen/Qwen4-35B-A3B-TEE": {
-      "cacheRead": 0.0029999999999999983,
-      "input": 0.04,
-      "output": 0.25,
-      "source": "chutes"
-    },
-    "chutes/thinkingmachines/Inkling-2-Mini-TEE": {
-      "cacheRead": 0.0034999999999999996,
-      "input": 0.035,
-      "output": 0.14,
-      "source": "chutes"
-    },
     "deepinfra/allenai/Olmo-3.1-32B-Instruct": {
       "input": 0.2,
       "output": 0.6,
@@ -37463,9 +37493,9 @@
       "source": "modelsDev"
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.036,
-      "input": 0.04,
-      "output": 0.059,
+      "cacheRead": 0.035,
+      "input": 0.039,
+      "output": 0.057,
       "source": "modelsDev"
     },
     "kilocode/rekaai/reka-flash-3": {
@@ -39665,9 +39695,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v3.2": {
-      "cacheRead": 0.14,
-      "input": 0.25899999999999995,
-      "output": 0.7999999999999999,
+      "cacheRead": 0.028,
+      "input": 0.28,
+      "output": 0.42,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v3.2-exp": {
@@ -42468,9 +42498,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.10400000000000001,
-      "input": 0.116,
-      "output": 0.867,
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -43250,9 +43280,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash": {
-      "cacheRead": 0.045,
-      "input": 0.22499999999999998,
-      "output": 0.75,
+      "cacheRead": 0.03,
+      "input": 0.15,
+      "output": 0.5,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
@@ -44814,7 +44844,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "c313f899da4d75feff6055ca89f15b1270d89cef",
+  "sourceCommit": "eb2b26af9c50efbcc37a69bed1dea1c5ddbfe0f7",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -50940,9 +50970,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-Coder-480B-A35B-Instruct": {
-      "cacheRead": 0.1,
-      "input": 0.3,
-      "output": 1,
+      "cacheRead": 0.04,
+      "input": 0.35,
+      "output": 1.5,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-Coder-Next": {
@@ -51001,9 +51031,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125,
+      "cacheRead": 0.075,
+      "input": 0.083,
+      "output": 0.122,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-27B": {
@@ -51012,9 +51042,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-35B-A3B": {
-      "cacheRead": 0.097,
-      "input": 0.107,
-      "output": 0.805,
+      "cacheRead": 0.102,
+      "input": 0.113,
+      "output": 0.85,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.8-2.4T-A95B": {
@@ -51117,7 +51147,7 @@
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.0028,
+      "cacheRead": 0.003,
       "input": 0.14,
       "output": 0.28,
       "source": "modelsDev"
@@ -51151,8 +51181,9 @@
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.2": {
-      "input": 0.0069,
-      "output": 2.61,
+      "cacheRead": 0.105,
+      "input": 0.5625,
+      "output": 1.8,
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.3": {
@@ -54653,9 +54684,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v3.2": {
-      "cacheRead": 0.14,
-      "input": 0.25899999999999995,
-      "output": 0.7999999999999999,
+      "cacheRead": 0.028,
+      "input": 0.28,
+      "output": 0.42,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v3.2-exp": {
@@ -57456,9 +57487,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.10400000000000001,
-      "input": 0.116,
-      "output": 0.867,
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -58238,9 +58269,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash": {
-      "cacheRead": 0.045,
-      "input": 0.22499999999999998,
-      "output": 0.75,
+      "cacheRead": 0.03,
+      "input": 0.15,
+      "output": 0.5,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
