@@ -27,11 +27,42 @@ const catalogV3 = Buffer.from(JSON.stringify({
     inference: { chat: false, decision: { protocol: "example-decisions", input: ["text"] } },
   }],
 }) + "\n");
+function emptyChangeFeed() {
+  return {
+    added: [], addedCount: 0, baselineGeneratedAt: null, generatedAt: 1,
+    priceChangeCount: 0, priceChanges: [], removed: [], removedCount: 0,
+    rows: 0, sourceCommit: "fixture", truncated: false,
+  };
+}
+function emptyChangeMap() {
+  return { addedCount: 0, priceChangeCount: 0, removedCount: 0 };
+}
+const changesFixture = Buffer.from(`${JSON.stringify({
+  allowPriceJump: false,
+  feeds: { v1: emptyChangeFeed(), v2: emptyChangeFeed(), v3: emptyChangeFeed() },
+  generatedAt: 1,
+  jumpCount: 0,
+  jumps: [],
+  kind: "catalog-changes",
+  maps: {
+    v1Pricing: emptyChangeMap(),
+    v2Provider: emptyChangeMap(),
+    v2Upstream: emptyChangeMap(),
+    v3Provider: emptyChangeMap(),
+    v3Upstream: emptyChangeMap(),
+  },
+  restoredFrom: null,
+  rollback: false,
+  schemaVersion: 1,
+  sourceCommit: "fixture",
+  truncated: false,
+})}\n`);
 const expectedCatalogs = new Map([
   ["/models/v1/catalog.json", catalog],
   ["/models/catalog.json", catalog],
   ["/models/v2/catalog.json", catalogV2],
   ["/models/v3/catalog.json", catalogV3],
+  ["/models/changes.json", changesFixture],
 ]);
 const catalogPaths = [...expectedCatalogs.keys()];
 
@@ -103,13 +134,14 @@ test("staging preserves bytes and excludes old output and repository files", asy
   await writeFile(join(cwd, "models/v1/catalog.json"), catalog);
   await writeFile(join(cwd, "models/v2/catalog.json"), catalogV2);
   await writeFile(join(cwd, "models/v3/catalog.json"), catalogV3);
+  await writeFile(join(cwd, "models/changes.json"), changesFixture);
   await writeFile(join(cwd, "static/_headers"), await readFile(headersFile));
   await writeFile(join(cwd, "dist/stale.json"), "old output");
   await writeFile(join(cwd, "README.md"), "not a public asset");
   const result = await run(build, [], cwd);
   assert.equal(result.code, 0, result.output);
   assert.deepEqual((await readdir(join(cwd, "dist"), { recursive: true })).sort(), [
-    "_headers", "models", "models/catalog.json", "models/v1", "models/v1/catalog.json",
+    "_headers", "models", "models/catalog.json", "models/changes.json", "models/v1", "models/v1/catalog.json",
     "models/v2", "models/v2/catalog.json",
     "models/v3", "models/v3/catalog.json",
   ]);
@@ -128,13 +160,18 @@ test("staging preserves bytes and excludes old output and repository files", asy
   await writeFile(join(cwd, "models/v3/catalog.json"), refreshedV3);
   assert.equal((await run(build, [], cwd)).code, 0);
   const refreshedCatalogs = new Map(catalogPaths.map((path) => [
-    path, path.includes("/v3/") ? refreshedV3 : path.includes("/v2/") ? refreshedV2 : refreshed,
+    path, path.endsWith("/changes.json") ? changesFixture
+      : path.includes("/v3/") ? refreshedV3
+      : path.includes("/v2/") ? refreshedV2
+      : refreshed,
   ]));
   for (const path of catalogPaths) {
     assert.deepEqual(await readFile(join(cwd, "dist", path)), refreshedCatalogs.get(path));
   }
-  for (const version of ["v1", "v2", "v3"]) {
-    const source = join(cwd, "models", version, "catalog.json");
+  for (const source of [
+    ...["v1", "v2", "v3"].map((version) => join(cwd, "models", version, "catalog.json")),
+    join(cwd, "models/changes.json"),
+  ]) {
     const valid = await readFile(source);
     await writeFile(source, "invalid");
     assert.notEqual((await run(build, [], cwd)).code, 0);
@@ -151,9 +188,11 @@ test("smoke rejects broken content, headers, validators, or redirects at every U
   const expected = join(cwd, "catalog.json");
   const expectedV2 = join(cwd, "catalog-v2.json");
   const expectedV3 = join(cwd, "catalog-v3.json");
+  const expectedChanges = join(cwd, "changes.json");
   await writeFile(expected, catalog);
   await writeFile(expectedV2, catalogV2);
   await writeFile(expectedV3, catalogV3);
+  await writeFile(expectedChanges, changesFixture);
   let mode = "valid";
   let target = catalogPaths[0];
   let targetRequests = 0;
@@ -189,11 +228,11 @@ test("smoke rejects broken content, headers, validators, or redirects at every U
   t.after(() => new Promise((resolve) => server.close(resolve)));
   const url = `http://127.0.0.1:${server.address().port}`;
   const noDelay = { CATALOG_SMOKE_RETRY_DELAY_MS: "0" };
-  const valid = await run(smoke, [url, expected, expectedV2, expectedV3], cwd, noDelay);
+  const valid = await run(smoke, [url, expected, expectedV2, expectedV3, expectedChanges], cwd, noDelay);
   assert.equal(valid.code, 0, valid.output);
   for (target of catalogPaths) {
     for (mode of ["stale", "missing-cors", "ignores-etag", "wrong-precedence", "redirect"]) {
-      const result = await run(smoke, [url, expected, expectedV2, expectedV3], cwd, noDelay);
+      const result = await run(smoke, [url, expected, expectedV2, expectedV3, expectedChanges], cwd, noDelay);
       assert.notEqual(result.code, 0, `${target}: ${mode}`);
       if (mode === "stale") {
         // A byte mismatch reports sizes and hashes; a Buffer diff would exhaust the runner.
@@ -203,7 +242,7 @@ test("smoke rejects broken content, headers, validators, or redirects at every U
     // The edge may briefly serve the previous catalog right after a deploy.
     for (mode of ["stale-once", "lagging"]) {
       targetRequests = 0;
-      const recovered = await run(smoke, [url, expected, expectedV2, expectedV3], cwd, noDelay);
+      const recovered = await run(smoke, [url, expected, expectedV2, expectedV3, expectedChanges], cwd, noDelay);
       assert.equal(recovered.code, 0, `${target}: ${mode}: ${recovered.output}`);
     }
   }
