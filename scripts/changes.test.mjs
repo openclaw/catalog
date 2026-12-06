@@ -332,8 +332,9 @@ test("the committed report matches the catalogs without freezing the seed counts
 
 test("a rate above 10x fails and does not replace the report", async (t) => {
   const cwd = await workspace(t);
-  const before = catalogs({ v2Rows: [row("example", "model", { input: 1 })] });
-  const after = catalogs({ v2Rows: [row("example", "model", { input: 11 })] });
+  const held = [row("example", "model", { input: 1 })];
+  const before = catalogs({ v2Rows: held, v3Rows: held });
+  const after = catalogs({ v2Rows: [row("example", "model", { input: 11 })], v3Rows: held });
   await writeFeeds(cwd, before, "catalog.json");
   await writeFeeds(cwd, after, "catalog.next.json");
   await writeFile(join(cwd, "models/changes.json"), "sentinel\n");
@@ -342,6 +343,7 @@ test("a rate above 10x fails and does not replace the report", async (t) => {
   assert.match(result.stderr, /::error::price jump:/);
   assert.match(result.stderr, /to=11/);
   assert.match(result.stderr, /\(11x > 10x\)/);
+  assert.match(result.stderr, /1 known rate moved by more than 10x/);
   assert.match(result.stderr, /allow_price_jump if this change is intended/);
   assert.equal(await readFile(join(cwd, "models/changes.json"), "utf8"), "sentinel\n");
 });
