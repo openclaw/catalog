@@ -105,21 +105,21 @@ function rowRates(version, model, provider, id) {
   const where = `${version} row provider=${provider} id=${id}`;
   if (version === "v1") {
     const cost = model.cost;
-    if (cost == null) return { rates: {}, tiers: new Map() };
+    if (cost == null) return { rates: {}, tiers: new Map(), status: null };
     if (typeof cost !== "object") throw new PriceShapeError(`${where} cost is not an object`);
-    return { rates: readRates(cost, where), tiers: readTiers(cost, where) };
+    return { rates: readRates(cost, where), tiers: readTiers(cost, where), status: null };
   }
   const pricing = model.pricing;
   if (pricing == null || pricing.status === "unknown" || pricing.status === "unavailable") {
     if (pricing && (PRICE_FIELDS.some((field) => pricing[field] != null) || pricing.tieredPricing != null)) {
       throw new PriceShapeError(`${where} has numeric rates while status is not known`);
     }
-    return { rates: {}, tiers: new Map() };
+    return { rates: {}, tiers: new Map(), status: pricing?.status ?? null };
   }
   if (pricing.status !== "known") {
     throw new PriceShapeError(`${where} has pricing status ${JSON.stringify(pricing.status)}`);
   }
-  return { rates: readRates(pricing, where), tiers: readTiers(pricing, where) };
+  return { rates: readRates(pricing, where), tiers: readTiers(pricing, where), status: "known" };
 }
 
 function readMap(obj, where) {
@@ -164,7 +164,8 @@ export function indexFeed(bundle, version) {
       }
       const key = `${provider}\0${id}`;
       if (rows.has(key)) throw new PriceShapeError(`duplicate ${version} row provider=${provider} id=${id}`);
-      rows.set(key, { provider, id, ...rowRates(version, model, provider, id) });
+      const priced = rowRates(version, model, provider, id);
+      rows.set(key, { provider, id, status: priced.status ?? null, rates: priced.rates, tiers: priced.tiers });
     }
   }
   const maps = version === "v1"
@@ -286,8 +287,17 @@ function diffRows(previous, next, version) {
       });
     }
     const identity = { provider: after.provider, id: after.id };
-    for (const move of compared.jumpMoves) jumps.push(jumpRecord(version, "row", identity, move));
-    for (const move of compared.tierJumps) jumps.push(jumpRecord(version, "row", identity, move));
+    // The publisher drops rates when a row becomes unknown or unavailable.
+    // That is not a 10x jump. A known row that goes to 0 or loses a field still is.
+    const authoritativeDrop = after.status === "unknown" || after.status === "unavailable";
+    for (const move of compared.jumpMoves) {
+      if (authoritativeDrop && move.kind === "wipe") continue;
+      jumps.push(jumpRecord(version, "row", identity, move));
+    }
+    for (const move of compared.tierJumps) {
+      if (authoritativeDrop && move.kind === "wipe") continue;
+      jumps.push(jumpRecord(version, "row", identity, move));
+    }
   }
   added.sort(byProviderId);
   removed.sort(byProviderId);

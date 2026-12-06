@@ -60,7 +60,9 @@ moves by more than 10x fails the publish before anything is committed. A manual
 run can set `allow_price_jump` to accept that move. Rollback does not take the
 flag, and a large restored price does not fail the gate. Replacing a tier
 range, or removing a row and adding it under a new id, is not a 10x check. A
-flat rate that becomes 0 or disappears on a row that keeps its id is. The
+flat rate that becomes 0 or disappears while the row is still `known` fails
+the publish. A row that becomes `unknown` or `unavailable`, which is how the
+publisher drops a native price, is recorded and does not fail the publish. The
 commit subject includes the v2 delta, for example
 `catalog: +2 models, 12 price updates (47 providers, 1454 models)`.
 

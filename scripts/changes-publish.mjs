@@ -5,7 +5,6 @@ import { existsSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 import {
-  JUMP_SAMPLE_CAP,
   MAX_REPORT_BYTES,
   PriceShapeError,
   buildReport,
@@ -101,9 +100,8 @@ const failGate = gateShouldFail({
 });
 if (failGate) {
   for (const jump of report.jumps) console.error(formatJump(jump));
-  if (report.jumpCount > JUMP_SAMPLE_CAP) {
-    console.error(`::error::price jump: ${report.jumpCount} known rates moved by more than 10x; showing ${JUMP_SAMPLE_CAP}. Rerun the manual publish with allow_price_jump if this change is intended.`);
-  }
+  const shown = report.jumpCount > report.jumps.length ? ` showing ${report.jumps.length} of ${report.jumpCount}.` : "";
+  console.error(`::error::price jump: ${report.jumpCount} known rates moved by more than 10x.${shown} Correct the upstream price, or rerun the manual publish with allow_price_jump if this change is intended.`);
   process.exit(1);
 }
 

@@ -342,6 +342,7 @@ test("a rate above 10x fails and does not replace the report", async (t) => {
   assert.match(result.stderr, /::error::price jump:/);
   assert.match(result.stderr, /to=11/);
   assert.match(result.stderr, /\(11x > 10x\)/);
+  assert.match(result.stderr, /allow_price_jump if this change is intended/);
   assert.equal(await readFile(join(cwd, "models/changes.json"), "utf8"), "sentinel\n");
 });
 
@@ -370,6 +371,15 @@ test("allow_price_jump writes the jump and a within-10x publish exits 0", async 
   assert.equal(written.allowPriceJump, true);
   assert.equal(written.jumpCount, 1);
   assert.equal(written.feeds.v2.priceChangeCount, 1);
+});
+
+test("a known row becoming unavailable is not a price jump", () => {
+  const before = catalogs({ v2Rows: [row("example", "m", { input: 5 })] });
+  const after = catalogs({ v2Rows: [row("example", "m", {}, { pricing: { status: "unavailable" } })] });
+  const diff = diffFeed(before.v2, after.v2, "v2");
+  assert.equal(diff.jumps.length, 0);
+  assert.equal(diff.feed.priceChangeCount, 1);
+  assert.deepEqual(diff.feed.priceChanges[0].changes[0], { field: "input", from: 5, to: null });
 });
 
 test("a positive rate that becomes zero or disappears is a wipe", async (t) => {
