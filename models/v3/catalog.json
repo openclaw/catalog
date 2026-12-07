@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796632298220,
+  "generatedAt": 1796646763433,
   "models": [
     {
       "id": "abliterated-model",
@@ -3126,11 +3126,11 @@
       "maxTokens": 32768,
       "name": "LingSante 3.1 Air VL",
       "pricing": {
-        "cacheRead": 0.012000000000000002,
+        "cacheRead": 0.024000000000000004,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.060000000000000005,
-        "output": 0.18,
+        "input": 0.12000000000000001,
+        "output": 0.36,
         "source": "deepinfra",
         "status": "known",
         "unit": "million_tokens"
@@ -18178,7 +18178,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": false
+      "reasoning": false,
+      "status": "deprecated",
+      "statusReason": "novita no longer lists this model in its public model inventory."
     },
     {
       "id": "qwen/qwen3-vl-plus",
@@ -21309,7 +21311,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "opencode-go no longer lists this model in its public model inventory."
     },
     {
       "id": "kimi-k2.6",
@@ -39144,6 +39148,12 @@
       "output": 0,
       "source": "openCode"
     },
+    "opencode/deepseek-v4.1-flash-ultra-fast": {
+      "cacheRead": 0.024,
+      "input": 1.2,
+      "output": 4.8,
+      "source": "openCode"
+    },
     "opencode/exo-free": {
       "input": 0,
       "output": 0,
@@ -41355,9 +41365,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.049999999999999996,
+      "cacheRead": 0.045,
       "input": 0.09,
-      "output": 0.3,
+      "output": 0.27,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
@@ -41401,9 +41411,9 @@
       "source": "openRouter"
     },
     "openrouter/inclusionai/lingsante-3.1-air-vl": {
-      "cacheRead": 0.012,
-      "input": 0.06,
-      "output": 0.18,
+      "cacheRead": 0.024,
+      "input": 0.12,
+      "output": 0.36,
       "source": "openRouter"
     },
     "openrouter/inference-net/schematron-v2-small": {
@@ -42364,27 +42374,27 @@
       ]
     },
     "openrouter/openai/gpt-5.6-sol": {
-      "cacheRead": 0.55,
-      "cacheWrite": 6.875,
-      "input": 5.5,
-      "output": 33,
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 30,
       "source": "openRouter",
       "tieredPricing": [
         {
-          "cacheRead": 0.55,
-          "cacheWrite": 6.875,
-          "input": 5.5,
-          "output": 33,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25,
+          "input": 5,
+          "output": 30,
           "range": [
             0,
             272001
           ]
         },
         {
-          "cacheRead": 1.1,
-          "cacheWrite": 13.75,
-          "input": 11,
-          "output": 49.5,
+          "cacheRead": 1,
+          "cacheWrite": 12.5,
+          "input": 10,
+          "output": 45,
           "range": [
             272001
           ]
@@ -44417,9 +44427,9 @@
       "source": "openRouter"
     },
     "openrouter/xiaomi/mimo-v2.6-flash-mopd": {
-      "cacheRead": 0.024999999999999998,
-      "input": 0.25,
-      "output": 0.5,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.5,
+      "output": 1,
       "source": "openRouter"
     },
     "openrouter/xiaomi/mimo-v2.6-pro": {
@@ -46082,7 +46092,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "c8b2ee7ab6e01d1946a3ca5b50fc6557f2630d7e",
+  "sourceCommit": "9422e93c108dd59c435b6fbe3228a2a1ad09844b",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -56367,9 +56377,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.049999999999999996,
+      "cacheRead": 0.045,
       "input": 0.09,
-      "output": 0.3,
+      "output": 0.27,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
@@ -56413,9 +56423,9 @@
       "source": "openRouter"
     },
     "openrouter/inclusionai/lingsante-3.1-air-vl": {
-      "cacheRead": 0.012,
-      "input": 0.06,
-      "output": 0.18,
+      "cacheRead": 0.024,
+      "input": 0.12,
+      "output": 0.36,
       "source": "openRouter"
     },
     "openrouter/inference-net/schematron-v2-small": {
@@ -57376,27 +57386,27 @@
       ]
     },
     "openrouter/openai/gpt-5.6-sol": {
-      "cacheRead": 0.55,
-      "cacheWrite": 6.875,
-      "input": 5.5,
-      "output": 33,
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 30,
       "source": "openRouter",
       "tieredPricing": [
         {
-          "cacheRead": 0.55,
-          "cacheWrite": 6.875,
-          "input": 5.5,
-          "output": 33,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25,
+          "input": 5,
+          "output": 30,
           "range": [
             0,
             272001
           ]
         },
         {
-          "cacheRead": 1.1,
-          "cacheWrite": 13.75,
-          "input": 11,
-          "output": 49.5,
+          "cacheRead": 1,
+          "cacheWrite": 12.5,
+          "input": 10,
+          "output": 45,
           "range": [
             272001
           ]
@@ -59429,9 +59439,9 @@
       "source": "openRouter"
     },
     "openrouter/xiaomi/mimo-v2.6-flash-mopd": {
-      "cacheRead": 0.024999999999999998,
-      "input": 0.25,
-      "output": 0.5,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.5,
+      "output": 1,
       "source": "openRouter"
     },
     "openrouter/xiaomi/mimo-v2.6-pro": {
