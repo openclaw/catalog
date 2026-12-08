@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796704122062,
+  "generatedAt": 1796718616377,
   "minVersion": "2026.7.0",
   "pricing": {
     "alibaba/deepseek-v4-flash-0731": {
@@ -1325,6 +1325,12 @@
       "cacheWrite": 4.125,
       "input": 3.3,
       "output": 16.5
+    },
+    "amazon-bedrock/jp.anthropic.claude-sonnet-5-5": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
     },
     "amazon-bedrock/meta.llama3-1-70b-instruct-v1:0": {
       "input": 0.72,
@@ -3959,6 +3965,12 @@
       "cacheWrite": 4.125,
       "input": 3.3,
       "output": 16.5
+    },
+    "cloudflare-ai-gateway/amazon-bedrock/jp.anthropic.claude-sonnet-5-5": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
     },
     "cloudflare-ai-gateway/amazon-bedrock/meta.llama3-1-70b-instruct-v1:0": {
       "input": 0.72,
@@ -7535,7 +7547,7 @@
     "cloudflare-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Pro": {
       "cacheRead": 0.2,
       "input": 0.89,
-      "output": 1.5357
+      "output": 1.5069
     },
     "cloudflare-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "cacheRead": 0.1,
@@ -7569,9 +7581,8 @@
       "output": 0.16
     },
     "cloudflare-ai-gateway/huggingface/google/gemma-3-4b-it": {
-      "cacheRead": 0.02,
-      "input": 0.04,
-      "output": 0.05
+      "input": 0.05,
+      "output": 0.1
     },
     "cloudflare-ai-gateway/huggingface/google/gemma-4-26B-A4B-it": {
       "cacheRead": 0.03825,
@@ -7647,9 +7658,9 @@
       "output": 0.18
     },
     "cloudflare-ai-gateway/huggingface/meta-models/Muse-Glimmer-30B": {
-      "cacheRead": 0.04,
-      "input": 0.3,
-      "output": 1.2
+      "cacheRead": 0.03,
+      "input": 0.25,
+      "output": 1.1
     },
     "cloudflare-ai-gateway/huggingface/meta-models/Muse-Spark-Open-816B-A42B": {
       "cacheRead": 0.15,
@@ -7728,8 +7739,8 @@
       "output": 2.2
     },
     "cloudflare-ai-gateway/huggingface/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": {
-      "cacheRead": 0.03,
-      "input": 0.06,
+      "cacheRead": 0.01,
+      "input": 0.05,
       "output": 0.16
     },
     "cloudflare-ai-gateway/huggingface/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
@@ -7738,7 +7749,7 @@
       "output": 0.4
     },
     "cloudflare-ai-gateway/huggingface/openai/gpt-oss-120b": {
-      "cacheRead": 0.03,
+      "cacheRead": 0.015,
       "input": 0.03,
       "output": 0.15
     },
@@ -7840,9 +7851,9 @@
       "output": 3
     },
     "cloudflare-ai-gateway/huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cacheRead": 0.075,
+      "input": 0.083,
+      "output": 0.122
     },
     "cloudflare-ai-gateway/huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -11098,6 +11109,11 @@
       "input": 0.25,
       "output": 1.5
     },
+    "cloudflare-ai-gateway/openrouter/google/gemini-3.1-flash-lite-image:batch": {
+      "cacheRead": 0.012499999999999999,
+      "input": 0.125,
+      "output": 0.75
+    },
     "cloudflare-ai-gateway/openrouter/google/gemini-3.1-flash-lite-preview": {
       "cacheRead": 0.024999999999999998,
       "cacheWrite": 0.0833333333333333,
@@ -11298,6 +11314,11 @@
       "input": 1.5,
       "output": 7.5
     },
+    "cloudflare-ai-gateway/openrouter/google/gemini-nano-banana-2.1:batch": {
+      "cacheRead": 0.075,
+      "input": 0.75,
+      "output": 3.75
+    },
     "cloudflare-ai-gateway/openrouter/google/gemini-omni-1.1-flash": {
       "input": 1.5,
       "output": 9
@@ -11319,9 +11340,8 @@
       "output": 0.16
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-3-4b-it": {
-      "cacheRead": 0.02,
-      "input": 0.04,
-      "output": 0.049999999999999996
+      "input": 0.049999999999999996,
+      "output": 0.09999999999999999
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-4-26b-a4b-it": {
       "cacheRead": 0.012499999999999999,
@@ -18371,7 +18391,7 @@
           "output": 0.29687,
           "range": [
             0,
-            32000
+            32768
           ]
         },
         {
@@ -18380,7 +18400,7 @@
           "input": 0.17812,
           "output": 0.8906,
           "range": [
-            32000
+            32768
           ]
         }
       ]
@@ -18945,7 +18965,17 @@
       "input": 0.060000000000000005,
       "output": 0.25
     },
+    "deepinfra/inclusionAI/Ling-3.0-flash": {
+      "cacheRead": 0.012000000000000002,
+      "input": 0.060000000000000005,
+      "output": 0.18
+    },
     "deepinfra/inclusionAI/Ling-3.0-flash-Fin": {
+      "cacheRead": 0.012000000000000002,
+      "input": 0.060000000000000005,
+      "output": 0.18
+    },
+    "deepinfra/inclusionAI/Ling-3.0-flash-VL": {
       "cacheRead": 0.012000000000000002,
       "input": 0.060000000000000005,
       "output": 0.18
@@ -20954,7 +20984,7 @@
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
       "cacheRead": 0.2,
       "input": 0.89,
-      "output": 1.5357
+      "output": 1.5069
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "cacheRead": 0.1,
@@ -20988,9 +21018,8 @@
       "output": 0.16
     },
     "huggingface/google/gemma-3-4b-it": {
-      "cacheRead": 0.02,
-      "input": 0.04,
-      "output": 0.05
+      "input": 0.05,
+      "output": 0.1
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
       "cacheRead": 0.03825,
@@ -21066,9 +21095,9 @@
       "output": 0.18
     },
     "huggingface/meta-models/Muse-Glimmer-30B": {
-      "cacheRead": 0.04,
-      "input": 0.3,
-      "output": 1.2
+      "cacheRead": 0.03,
+      "input": 0.25,
+      "output": 1.1
     },
     "huggingface/meta-models/Muse-Spark-Open-816B-A42B": {
       "cacheRead": 0.15,
@@ -21147,8 +21176,8 @@
       "output": 2.2
     },
     "huggingface/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": {
-      "cacheRead": 0.03,
-      "input": 0.06,
+      "cacheRead": 0.01,
+      "input": 0.05,
       "output": 0.16
     },
     "huggingface/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
@@ -21254,9 +21283,9 @@
       "output": 3
     },
     "huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cacheRead": 0.075,
+      "input": 0.083,
+      "output": 0.122
     },
     "huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -22885,6 +22914,12 @@
       "input": 3.3,
       "output": 16.5
     },
+    "kilocode/amazon-bedrock/jp.anthropic.claude-sonnet-5-5": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
     "kilocode/amazon-bedrock/meta.llama3-1-70b-instruct-v1:0": {
       "input": 0.72,
       "output": 0.72
@@ -23843,11 +23878,6 @@
     "kilocode/amazon-bedrock/zai.glm-5": {
       "input": 1,
       "output": 3.2
-    },
-    "kilocode/amazon/nova-premier-v1": {
-      "cacheRead": 0.625,
-      "input": 2.5,
-      "output": 12.5
     },
     "kilocode/anthropic/claude-fable-5-1": {
       "cacheRead": 0.25,
@@ -26358,7 +26388,7 @@
     "kilocode/huggingface/deepseek-ai/DeepSeek-V4-Pro": {
       "cacheRead": 0.2,
       "input": 0.89,
-      "output": 1.5357
+      "output": 1.5069
     },
     "kilocode/huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "cacheRead": 0.1,
@@ -26392,9 +26422,8 @@
       "output": 0.16
     },
     "kilocode/huggingface/google/gemma-3-4b-it": {
-      "cacheRead": 0.02,
-      "input": 0.04,
-      "output": 0.05
+      "input": 0.05,
+      "output": 0.1
     },
     "kilocode/huggingface/google/gemma-4-26B-A4B-it": {
       "cacheRead": 0.03825,
@@ -26470,9 +26499,9 @@
       "output": 0.18
     },
     "kilocode/huggingface/meta-models/Muse-Glimmer-30B": {
-      "cacheRead": 0.04,
-      "input": 0.3,
-      "output": 1.2
+      "cacheRead": 0.03,
+      "input": 0.25,
+      "output": 1.1
     },
     "kilocode/huggingface/meta-models/Muse-Spark-Open-816B-A42B": {
       "cacheRead": 0.15,
@@ -26551,8 +26580,8 @@
       "output": 2.2
     },
     "kilocode/huggingface/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": {
-      "cacheRead": 0.03,
-      "input": 0.06,
+      "cacheRead": 0.01,
+      "input": 0.05,
       "output": 0.16
     },
     "kilocode/huggingface/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
@@ -26561,7 +26590,7 @@
       "output": 0.4
     },
     "kilocode/huggingface/openai/gpt-oss-120b": {
-      "cacheRead": 0.03,
+      "cacheRead": 0.015,
       "input": 0.03,
       "output": 0.15
     },
@@ -26663,9 +26692,9 @@
       "output": 3
     },
     "kilocode/huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cacheRead": 0.075,
+      "input": 0.083,
+      "output": 0.122
     },
     "kilocode/huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -29457,6 +29486,11 @@
       "input": 0.25,
       "output": 1.5
     },
+    "kilocode/openrouter/google/gemini-3.1-flash-lite-image:batch": {
+      "cacheRead": 0.012499999999999999,
+      "input": 0.125,
+      "output": 0.75
+    },
     "kilocode/openrouter/google/gemini-3.1-flash-lite-preview": {
       "cacheRead": 0.024999999999999998,
       "cacheWrite": 0.0833333333333333,
@@ -29657,6 +29691,11 @@
       "input": 1.5,
       "output": 7.5
     },
+    "kilocode/openrouter/google/gemini-nano-banana-2.1:batch": {
+      "cacheRead": 0.075,
+      "input": 0.75,
+      "output": 3.75
+    },
     "kilocode/openrouter/google/gemini-omni-1.1-flash": {
       "input": 1.5,
       "output": 9
@@ -29678,9 +29717,8 @@
       "output": 0.16
     },
     "kilocode/openrouter/google/gemma-3-4b-it": {
-      "cacheRead": 0.02,
-      "input": 0.04,
-      "output": 0.049999999999999996
+      "input": 0.049999999999999996,
+      "output": 0.09999999999999999
     },
     "kilocode/openrouter/google/gemma-4-26b-a4b-it": {
       "cacheRead": 0.012499999999999999,
@@ -36547,7 +36585,7 @@
           "output": 0.29687,
           "range": [
             0,
-            32000
+            32768
           ]
         },
         {
@@ -36556,7 +36594,7 @@
           "input": 0.17812,
           "output": 0.8906,
           "range": [
-            32000
+            32768
           ]
         }
       ]
@@ -39936,6 +39974,11 @@
       "input": 0.25,
       "output": 1.5
     },
+    "openrouter/google/gemini-3.1-flash-lite-image:batch": {
+      "cacheRead": 0.012499999999999999,
+      "input": 0.125,
+      "output": 0.75
+    },
     "openrouter/google/gemini-3.1-flash-lite-preview": {
       "cacheRead": 0.024999999999999998,
       "cacheWrite": 0.0833333333333333,
@@ -40136,6 +40179,11 @@
       "input": 1.5,
       "output": 7.5
     },
+    "openrouter/google/gemini-nano-banana-2.1:batch": {
+      "cacheRead": 0.075,
+      "input": 0.75,
+      "output": 3.75
+    },
     "openrouter/google/gemini-omni-1.1-flash": {
       "input": 1.5,
       "output": 9
@@ -40157,9 +40205,8 @@
       "output": 0.16
     },
     "openrouter/google/gemma-3-4b-it": {
-      "cacheRead": 0.02,
-      "input": 0.04,
-      "output": 0.049999999999999996
+      "input": 0.049999999999999996,
+      "output": 0.09999999999999999
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
       "cacheRead": 0.012499999999999999,
@@ -47761,6 +47808,12 @@
       "input": 3.3,
       "output": 16.5
     },
+    "vercel-ai-gateway/amazon-bedrock/jp.anthropic.claude-sonnet-5-5": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
     "vercel-ai-gateway/amazon-bedrock/meta.llama3-1-70b-instruct-v1:0": {
       "input": 0.72,
       "output": 0.72
@@ -51243,7 +51296,7 @@
     "vercel-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Pro": {
       "cacheRead": 0.2,
       "input": 0.89,
-      "output": 1.5357
+      "output": 1.5069
     },
     "vercel-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "cacheRead": 0.1,
@@ -51277,9 +51330,8 @@
       "output": 0.16
     },
     "vercel-ai-gateway/huggingface/google/gemma-3-4b-it": {
-      "cacheRead": 0.02,
-      "input": 0.04,
-      "output": 0.05
+      "input": 0.05,
+      "output": 0.1
     },
     "vercel-ai-gateway/huggingface/google/gemma-4-26B-A4B-it": {
       "cacheRead": 0.03825,
@@ -51355,9 +51407,9 @@
       "output": 0.18
     },
     "vercel-ai-gateway/huggingface/meta-models/Muse-Glimmer-30B": {
-      "cacheRead": 0.04,
-      "input": 0.3,
-      "output": 1.2
+      "cacheRead": 0.03,
+      "input": 0.25,
+      "output": 1.1
     },
     "vercel-ai-gateway/huggingface/meta-models/Muse-Spark-Open-816B-A42B": {
       "cacheRead": 0.15,
@@ -51436,8 +51488,8 @@
       "output": 2.2
     },
     "vercel-ai-gateway/huggingface/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": {
-      "cacheRead": 0.03,
-      "input": 0.06,
+      "cacheRead": 0.01,
+      "input": 0.05,
       "output": 0.16
     },
     "vercel-ai-gateway/huggingface/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
@@ -51446,7 +51498,7 @@
       "output": 0.4
     },
     "vercel-ai-gateway/huggingface/openai/gpt-oss-120b": {
-      "cacheRead": 0.03,
+      "cacheRead": 0.015,
       "input": 0.03,
       "output": 0.15
     },
@@ -51548,9 +51600,9 @@
       "output": 3
     },
     "vercel-ai-gateway/huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cacheRead": 0.075,
+      "input": 0.083,
+      "output": 0.122
     },
     "vercel-ai-gateway/huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -54345,6 +54397,11 @@
       "input": 0.25,
       "output": 1.5
     },
+    "vercel-ai-gateway/openrouter/google/gemini-3.1-flash-lite-image:batch": {
+      "cacheRead": 0.012499999999999999,
+      "input": 0.125,
+      "output": 0.75
+    },
     "vercel-ai-gateway/openrouter/google/gemini-3.1-flash-lite-preview": {
       "cacheRead": 0.024999999999999998,
       "cacheWrite": 0.0833333333333333,
@@ -54545,6 +54602,11 @@
       "input": 1.5,
       "output": 7.5
     },
+    "vercel-ai-gateway/openrouter/google/gemini-nano-banana-2.1:batch": {
+      "cacheRead": 0.075,
+      "input": 0.75,
+      "output": 3.75
+    },
     "vercel-ai-gateway/openrouter/google/gemini-omni-1.1-flash": {
       "input": 1.5,
       "output": 9
@@ -54566,9 +54628,8 @@
       "output": 0.16
     },
     "vercel-ai-gateway/openrouter/google/gemma-3-4b-it": {
-      "cacheRead": 0.02,
-      "input": 0.04,
-      "output": 0.049999999999999996
+      "input": 0.049999999999999996,
+      "output": 0.09999999999999999
     },
     "vercel-ai-gateway/openrouter/google/gemma-4-26b-a4b-it": {
       "cacheRead": 0.012499999999999999,
@@ -61627,7 +61688,7 @@
           "output": 0.29687,
           "range": [
             0,
-            32000
+            32768
           ]
         },
         {
@@ -61636,7 +61697,7 @@
           "input": 0.17812,
           "output": 0.8906,
           "range": [
-            32000
+            32768
           ]
         }
       ]
@@ -64434,43 +64495,6 @@
           "maxTokens": 8192,
           "name": "Gemma 4 31B IT",
           "reasoning": true
-        },
-        {
-          "contextWindow": 131072,
-          "cost": {
-            "cacheRead": 0.012000000000000002,
-            "cacheWrite": 0,
-            "input": 0.060000000000000005,
-            "output": 0.18
-          },
-          "id": "inclusionAI/Ling-3.0-flash",
-          "input": [
-            "text"
-          ],
-          "maxTokens": 32768,
-          "name": "Ling 3.0 Flash",
-          "reasoning": true,
-          "status": "deprecated",
-          "statusReason": "deepinfra no longer lists this model in its public model inventory."
-        },
-        {
-          "contextWindow": 131072,
-          "cost": {
-            "cacheRead": 0.012000000000000002,
-            "cacheWrite": 0,
-            "input": 0.060000000000000005,
-            "output": 0.18
-          },
-          "id": "inclusionAI/Ling-3.0-flash-VL",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 32768,
-          "name": "Ling 3.0 Flash VL",
-          "reasoning": true,
-          "status": "deprecated",
-          "statusReason": "deepinfra no longer lists this model in its public model inventory."
         },
         {
           "contextWindow": 262144,
@@ -67791,7 +67815,7 @@
         {
           "contextWindow": 131072,
           "cost": {
-            "cacheRead": 0.03,
+            "cacheRead": 0.015,
             "cacheWrite": 0,
             "input": 0.03,
             "output": 0.15
@@ -68905,7 +68929,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 256000,
           "name": "ByteDance Seed: Seed 2.1 Turbo",
           "reasoning": true
         },
@@ -69085,7 +69109,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 147456,
+          "maxTokens": 32768,
           "name": "DeepSeek V3.1",
           "reasoning": true
         },
@@ -69133,7 +69157,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 147456,
+          "maxTokens": 163840,
           "name": "DeepSeek: DeepSeek V3.1 Terminus",
           "reasoning": true
         },
@@ -69165,7 +69189,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 147456,
+          "maxTokens": 163840,
           "name": "DeepSeek: DeepSeek V3.2 Exp",
           "reasoning": true
         },
@@ -69279,7 +69303,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 384000,
           "name": "DeepSeek V4.1 Flash",
           "reasoning": true
         },
@@ -69347,7 +69371,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 384000,
           "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
           "reasoning": true
         },
@@ -69398,7 +69422,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "name": "Fireworks: Ember-1",
           "reasoning": true
         },
@@ -69650,7 +69674,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 65536,
           "name": "Gemini 4 Argon",
           "reasoning": true
         },
@@ -69668,7 +69692,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 65536,
           "name": "Google: Gemini 4 Carbon",
           "reasoning": true
         },
@@ -69686,7 +69710,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 65536,
           "name": "Google: Gemini 4 Hydrogen",
           "reasoning": true
         },
@@ -69704,7 +69728,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 65536,
           "name": "Google: Gemini 4 Neon",
           "reasoning": true
         },
@@ -69740,7 +69764,7 @@
             "text",
             "document"
           ],
-          "maxTokens": 58982,
+          "maxTokens": 32768,
           "name": "Nano Banana 2.1",
           "reasoning": true
         },
@@ -69791,7 +69815,7 @@
             "image",
             "text"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 32768,
           "name": "Gemma 4 26B A4B IT",
           "reasoning": true
         },
@@ -69999,7 +70023,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 32768,
           "name": "inclusionAI: Ling 3.2 Flash",
           "reasoning": true
         },
@@ -70220,7 +70244,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 117964,
+          "maxTokens": 4096,
           "name": "Llama-3.1-8B-Instruct",
           "reasoning": false
         },
@@ -70295,10 +70319,10 @@
         {
           "contextWindow": 131072,
           "cost": {
-            "cacheRead": 0.04,
+            "cacheRead": 0.03,
             "cacheWrite": 0,
-            "input": 0.3,
-            "output": 1.2
+            "input": 0.25,
+            "output": 1.1
           },
           "id": "meta/muse-glimmer-30b",
           "input": [
@@ -70324,7 +70348,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "name": "Muse Spark 1.1",
           "reasoning": true
         },
@@ -70342,7 +70366,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "name": "Muse Spark 1.2",
           "reasoning": true
         },
@@ -70378,7 +70402,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "name": "Muse Spark 1.3",
           "reasoning": true
         },
@@ -70414,7 +70438,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "name": "Muse Spark Open",
           "reasoning": true
         },
@@ -70432,7 +70456,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "name": "Meta: Muse Wonder",
           "reasoning": true
         },
@@ -70464,7 +70488,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 58982,
+          "maxTokens": 65536,
           "name": "MiniMax-M2.5",
           "reasoning": true
         },
@@ -70504,10 +70528,10 @@
         {
           "contextWindow": 1048576,
           "cost": {
-            "cacheRead": 0.015,
+            "cacheRead": 0.01875,
             "cacheWrite": 0,
-            "input": 0.15,
-            "output": 0.6
+            "input": 0.1875,
+            "output": 0.75
           },
           "id": "minimax/minimax-m3.1-flash",
           "input": [
@@ -70870,7 +70894,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 262144,
           "name": "Kimi K2.5",
           "reasoning": true
         },
@@ -70887,7 +70911,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 262144,
           "name": "Kimi K2.6",
           "reasoning": true
         },
@@ -70904,7 +70928,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 262144,
           "name": "Kimi K2.7 Code",
           "reasoning": true
         },
@@ -70939,7 +70963,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 1048576,
           "name": "Kimi K3",
           "reasoning": true
         },
@@ -70974,7 +70998,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 1048576,
           "name": "MoonshotAI: Kimi K3.1 Pro",
           "reasoning": true
         },
@@ -71023,7 +71047,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 262144,
           "name": "Nemotron 3 Nano 30B A3B",
           "reasoning": true
         },
@@ -71066,7 +71090,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 128000,
           "name": "Nemotron 3 Ultra 550B A55B",
           "reasoning": true
         },
@@ -71119,7 +71143,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 8192,
           "name": "NVIDIA: Nemotron 3.5 Super VL",
           "reasoning": true
         },
@@ -71253,7 +71277,7 @@
             "text",
             "document"
           ],
-          "maxTokens": 942818,
+          "maxTokens": 32768,
           "name": "GPT-4.1 nano",
           "reasoning": false
         },
@@ -72509,7 +72533,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 117964,
+          "maxTokens": 131072,
           "name": "GPT OSS 120B",
           "reasoning": true
         },
@@ -72525,7 +72549,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 117964,
+          "maxTokens": 131072,
           "name": "GPT OSS 20B",
           "reasoning": true
         },
@@ -72721,7 +72745,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "name": "Particle AI: Particle-1",
           "reasoning": true
         },
@@ -72732,7 +72756,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "name": "Particle AI: Particle-1 (free)",
           "reasoning": true
         },
@@ -72898,7 +72922,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 117964,
+          "maxTokens": 16384,
           "name": "Qwen: Qwen3 235B A22B Instruct 2507",
           "reasoning": false
         },
@@ -72930,7 +72954,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 16384,
           "name": "Qwen: Qwen3 30B A3B Instruct 2507",
           "reasoning": false
         },
@@ -72978,7 +73002,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 65536,
           "name": "Qwen3-Coder 30B-A3B Instruct",
           "reasoning": false
         },
@@ -73010,7 +73034,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 65536,
           "name": "Qwen3 Coder Next",
           "reasoning": false
         },
@@ -73026,7 +73050,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 32768,
           "name": "Qwen3-Next 80B-A3B Instruct",
           "reasoning": false
         },
@@ -73077,7 +73101,7 @@
             "image",
             "text"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 32768,
           "name": "Qwen: Qwen3 VL 8B Instruct",
           "reasoning": false
         },
@@ -73145,7 +73169,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 65536,
           "name": "Qwen3.5 397B-A17B",
           "reasoning": true
         },
@@ -73366,7 +73390,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 900000,
+          "maxTokens": 131072,
           "name": "Qwen3.8 2.4T A95B",
           "reasoning": true
         },
@@ -73383,7 +73407,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 131072,
           "name": "Qwen3.8 27B",
           "reasoning": true
         },
@@ -73536,7 +73560,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 235929,
+          "maxTokens": 262144,
           "name": "RadixArk: DaisyRose 27B",
           "reasoning": true
         },
@@ -73572,7 +73596,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "name": "Reflection: Beam 1.0 501B A23B",
           "reasoning": true
         },
@@ -73744,7 +73768,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 230400,
+          "maxTokens": 256000,
           "name": "Step 3.7 Flash",
           "reasoning": true
         },
@@ -73761,7 +73785,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 65536,
           "name": "StepFun: Step 5",
           "reasoning": true
         },
@@ -73823,7 +73847,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 65536,
           "name": "Tencent: Hy4",
           "reasoning": true
         },
@@ -73873,7 +73897,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 471859,
+          "maxTokens": 524288,
           "name": "Inkling",
           "reasoning": true
         },
@@ -73924,7 +73948,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 262144,
           "name": "Thinking Machines: Inkling 2 Small",
           "reasoning": true
         },
@@ -74115,7 +74139,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 900000,
+          "maxTokens": 30000,
           "name": "Grok 4.3",
           "reasoning": true
         },
@@ -74133,7 +74157,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 450000,
+          "maxTokens": 500000,
           "name": "Grok 4.5",
           "reasoning": true
         },
@@ -74151,7 +74175,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 450000,
+          "maxTokens": 500000,
           "name": "Grok 4.6",
           "reasoning": true
         },
@@ -74169,7 +74193,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 450000,
+          "maxTokens": 500000,
           "name": "Grok 4.7",
           "reasoning": true
         },
@@ -74351,7 +74375,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 117964,
+          "maxTokens": 131072,
           "name": "GLM-4.7-Flash",
           "reasoning": true
         },
@@ -74447,7 +74471,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "name": "GLM-5.2",
           "reasoning": true
         },
@@ -74495,7 +74519,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "name": "GLM-5.3",
           "reasoning": true
         },
@@ -74545,7 +74569,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "name": "Z.ai: GLM 5.3 Flash (TEE)",
           "reasoning": true
         },
@@ -74612,7 +74636,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "name": "Z.ai: GLM 5.4",
           "reasoning": true
         },
@@ -90153,7 +90177,7 @@
           "status": "deprecated"
         },
         {
-          "contextWindow": 1000000,
+          "contextWindow": 1048576,
           "cost": {
             "cacheRead": 0.00299,
             "cacheWrite": 0,
@@ -90166,12 +90190,12 @@
             "image",
             "document"
           ],
-          "maxTokens": 384000,
+          "maxTokens": 393216,
           "name": "DeepSeek V4.1 Flash",
           "reasoning": true
         },
         {
-          "contextWindow": 1000000,
+          "contextWindow": 1048576,
           "cost": {
             "cacheRead": 0.00299,
             "cacheWrite": 0,
@@ -90184,12 +90208,12 @@
             "image",
             "document"
           ],
-          "maxTokens": 384000,
+          "maxTokens": 393216,
           "name": "DeepSeek V4.1 Flash 1017",
           "reasoning": true
         },
         {
-          "contextWindow": 1000000,
+          "contextWindow": 1048576,
           "cost": {
             "cacheRead": 0.0024,
             "cacheWrite": 0,
@@ -90202,7 +90226,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 384000,
+          "maxTokens": 393216,
           "name": "DeepSeek V4.1 Flash 1017 Economy",
           "reasoning": true
         },
@@ -90369,7 +90393,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 1024000,
+          "contextWindow": 1048576,
           "cost": {
             "cacheRead": 0.02395,
             "cacheWrite": 0,
@@ -90382,7 +90406,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 256000,
+          "maxTokens": 262144,
           "name": "Seed 2.1 Lite",
           "reasoning": true
         },
@@ -90404,7 +90428,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 1024000,
+          "contextWindow": 1048576,
           "cost": {
             "cacheRead": 0.17966,
             "cacheWrite": 0,
@@ -90417,7 +90441,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 256000,
+          "maxTokens": 262144,
           "name": "Seed 2.1 Pro",
           "reasoning": true
         },
@@ -90439,7 +90463,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 128000,
+          "contextWindow": 131072,
           "cost": {
             "cacheRead": 0.02375,
             "cacheWrite": 0,
@@ -90453,7 +90477,7 @@
                 "output": 0.29687,
                 "range": [
                   0,
-                  32000
+                  32768
                 ]
               },
               {
@@ -90462,7 +90486,7 @@
                 "input": 0.17812,
                 "output": 0.8906,
                 "range": [
-                  32000
+                  32768
                 ]
               }
             ]
@@ -90473,7 +90497,7 @@
             "image",
             "document"
           ],
-          "maxTokens": 32000,
+          "maxTokens": 32768,
           "name": "Seed Character",
           "reasoning": true
         },
@@ -90693,24 +90717,24 @@
           "reasoning": true
         },
         {
-          "contextWindow": 1024000,
+          "contextWindow": 1048576,
           "id": "doubao-seed-2.1-lite",
           "input": [
             "text",
             "image"
           ],
-          "maxTokens": 256000,
+          "maxTokens": 262144,
           "name": "Seed 2.1 Lite",
           "reasoning": true
         },
         {
-          "contextWindow": 1024000,
+          "contextWindow": 1048576,
           "id": "doubao-seed-2.1-pro",
           "input": [
             "text",
             "image"
           ],
-          "maxTokens": 256000,
+          "maxTokens": 262144,
           "name": "Seed 2.1 Pro",
           "reasoning": true
         },
@@ -90732,13 +90756,13 @@
           "reasoning": true
         },
         {
-          "contextWindow": 1024000,
+          "contextWindow": 1048576,
           "id": "doubao-seed-evolving",
           "input": [
             "text",
             "image"
           ],
-          "maxTokens": 256000,
+          "maxTokens": 262144,
           "name": "Seed Evolving",
           "reasoning": true
         },
@@ -91670,5 +91694,5 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "6b1aec0657bf700fd99fab437436cdc9c7e40cf5"
+  "sourceCommit": "70c6611749ca0264b8f617bec2c12b8a24073835"
 }
