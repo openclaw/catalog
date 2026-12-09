@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796761630717,
+  "generatedAt": 1796777083089,
   "models": [
     {
       "id": "abliterated-model",
@@ -1638,16 +1638,12 @@
       "maxTokens": 65536,
       "name": "Gemma 4 31B IT Heretic TEE",
       "pricing": {
-        "cacheRead": 0.011999999999999997,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.12,
-        "output": 0.37,
         "source": "chutes",
-        "status": "known",
-        "unit": "million_tokens"
+        "status": "unavailable"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "chutes no longer lists this model in its public model inventory."
     },
     {
       "id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
@@ -40610,8 +40606,8 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
-      "cacheRead": 0.13,
-      "input": 0.1259,
+      "cacheRead": 0.3,
+      "input": 0.3,
       "output": 4.4,
       "source": "openRouter"
     },
@@ -41347,20 +41343,20 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.21,
-      "input": 0.68459,
-      "output": 1.5510000000000002,
+      "cacheRead": 0.19999999999999998,
+      "input": 0.8899999999999999,
+      "output": 1.5069,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
-      "cacheRead": 0.13,
-      "input": 0.1259,
+      "cacheRead": 0.3,
+      "input": 0.3,
       "output": 4.4,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.018,
-      "input": 0.049999999999999996,
+      "cacheRead": 0.0024,
+      "input": 0.12,
       "output": 0.48,
       "source": "openRouter"
     },
@@ -42195,8 +42191,8 @@
     },
     "openrouter/nvidia/nemotron-3-ultra-550b-a55b": {
       "cacheRead": 0.09999999999999999,
-      "input": 0.25,
-      "output": 2,
+      "input": 0.5,
+      "output": 2.2,
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
@@ -43987,8 +43983,8 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3-coder-30b-a3b-instruct": {
-      "input": 0.07,
-      "output": 0.28,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3-coder-flash": {
@@ -44163,9 +44159,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.10400000000000001,
-      "input": 0.11499999999999999,
-      "output": 0.864,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.09999999999999999,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -44520,9 +44516,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy3": {
-      "cacheRead": 0.020625,
-      "input": 0.0825,
-      "output": 0.33,
+      "cacheRead": 0.032999999999999995,
+      "input": 0.13199999999999998,
+      "output": 0.5279999999999999,
       "source": "openRouter"
     },
     "openrouter/tencent/hy4": {
@@ -44946,15 +44942,15 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.1": {
-      "cacheRead": 0.14196,
-      "input": 0.7644000000000001,
-      "output": 2.4024,
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.1:tee": {
-      "cacheRead": 0.0765,
-      "input": 0.765,
-      "output": 2.475,
+      "cacheRead": 0.08499999999999999,
+      "input": 0.85,
+      "output": 2.75,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.2": {
@@ -46549,7 +46545,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "968b07a07c03bada49273d101dbf74622bf13f18",
+  "sourceCommit": "e0f46a5c09724b38f9cebd4b3a78667009a6ca70",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -55733,8 +55729,8 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
-      "cacheRead": 0.13,
-      "input": 0.1259,
+      "cacheRead": 0.3,
+      "input": 0.3,
       "output": 4.4,
       "source": "openRouter"
     },
@@ -56470,20 +56466,20 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.21,
-      "input": 0.68459,
-      "output": 1.5510000000000002,
+      "cacheRead": 0.19999999999999998,
+      "input": 0.8899999999999999,
+      "output": 1.5069,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
-      "cacheRead": 0.13,
-      "input": 0.1259,
+      "cacheRead": 0.3,
+      "input": 0.3,
       "output": 4.4,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.018,
-      "input": 0.049999999999999996,
+      "cacheRead": 0.0024,
+      "input": 0.12,
       "output": 0.48,
       "source": "openRouter"
     },
@@ -57318,8 +57314,8 @@
     },
     "openrouter/nvidia/nemotron-3-ultra-550b-a55b": {
       "cacheRead": 0.09999999999999999,
-      "input": 0.25,
-      "output": 2,
+      "input": 0.5,
+      "output": 2.2,
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
@@ -59110,8 +59106,8 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3-coder-30b-a3b-instruct": {
-      "input": 0.07,
-      "output": 0.28,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3-coder-flash": {
@@ -59286,9 +59282,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.10400000000000001,
-      "input": 0.11499999999999999,
-      "output": 0.864,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.09999999999999999,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -59643,9 +59639,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy3": {
-      "cacheRead": 0.020625,
-      "input": 0.0825,
-      "output": 0.33,
+      "cacheRead": 0.032999999999999995,
+      "input": 0.13199999999999998,
+      "output": 0.5279999999999999,
       "source": "openRouter"
     },
     "openrouter/tencent/hy4": {
@@ -60069,15 +60065,15 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.1": {
-      "cacheRead": 0.14196,
-      "input": 0.7644000000000001,
-      "output": 2.4024,
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.1:tee": {
-      "cacheRead": 0.0765,
-      "input": 0.765,
-      "output": 2.475,
+      "cacheRead": 0.08499999999999999,
+      "input": 0.85,
+      "output": 2.75,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.2": {
