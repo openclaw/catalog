@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796906346177,
+  "generatedAt": 1796920219638,
   "models": [
     {
       "id": "abliterated-model",
@@ -1445,7 +1445,7 @@
       "maxTokens": 131072,
       "name": "Ergo TEE",
       "pricing": {
-        "cacheRead": 0.03272499999999998,
+        "cacheRead": 0.028474999999999976,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.85,
@@ -4566,6 +4566,28 @@
       "reasoning": true
     },
     {
+      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot",
+      "provider": "fireworks",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 384000,
+      "name": "DeepSeek V4.1 Flash 1017 Flex Spot",
+      "pricing": {
+        "cacheRead": 0.0015,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.075,
+        "output": 0.3,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
       "provider": "fireworks",
       "contextWindow": 1000000,
@@ -4632,6 +4654,28 @@
       "reasoning": true
     },
     {
+      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot",
+      "provider": "fireworks",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 384000,
+      "name": "DeepSeek V4.1 Flash 1017 Spot (US)",
+      "pricing": {
+        "cacheRead": 0.0045,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.225,
+        "output": 0.9,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "accounts/fireworks/routers/deepseek-v4p1-flash-spot",
       "provider": "fireworks",
       "contextWindow": 1000000,
@@ -4669,6 +4713,50 @@
         "currency": "USD",
         "input": 0.45,
         "output": 1.8,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-us-spot",
+      "provider": "fireworks",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 384000,
+      "name": "DeepSeek V4.1 Flash Spot (US)",
+      "pricing": {
+        "cacheRead": 0.0045,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.225,
+        "output": 0.9,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "accounts/fireworks/routers/ember-1-spot",
+      "provider": "fireworks",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 131072,
+      "name": "Ember-1 Spot",
+      "pricing": {
+        "cacheRead": 0.15,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1.5,
+        "output": 7.5,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -4719,6 +4807,50 @@
       "reasoning": true
     },
     {
+      "id": "accounts/fireworks/routers/glm-5p3-flash-flex-spot",
+      "provider": "fireworks",
+      "contextWindow": 1048573,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 131072,
+      "name": "GLM 5.3 Flash Flex Spot",
+      "pricing": {
+        "cacheRead": 0.0075,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.0375,
+        "output": 0.125,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "accounts/fireworks/routers/glm-5p3-flash-spot",
+      "provider": "fireworks",
+      "contextWindow": 1048573,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 131072,
+      "name": "GLM 5.3 Flash Spot",
+      "pricing": {
+        "cacheRead": 0.015,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.075,
+        "output": 0.25,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "accounts/fireworks/routers/glm-5p3-flash-us",
       "provider": "fireworks",
       "contextWindow": 1048573,
@@ -4734,6 +4866,28 @@
         "currency": "USD",
         "input": 0.225,
         "output": 0.75,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "accounts/fireworks/routers/glm-5p3-flash-us-spot",
+      "provider": "fireworks",
+      "contextWindow": 1048573,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 131072,
+      "name": "GLM 5.3 Flash Spot (US)",
+      "pricing": {
+        "cacheRead": 0.0225,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.1125,
+        "output": 0.375,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -4825,6 +4979,27 @@
       "reasoning": true
     },
     {
+      "id": "accounts/fireworks/routers/glm-5p3-us-spot",
+      "provider": "fireworks",
+      "contextWindow": 1048573,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 262144,
+      "name": "GLM 5.3 Spot (US)",
+      "pricing": {
+        "cacheRead": 0.195,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1.05,
+        "output": 3.3,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "accounts/fireworks/routers/glm-fast-latest",
       "provider": "fireworks",
       "contextWindow": 1048572,
@@ -4882,6 +5057,50 @@
         "currency": "USD",
         "input": 1.4,
         "output": 4.4,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "accounts/fireworks/routers/hy4-flash-spot",
+      "provider": "fireworks",
+      "contextWindow": 524288,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Hy4 flash Spot",
+      "pricing": {
+        "cacheRead": 0.0015,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.035,
+        "output": 0.1405,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "accounts/fireworks/routers/inkling-2-mini-spot",
+      "provider": "fireworks",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Inkling 2 Mini Spot",
+      "pricing": {
+        "cacheRead": 0.0075,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.075,
+        "output": 0.25,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -4977,6 +5196,50 @@
       "reasoning": true
     },
     {
+      "id": "accounts/fireworks/routers/kimi-k3-us-spot",
+      "provider": "fireworks",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 1048576,
+      "name": "Kimi K3 Spot (US)",
+      "pricing": {
+        "cacheRead": 0.225,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 2.25,
+        "output": 11.25,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "accounts/fireworks/routers/kimi-k3p1-pro-spot",
+      "provider": "fireworks",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 1048576,
+      "name": "Kimi K3.1 Pro Spot",
+      "pricing": {
+        "cacheRead": 0.1,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1,
+        "output": 5,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
       "provider": "fireworks",
       "contextWindow": 1048576,
@@ -5014,6 +5277,28 @@
         "currency": "USD",
         "input": 2.5,
         "output": 12.5,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "accounts/fireworks/routers/kimi-k3p1-pro-us-spot",
+      "provider": "fireworks",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 1048576,
+      "name": "Kimi K3.1 Pro Spot (US)",
+      "pricing": {
+        "cacheRead": 0.125,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1.25,
+        "output": 6.25,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -5064,6 +5349,28 @@
       "reasoning": true
     },
     {
+      "id": "accounts/fireworks/routers/muse-spark-open-spot",
+      "provider": "fireworks",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 131072,
+      "name": "Muse Spark Open Spot",
+      "pricing": {
+        "cacheRead": 0.075,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.625,
+        "output": 2.125,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "accounts/fireworks/routers/qwen-max-latest",
       "provider": "fireworks",
       "contextWindow": 262144,
@@ -5079,6 +5386,28 @@
         "currency": "USD",
         "input": 2,
         "output": 6,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "accounts/fireworks/routers/qwen4-max-spot",
+      "provider": "fireworks",
+      "contextWindow": 262144,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 262144,
+      "name": "Qwen4 Max Spot",
+      "pricing": {
+        "cacheRead": 0.0375,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.75,
+        "output": 2.25,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -7118,10 +7447,10 @@
       "maxTokens": 393216,
       "name": "DeepSeek: DeepSeek Pro Latest",
       "pricing": {
-        "cacheRead": 0.13,
+        "cacheRead": 0.16,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.1294,
+        "input": 0.1556,
         "output": 4.4,
         "source": "modelsDev",
         "status": "known",
@@ -8843,11 +9172,11 @@
       "maxTokens": 393216,
       "name": "DeepSeek V4 Pro",
       "pricing": {
-        "cacheRead": 0.23,
+        "cacheRead": 0.2,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.43278,
-        "output": 1.5356,
+        "input": 0.84852,
+        "output": 1.5217,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -8864,10 +9193,10 @@
       "maxTokens": 393216,
       "name": "DeepSeek V4 Pro 0813",
       "pricing": {
-        "cacheRead": 0.13,
+        "cacheRead": 0.16,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.1294,
+        "input": 0.1556,
         "output": 4.4,
         "source": "modelsDev",
         "status": "known",
@@ -13899,7 +14228,7 @@
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.18,
-        "output": 1.725,
+        "output": 1.5,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -13921,7 +14250,7 @@
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.18,
-        "output": 1.725,
+        "output": 1.5,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -14295,7 +14624,7 @@
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.034,
-        "output": 1.44,
+        "output": 1.25,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -14317,7 +14646,7 @@
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.034,
-        "output": 1.44,
+        "output": 1.25,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -18836,6 +19165,20 @@
       ],
       "maxTokens": 1048576,
       "name": "Step 5 Preview",
+      "pricing": {
+        "status": "unknown"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "provider": "nvidia",
+      "contextWindow": 1048576,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 65536,
+      "name": "Inkling 2 Mini",
       "pricing": {
         "status": "unknown"
       },
@@ -37884,9 +38227,9 @@
       "source": "modelsDev"
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.03825,
-      "input": 0.0425,
-      "output": 0.0625,
+      "cacheRead": 0.037,
+      "input": 0.041,
+      "output": 0.061,
       "source": "modelsDev"
     },
     "kilocode/rekaai/reka-flash-3": {
@@ -39399,9 +39742,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
-      "cacheRead": 0.14,
-      "input": 0.13899999999999998,
-      "output": 4.4,
+      "cacheRead": 0.00441,
+      "input": 0.1386,
+      "output": 0.4158,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-v4-flash-latest": {
@@ -39662,7 +40005,7 @@
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0:tee": {
-      "cacheRead": 0.0294525,
+      "cacheRead": 0.025627499999999998,
       "input": 0.765,
       "output": 2.3850000000000002,
       "source": "openRouter"
@@ -40136,15 +40479,15 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.19999999999999998,
-      "input": 0.84852,
-      "output": 1.5217,
+      "cacheRead": 0.21,
+      "input": 0.7453339999999999,
+      "output": 1.5075,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
-      "cacheRead": 0.14,
-      "input": 0.13899999999999998,
-      "output": 4.4,
+      "cacheRead": 0.3,
+      "input": 0.55,
+      "output": 2,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
@@ -40778,9 +41121,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -42874,9 +43217,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.08499999999999999,
-      "output": 0.125,
+      "cacheRead": 0.075,
+      "input": 0.083,
+      "output": 0.12200000000000001,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -42950,9 +43293,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.10400000000000001,
-      "input": 0.116,
-      "output": 0.869,
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -43307,9 +43650,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy3": {
-      "cacheRead": 0.032999999999999995,
-      "input": 0.13199999999999998,
-      "output": 0.5279999999999999,
+      "cacheRead": 0.020625,
+      "input": 0.0825,
+      "output": 0.33,
       "source": "openRouter"
     },
     "openrouter/tencent/hy4": {
@@ -45318,7 +45661,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "2605037247425133638652b15af589166a1ad6ea",
+  "sourceCommit": "1f6fdc5bce46ae3cc3daf2e2f9d0d905d62e7ac4",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -48778,6 +49121,12 @@
       "output": 0.6,
       "source": "modelsDev"
     },
+    "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot": {
+      "cacheRead": 0.0015,
+      "input": 0.075,
+      "output": 0.3,
+      "source": "modelsDev"
+    },
     "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot": {
       "cacheRead": 0.003,
       "input": 0.15,
@@ -48796,6 +49145,12 @@
       "output": 1.8,
       "source": "modelsDev"
     },
+    "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot": {
+      "cacheRead": 0.0045,
+      "input": 0.225,
+      "output": 0.9,
+      "source": "modelsDev"
+    },
     "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-spot": {
       "cacheRead": 0.003,
       "input": 0.15,
@@ -48806,6 +49161,18 @@
       "cacheRead": 0.009,
       "input": 0.45,
       "output": 1.8,
+      "source": "modelsDev"
+    },
+    "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-us-spot": {
+      "cacheRead": 0.0045,
+      "input": 0.225,
+      "output": 0.9,
+      "source": "modelsDev"
+    },
+    "fireworks-ai/accounts/fireworks/routers/ember-1-spot": {
+      "cacheRead": 0.15,
+      "input": 1.5,
+      "output": 7.5,
       "source": "modelsDev"
     },
     "fireworks-ai/accounts/fireworks/routers/glm-5p3-fast": {
@@ -48820,10 +49187,28 @@
       "output": 0.25,
       "source": "modelsDev"
     },
+    "fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot": {
+      "cacheRead": 0.0075,
+      "input": 0.0375,
+      "output": 0.125,
+      "source": "modelsDev"
+    },
+    "fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-spot": {
+      "cacheRead": 0.015,
+      "input": 0.075,
+      "output": 0.25,
+      "source": "modelsDev"
+    },
     "fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-us": {
       "cacheRead": 0.045,
       "input": 0.225,
       "output": 0.75,
+      "source": "modelsDev"
+    },
+    "fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-us-spot": {
+      "cacheRead": 0.0225,
+      "input": 0.1125,
+      "output": 0.375,
       "source": "modelsDev"
     },
     "fireworks-ai/accounts/fireworks/routers/glm-5p3-flex": {
@@ -48850,6 +49235,12 @@
       "output": 6.6,
       "source": "modelsDev"
     },
+    "fireworks-ai/accounts/fireworks/routers/glm-5p3-us-spot": {
+      "cacheRead": 0.195,
+      "input": 1.05,
+      "output": 3.3,
+      "source": "modelsDev"
+    },
     "fireworks-ai/accounts/fireworks/routers/glm-fast-latest": {
       "cacheRead": 0.39,
       "input": 2.1,
@@ -48866,6 +49257,18 @@
       "cacheRead": 0.26,
       "input": 1.4,
       "output": 4.4,
+      "source": "modelsDev"
+    },
+    "fireworks-ai/accounts/fireworks/routers/hy4-flash-spot": {
+      "cacheRead": 0.0015,
+      "input": 0.035,
+      "output": 0.1405,
+      "source": "modelsDev"
+    },
+    "fireworks-ai/accounts/fireworks/routers/inkling-2-mini-spot": {
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.25,
       "source": "modelsDev"
     },
     "fireworks-ai/accounts/fireworks/routers/kimi-fast-latest": {
@@ -48892,6 +49295,18 @@
       "output": 22.5,
       "source": "modelsDev"
     },
+    "fireworks-ai/accounts/fireworks/routers/kimi-k3-us-spot": {
+      "cacheRead": 0.225,
+      "input": 2.25,
+      "output": 11.25,
+      "source": "modelsDev"
+    },
+    "fireworks-ai/accounts/fireworks/routers/kimi-k3p1-pro-spot": {
+      "cacheRead": 0.1,
+      "input": 1,
+      "output": 5,
+      "source": "modelsDev"
+    },
     "fireworks-ai/accounts/fireworks/routers/kimi-k3p1-pro-ultrafast": {
       "cacheRead": 0.5,
       "input": 5,
@@ -48902,6 +49317,12 @@
       "cacheRead": 0.25,
       "input": 2.5,
       "output": 12.5,
+      "source": "modelsDev"
+    },
+    "fireworks-ai/accounts/fireworks/routers/kimi-k3p1-pro-us-spot": {
+      "cacheRead": 0.125,
+      "input": 1.25,
+      "output": 6.25,
       "source": "modelsDev"
     },
     "fireworks-ai/accounts/fireworks/routers/kimi-latest": {
@@ -48916,10 +49337,34 @@
       "output": 1.2,
       "source": "modelsDev"
     },
+    "fireworks-ai/accounts/fireworks/routers/muse-spark-open-spot": {
+      "cacheRead": 0.075,
+      "input": 0.625,
+      "output": 2.125,
+      "source": "modelsDev"
+    },
+    "fireworks-ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot": {
+      "cacheRead": 0.06,
+      "input": 0.3,
+      "output": 1.2,
+      "source": "modelsDev"
+    },
+    "fireworks-ai/accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot": {
+      "cacheRead": 0.005,
+      "input": 0.025,
+      "output": 0.1,
+      "source": "modelsDev"
+    },
     "fireworks-ai/accounts/fireworks/routers/qwen-max-latest": {
       "cacheRead": 0.25,
       "input": 2,
       "output": 6,
+      "source": "modelsDev"
+    },
+    "fireworks-ai/accounts/fireworks/routers/qwen4-max-spot": {
+      "cacheRead": 0.0375,
+      "input": 0.75,
+      "output": 2.25,
       "source": "modelsDev"
     },
     "fireworks/accounts/fireworks/models/deepseek-v4p1-flash": {
@@ -49067,6 +49512,13 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
+    "fireworks/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot": {
+      "cacheRead": 0.0015,
+      "input": 0.075,
+      "output": 0.3,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
     "fireworks/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot": {
       "cacheRead": 0.003,
       "input": 0.15,
@@ -49088,6 +49540,13 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
+    "fireworks/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot": {
+      "cacheRead": 0.0045,
+      "input": 0.225,
+      "output": 0.9,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
     "fireworks/accounts/fireworks/routers/deepseek-v4p1-flash-spot": {
       "cacheRead": 0.003,
       "input": 0.15,
@@ -49099,6 +49558,20 @@
       "cacheRead": 0.009,
       "input": 0.45,
       "output": 1.8,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "fireworks/accounts/fireworks/routers/deepseek-v4p1-flash-us-spot": {
+      "cacheRead": 0.0045,
+      "input": 0.225,
+      "output": 0.9,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "fireworks/accounts/fireworks/routers/ember-1-spot": {
+      "cacheRead": 0.15,
+      "input": 1.5,
+      "output": 7.5,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
@@ -49116,10 +49589,31 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
+    "fireworks/accounts/fireworks/routers/glm-5p3-flash-flex-spot": {
+      "cacheRead": 0.0075,
+      "input": 0.0375,
+      "output": 0.125,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "fireworks/accounts/fireworks/routers/glm-5p3-flash-spot": {
+      "cacheRead": 0.015,
+      "input": 0.075,
+      "output": 0.25,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
     "fireworks/accounts/fireworks/routers/glm-5p3-flash-us": {
       "cacheRead": 0.045,
       "input": 0.225,
       "output": 0.75,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "fireworks/accounts/fireworks/routers/glm-5p3-flash-us-spot": {
+      "cacheRead": 0.0225,
+      "input": 0.1125,
+      "output": 0.375,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
@@ -49151,6 +49645,13 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
+    "fireworks/accounts/fireworks/routers/glm-5p3-us-spot": {
+      "cacheRead": 0.195,
+      "input": 1.05,
+      "output": 3.3,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
     "fireworks/accounts/fireworks/routers/glm-fast-latest": {
       "cacheRead": 0.39,
       "input": 2.1,
@@ -49169,6 +49670,20 @@
       "cacheRead": 0.26,
       "input": 1.4,
       "output": 4.4,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "fireworks/accounts/fireworks/routers/hy4-flash-spot": {
+      "cacheRead": 0.0015,
+      "input": 0.035,
+      "output": 0.1405,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "fireworks/accounts/fireworks/routers/inkling-2-mini-spot": {
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.25,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
@@ -49200,6 +49715,20 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
+    "fireworks/accounts/fireworks/routers/kimi-k3-us-spot": {
+      "cacheRead": 0.225,
+      "input": 2.25,
+      "output": 11.25,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "fireworks/accounts/fireworks/routers/kimi-k3p1-pro-spot": {
+      "cacheRead": 0.1,
+      "input": 1,
+      "output": 5,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
     "fireworks/accounts/fireworks/routers/kimi-k3p1-pro-ultrafast": {
       "cacheRead": 0.5,
       "input": 5,
@@ -49211,6 +49740,13 @@
       "cacheRead": 0.25,
       "input": 2.5,
       "output": 12.5,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "fireworks/accounts/fireworks/routers/kimi-k3p1-pro-us-spot": {
+      "cacheRead": 0.125,
+      "input": 1.25,
+      "output": 6.25,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
@@ -49228,10 +49764,36 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
+    "fireworks/accounts/fireworks/routers/muse-spark-open-spot": {
+      "cacheRead": 0.075,
+      "input": 0.625,
+      "output": 2.125,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "fireworks/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot": {
+      "cacheRead": 0.06,
+      "input": 0.3,
+      "output": 1.2,
+      "source": "modelsDev"
+    },
+    "fireworks/accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot": {
+      "cacheRead": 0.005,
+      "input": 0.025,
+      "output": 0.1,
+      "source": "modelsDev"
+    },
     "fireworks/accounts/fireworks/routers/qwen-max-latest": {
       "cacheRead": 0.25,
       "input": 2,
       "output": 6,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "fireworks/accounts/fireworks/routers/qwen4-max-spot": {
+      "cacheRead": 0.0375,
+      "input": 0.75,
+      "output": 2.25,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
@@ -51182,9 +51744,9 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "cacheRead": 0.23,
-      "input": 0.45306,
-      "output": 1.5356,
+      "cacheRead": 0.2,
+      "input": 0.8688,
+      "output": 1.5217,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -51232,9 +51794,9 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.03825,
-      "input": 0.0765,
-      "output": 0.2295,
+      "cacheRead": 0.03588,
+      "input": 0.06164,
+      "output": 0.2668,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
@@ -51568,9 +52130,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-35B-A3B": {
-      "cacheRead": 0.035,
-      "input": 0.1,
-      "output": 0.89,
+      "cacheRead": 0.104,
+      "input": 0.116,
+      "output": 0.869,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.8-2.4T-A95B": {
@@ -54522,9 +55084,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
-      "cacheRead": 0.14,
-      "input": 0.13899999999999998,
-      "output": 4.4,
+      "cacheRead": 0.00441,
+      "input": 0.1386,
+      "output": 0.4158,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-v4-flash-latest": {
@@ -54785,7 +55347,7 @@
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0:tee": {
-      "cacheRead": 0.0294525,
+      "cacheRead": 0.025627499999999998,
       "input": 0.765,
       "output": 2.3850000000000002,
       "source": "openRouter"
@@ -55259,15 +55821,15 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.19999999999999998,
-      "input": 0.84852,
-      "output": 1.5217,
+      "cacheRead": 0.21,
+      "input": 0.7453339999999999,
+      "output": 1.5075,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
-      "cacheRead": 0.14,
-      "input": 0.13899999999999998,
-      "output": 4.4,
+      "cacheRead": 0.3,
+      "input": 0.55,
+      "output": 2,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
@@ -55901,9 +56463,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -57997,9 +58559,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.08499999999999999,
-      "output": 0.125,
+      "cacheRead": 0.075,
+      "input": 0.083,
+      "output": 0.12200000000000001,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -58073,9 +58635,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.10400000000000001,
-      "input": 0.116,
-      "output": 0.869,
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -58430,9 +58992,9 @@
       "source": "openRouter"
     },
     "openrouter/tencent/hy3": {
-      "cacheRead": 0.032999999999999995,
-      "input": 0.13199999999999998,
-      "output": 0.5279999999999999,
+      "cacheRead": 0.020625,
+      "input": 0.0825,
+      "output": 0.33,
       "source": "openRouter"
     },
     "openrouter/tencent/hy4": {
