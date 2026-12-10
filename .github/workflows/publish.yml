@@ -229,7 +229,7 @@ jobs:
           fi
           # The deploy below runs these on the same files; a catalog that would not
           # deploy must fail here, before it reaches main.
-          node --test scripts/hosting.test.mjs scripts/guard.test.mjs
+          node --test scripts/hosting.test.mjs scripts/guard.test.mjs scripts/freshness.test.mjs
           node scripts/build.mjs
           git push origin HEAD:main
 
@@ -249,7 +249,7 @@ jobs:
 
       - name: Test and stage static assets
         run: |
-          node --test scripts/hosting.test.mjs scripts/guard.test.mjs
+          node --test scripts/hosting.test.mjs scripts/guard.test.mjs scripts/freshness.test.mjs
           node scripts/build.mjs
           npx --yes wrangler@4.162.0 deploy --dry-run --env preview
 

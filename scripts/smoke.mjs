@@ -2,11 +2,17 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { setTimeout as sleep } from "node:timers/promises";
+import { freshnessBytes } from "./freshness.mjs";
 
 const base = new URL(process.argv[2]);
 const expectedV1 = await readFile(process.argv[3] ?? "models/v1/catalog.json");
 const expectedV2 = await readFile(process.argv[4] ?? "models/v2/catalog.json");
 const expectedV3 = await readFile(process.argv[5] ?? "models/v3/catalog.json");
+const expectedFreshness = freshnessBytes(
+  JSON.parse(expectedV1.toString("utf8")),
+  JSON.parse(expectedV2.toString("utf8")),
+  JSON.parse(expectedV3.toString("utf8")),
+);
 const request = (target, options = {}) => fetch(target, {
   ...options,
   redirect: "manual",
@@ -57,6 +63,7 @@ for (const [path, expected] of [
   ["/models/catalog.json", expectedV1],
   ["/models/v2/catalog.json", expectedV2],
   ["/models/v3/catalog.json", expectedV3],
+  ["/models/freshness.json", expectedFreshness],
 ]) {
   const url = new URL(path, base);
   const { response, body } = await fetchDeployed(url, expected);
@@ -95,4 +102,4 @@ for (const path of ["/missing.json", "/README.md", "/.git/config", "/_headers"])
   assert.equal(missing.status, 404, `${path} must not be published`);
   await missing.body?.cancel();
 }
-console.log(`Catalog smoke passed: ${base} (all four catalog URLs).`);
+console.log(`Catalog smoke passed: ${base} (four catalog URLs and freshness).`);
