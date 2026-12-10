@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796920219638,
+  "generatedAt": 1796934606084,
   "models": [
     {
       "id": "abliterated-model",
@@ -7447,11 +7447,11 @@
       "maxTokens": 393216,
       "name": "DeepSeek: DeepSeek Pro Latest",
       "pricing": {
-        "cacheRead": 0.16,
+        "cacheRead": 0.3,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.1556,
-        "output": 4.4,
+        "input": 0.55,
+        "output": 2,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -7957,7 +7957,7 @@
       "maxTokens": 131072,
       "name": "Ergo 1.0",
       "pricing": {
-        "cacheRead": 0.032725,
+        "cacheRead": 0.028475,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.85,
@@ -7978,7 +7978,7 @@
       "maxTokens": 131072,
       "name": "Amazon Ergo (TEE)",
       "pricing": {
-        "cacheRead": 0.032725,
+        "cacheRead": 0.028475,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.85,
@@ -9172,11 +9172,11 @@
       "maxTokens": 393216,
       "name": "DeepSeek V4 Pro",
       "pricing": {
-        "cacheRead": 0.2,
+        "cacheRead": 0.21,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.84852,
-        "output": 1.5217,
+        "input": 0.72515,
+        "output": 1.5228,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -9193,11 +9193,11 @@
       "maxTokens": 393216,
       "name": "DeepSeek V4 Pro 0813",
       "pricing": {
-        "cacheRead": 0.16,
+        "cacheRead": 0.3,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.1556,
-        "output": 4.4,
+        "input": 0.55,
+        "output": 2,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -10889,11 +10889,11 @@
       "maxTokens": 524288,
       "name": "MiniMax: MiniMax M3.1 Flash",
       "pricing": {
-        "cacheRead": 0.01875,
+        "cacheRead": 0.015,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.1875,
-        "output": 0.75,
+        "input": 0.15,
+        "output": 0.6,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -14287,7 +14287,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 65536,
+      "maxTokens": 81920,
       "name": "Qwen3.5 397B-A17B",
       "pricing": {
         "cacheRead": 0.176,
@@ -23108,6 +23108,28 @@
         "currency": "USD",
         "input": 0.15,
         "output": 0.6,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "deepseek-v4.1-flash-economy",
+      "provider": "tencent-tokenhub",
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 384000,
+      "name": "DeepSeek V4.1 Flash Economy",
+      "pricing": {
+        "cacheRead": 0.002393,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.119661,
+        "output": 0.478644,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -39789,9 +39811,9 @@
       "source": "openRouter"
     },
     "openrouter/~moonshotai/kimi-latest": {
-      "cacheRead": 0.14,
-      "input": 0.1453,
-      "output": 12.289399999999999,
+      "cacheRead": 0.182,
+      "input": 0.192,
+      "output": 15.9,
       "source": "openRouter"
     },
     "openrouter/~moonshotai/kimi-pro-latest": {
@@ -40480,8 +40502,8 @@
     },
     "openrouter/deepseek/deepseek-v4-pro": {
       "cacheRead": 0.21,
-      "input": 0.7453339999999999,
-      "output": 1.5075,
+      "input": 0.68459,
+      "output": 1.5581,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -40894,9 +40916,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.045,
-      "input": 0.09,
-      "output": 0.27,
+      "cacheRead": 0.03825,
+      "input": 0.0765,
+      "output": 0.2295,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it:tee": {
@@ -41355,7 +41377,6 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-4.1-mini:batch": {
-      "cacheRead": 0.049999999999999996,
       "input": 0.19999999999999998,
       "output": 0.7999999999999999,
       "source": "openRouter"
@@ -41367,7 +41388,6 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-4.1:batch": {
-      "cacheRead": 0.25,
       "input": 1,
       "output": 4,
       "source": "openRouter"
@@ -41408,13 +41428,11 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-4o-mini:batch": {
-      "cacheRead": 0.0375,
       "input": 0.075,
       "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-4o:batch": {
-      "cacheRead": 0.625,
       "input": 1.25,
       "output": 5,
       "source": "openRouter"
@@ -41869,13 +41887,14 @@
     },
     "openrouter/openai/gpt-5.6-luna-pro:batch": {
       "cacheRead": 0.01,
+      "cacheWrite": 0.125,
       "input": 0.09999999999999999,
       "output": 0.6,
       "source": "openRouter",
       "tieredPricing": [
         {
           "cacheRead": 0.01,
-          "cacheWrite": 0,
+          "cacheWrite": 0.125,
           "input": 0.09999999999999999,
           "output": 0.6,
           "range": [
@@ -41885,7 +41904,7 @@
         },
         {
           "cacheRead": 0.02,
-          "cacheWrite": 0,
+          "cacheWrite": 0.25,
           "input": 0.19999999999999998,
           "output": 0.8999999999999999,
           "range": [
@@ -41896,13 +41915,14 @@
     },
     "openrouter/openai/gpt-5.6-luna:batch": {
       "cacheRead": 0.01,
+      "cacheWrite": 0.125,
       "input": 0.09999999999999999,
       "output": 0.6,
       "source": "openRouter",
       "tieredPricing": [
         {
           "cacheRead": 0.01,
-          "cacheWrite": 0,
+          "cacheWrite": 0.125,
           "input": 0.09999999999999999,
           "output": 0.6,
           "range": [
@@ -41912,7 +41932,7 @@
         },
         {
           "cacheRead": 0.02,
-          "cacheWrite": 0,
+          "cacheWrite": 0.25,
           "input": 0.19999999999999998,
           "output": 0.8999999999999999,
           "range": [
@@ -42091,13 +42111,14 @@
     },
     "openrouter/openai/gpt-5.6-terra-pro:batch": {
       "cacheRead": 0.09999999999999999,
+      "cacheWrite": 1.25,
       "input": 1,
       "output": 6,
       "source": "openRouter",
       "tieredPricing": [
         {
           "cacheRead": 0.09999999999999999,
-          "cacheWrite": 0,
+          "cacheWrite": 1.25,
           "input": 1,
           "output": 6,
           "range": [
@@ -42107,7 +42128,7 @@
         },
         {
           "cacheRead": 0.19999999999999998,
-          "cacheWrite": 0,
+          "cacheWrite": 2.5,
           "input": 2,
           "output": 9,
           "range": [
@@ -42118,13 +42139,14 @@
     },
     "openrouter/openai/gpt-5.6-terra:batch": {
       "cacheRead": 0.09999999999999999,
+      "cacheWrite": 1.25,
       "input": 1,
       "output": 6,
       "source": "openRouter",
       "tieredPricing": [
         {
           "cacheRead": 0.09999999999999999,
-          "cacheWrite": 0,
+          "cacheWrite": 1.25,
           "input": 1,
           "output": 6,
           "range": [
@@ -42134,7 +42156,7 @@
         },
         {
           "cacheRead": 0.19999999999999998,
-          "cacheWrite": 0,
+          "cacheWrite": 2.5,
           "input": 2,
           "output": 9,
           "range": [
@@ -42982,7 +43004,6 @@
       "source": "openRouter"
     },
     "openrouter/openai/o3:batch": {
-      "cacheRead": 0.25,
       "input": 1,
       "output": 4,
       "source": "openRouter"
@@ -43211,15 +43232,15 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-397b-a17b": {
-      "cacheRead": 0.3,
-      "input": 0.5,
-      "output": 3.5999999999999996,
+      "cacheRead": 0.22,
+      "input": 0.44999999999999996,
+      "output": 3,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.075,
-      "input": 0.083,
-      "output": 0.12200000000000001,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -45661,7 +45682,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "1f6fdc5bce46ae3cc3daf2e2f9d0d905d62e7ac4",
+  "sourceCommit": "8a5e2cdbd3a7e1a064dab57b58ab8c1ffb940eef",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -51744,21 +51765,21 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "cacheRead": 0.2,
-      "input": 0.8688,
-      "output": 1.5217,
+      "cacheRead": 0.21,
+      "input": 0.72515,
+      "output": 1.5228,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
-      "cacheRead": 0.1,
-      "input": 1.3,
-      "output": 2.6,
+      "cacheRead": 0.3,
+      "input": 0.55,
+      "output": 2,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4.1-Flash": {
-      "cacheRead": 0.018,
-      "input": 0.05,
-      "output": 0.48,
+      "cacheRead": 0.02,
+      "input": 0.15,
+      "output": 0.2,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
@@ -51788,9 +51809,8 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-3-4b-it": {
-      "cacheRead": 0.02,
-      "input": 0.04,
-      "output": 0.05,
+      "input": 0.05,
+      "output": 0.1,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
@@ -51917,9 +51937,9 @@
       "source": "modelsDev"
     },
     "huggingface/MiniMaxAI/MiniMax-M3.1-Flash": {
-      "cacheRead": 0.013125,
-      "input": 0.13125,
-      "output": 0.525,
+      "cacheRead": 0.012,
+      "input": 0.12,
+      "output": 0.48,
       "source": "modelsDev"
     },
     "huggingface/mistralai/Mistral-Large-4-1T-A52B": {
@@ -51946,9 +51966,9 @@
       "source": "modelsDev"
     },
     "huggingface/moonshotai/Kimi-K3": {
-      "cacheRead": 0.15,
-      "input": 1.5,
-      "output": 7.5,
+      "cacheRead": 0.3,
+      "input": 0.45,
+      "output": 3.5,
       "source": "modelsDev"
     },
     "huggingface/moonshotai/Kimi-K3.1-Pro": {
@@ -52130,9 +52150,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-35B-A3B": {
-      "cacheRead": 0.104,
-      "input": 0.116,
-      "output": 0.869,
+      "cacheRead": 0.035,
+      "input": 0.1,
+      "output": 0.89,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.8-2.4T-A95B": {
@@ -52269,8 +52289,9 @@
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.3": {
-      "input": 0.0698,
-      "output": 1.32,
+      "cacheRead": 0.14,
+      "input": 0.25,
+      "output": 0.3,
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.3-Flash": {
@@ -55131,9 +55152,9 @@
       "source": "openRouter"
     },
     "openrouter/~moonshotai/kimi-latest": {
-      "cacheRead": 0.14,
-      "input": 0.1453,
-      "output": 12.289399999999999,
+      "cacheRead": 0.182,
+      "input": 0.192,
+      "output": 15.9,
       "source": "openRouter"
     },
     "openrouter/~moonshotai/kimi-pro-latest": {
@@ -55822,8 +55843,8 @@
     },
     "openrouter/deepseek/deepseek-v4-pro": {
       "cacheRead": 0.21,
-      "input": 0.7453339999999999,
-      "output": 1.5075,
+      "input": 0.68459,
+      "output": 1.5581,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -56236,9 +56257,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.045,
-      "input": 0.09,
-      "output": 0.27,
+      "cacheRead": 0.03825,
+      "input": 0.0765,
+      "output": 0.2295,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it:tee": {
@@ -56697,7 +56718,6 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-4.1-mini:batch": {
-      "cacheRead": 0.049999999999999996,
       "input": 0.19999999999999998,
       "output": 0.7999999999999999,
       "source": "openRouter"
@@ -56709,7 +56729,6 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-4.1:batch": {
-      "cacheRead": 0.25,
       "input": 1,
       "output": 4,
       "source": "openRouter"
@@ -56750,13 +56769,11 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-4o-mini:batch": {
-      "cacheRead": 0.0375,
       "input": 0.075,
       "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-4o:batch": {
-      "cacheRead": 0.625,
       "input": 1.25,
       "output": 5,
       "source": "openRouter"
@@ -57211,13 +57228,14 @@
     },
     "openrouter/openai/gpt-5.6-luna-pro:batch": {
       "cacheRead": 0.01,
+      "cacheWrite": 0.125,
       "input": 0.09999999999999999,
       "output": 0.6,
       "source": "openRouter",
       "tieredPricing": [
         {
           "cacheRead": 0.01,
-          "cacheWrite": 0,
+          "cacheWrite": 0.125,
           "input": 0.09999999999999999,
           "output": 0.6,
           "range": [
@@ -57227,7 +57245,7 @@
         },
         {
           "cacheRead": 0.02,
-          "cacheWrite": 0,
+          "cacheWrite": 0.25,
           "input": 0.19999999999999998,
           "output": 0.8999999999999999,
           "range": [
@@ -57238,13 +57256,14 @@
     },
     "openrouter/openai/gpt-5.6-luna:batch": {
       "cacheRead": 0.01,
+      "cacheWrite": 0.125,
       "input": 0.09999999999999999,
       "output": 0.6,
       "source": "openRouter",
       "tieredPricing": [
         {
           "cacheRead": 0.01,
-          "cacheWrite": 0,
+          "cacheWrite": 0.125,
           "input": 0.09999999999999999,
           "output": 0.6,
           "range": [
@@ -57254,7 +57273,7 @@
         },
         {
           "cacheRead": 0.02,
-          "cacheWrite": 0,
+          "cacheWrite": 0.25,
           "input": 0.19999999999999998,
           "output": 0.8999999999999999,
           "range": [
@@ -57433,13 +57452,14 @@
     },
     "openrouter/openai/gpt-5.6-terra-pro:batch": {
       "cacheRead": 0.09999999999999999,
+      "cacheWrite": 1.25,
       "input": 1,
       "output": 6,
       "source": "openRouter",
       "tieredPricing": [
         {
           "cacheRead": 0.09999999999999999,
-          "cacheWrite": 0,
+          "cacheWrite": 1.25,
           "input": 1,
           "output": 6,
           "range": [
@@ -57449,7 +57469,7 @@
         },
         {
           "cacheRead": 0.19999999999999998,
-          "cacheWrite": 0,
+          "cacheWrite": 2.5,
           "input": 2,
           "output": 9,
           "range": [
@@ -57460,13 +57480,14 @@
     },
     "openrouter/openai/gpt-5.6-terra:batch": {
       "cacheRead": 0.09999999999999999,
+      "cacheWrite": 1.25,
       "input": 1,
       "output": 6,
       "source": "openRouter",
       "tieredPricing": [
         {
           "cacheRead": 0.09999999999999999,
-          "cacheWrite": 0,
+          "cacheWrite": 1.25,
           "input": 1,
           "output": 6,
           "range": [
@@ -57476,7 +57497,7 @@
         },
         {
           "cacheRead": 0.19999999999999998,
-          "cacheWrite": 0,
+          "cacheWrite": 2.5,
           "input": 2,
           "output": 9,
           "range": [
@@ -58324,7 +58345,6 @@
       "source": "openRouter"
     },
     "openrouter/openai/o3:batch": {
-      "cacheRead": 0.25,
       "input": 1,
       "output": 4,
       "source": "openRouter"
@@ -58553,15 +58573,15 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-397b-a17b": {
-      "cacheRead": 0.3,
-      "input": 0.5,
-      "output": 3.5999999999999996,
+      "cacheRead": 0.22,
+      "input": 0.44999999999999996,
+      "output": 3,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.075,
-      "input": 0.083,
-      "output": 0.12200000000000001,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -63253,6 +63273,13 @@
       "cacheRead": 0.003,
       "input": 0.15,
       "output": 0.6,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "tencent-tokenhub/deepseek-v4.1-flash-economy": {
+      "cacheRead": 0.002393,
+      "input": 0.119661,
+      "output": 0.478644,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
