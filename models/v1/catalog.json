@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797006737740,
+  "generatedAt": 1797020980801,
   "minVersion": "2026.7.0",
   "pricing": {
     "alibaba/deepseek-v4-flash-0731": {
@@ -7724,9 +7724,9 @@
       "output": 0.6468
     },
     "cloudflare-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "cacheRead": 0.2,
-      "input": 0.79613,
-      "output": 1.5581
+      "cacheRead": 0.22,
+      "input": 0.62375,
+      "output": 1.5016
     },
     "cloudflare-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "cacheRead": 0.3,
@@ -7866,9 +7866,9 @@
       "output": 0.96
     },
     "cloudflare-ai-gateway/huggingface/MiniMaxAI/MiniMax-M3.1-Flash": {
-      "cacheRead": 0.02,
-      "input": 0.1,
-      "output": 0.4
+      "cacheRead": 0.04,
+      "input": 0.05,
+      "output": 0.12
     },
     "cloudflare-ai-gateway/huggingface/mistralai/Mistral-Large-4-1T-A52B": {
       "cacheRead": 0.07,
@@ -8031,9 +8031,9 @@
       "output": 3
     },
     "cloudflare-ai-gateway/huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.075,
-      "input": 0.083,
-      "output": 0.122
+      "cacheRead": 0.0765,
+      "input": 0.085,
+      "output": 0.125
     },
     "cloudflare-ai-gateway/huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -10090,6 +10090,33 @@
         }
       ]
     },
+    "cloudflare-ai-gateway/openai/gpt-6.3-astra": {
+      "cacheRead": 0.4,
+      "cacheWrite": 10,
+      "input": 8,
+      "output": 40,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.4,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 40,
+          "range": [
+            0,
+            272000
+          ]
+        },
+        {
+          "cacheRead": 0.8,
+          "cacheWrite": 20,
+          "input": 16,
+          "output": 60,
+          "range": [
+            272000
+          ]
+        }
+      ]
+    },
     "cloudflare-ai-gateway/openai/gpt-daybreak-blue-latest": {
       "cacheRead": 0.5,
       "cacheWrite": 6.25,
@@ -11171,9 +11198,9 @@
       "output": 0.6468
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.21,
-      "input": 0.66431,
-      "output": 1.5510000000000002
+      "cacheRead": 0.22,
+      "input": 0.5527700000000001,
+      "output": 1.5439
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4-pro-0813": {
       "cacheRead": 0.3,
@@ -11181,9 +11208,9 @@
       "output": 2
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.0018,
-      "input": 0.09,
-      "output": 0.36
+      "cacheRead": 0.018,
+      "input": 0.049999999999999996,
+      "output": 0.48
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "cacheRead": 0.0025,
@@ -11533,9 +11560,9 @@
       "output": 0.09999999999999999
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.045,
-      "input": 0.09,
-      "output": 0.27
+      "cacheRead": 0.03375,
+      "input": 0.0675,
+      "output": 0.20249999999999999
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-4-26b-a4b-it:tee": {
       "cacheRead": 0.00864,
@@ -11824,9 +11851,9 @@
       "output": 2.5
     },
     "cloudflare-ai-gateway/openrouter/moonshotai/kimi-k2.6": {
-      "cacheRead": 0.16,
-      "input": 0.95,
-      "output": 4
+      "cacheRead": 0.15,
+      "input": 0.65,
+      "output": 3.41
     },
     "cloudflare-ai-gateway/openrouter/moonshotai/kimi-k2.7-code": {
       "cacheRead": 0.15,
@@ -11894,9 +11921,9 @@
       "output": 1.2
     },
     "cloudflare-ai-gateway/openrouter/nvidia/nemotron-3.5-lightning": {
-      "cacheRead": 0.005,
-      "input": 0.024999999999999998,
-      "output": 0.09999999999999999
+      "cacheRead": 0.01,
+      "input": 0.049999999999999996,
+      "output": 0.16
     },
     "cloudflare-ai-gateway/openrouter/nvidia/nemotron-3.5-super-vl": {
       "cacheRead": 0.02,
@@ -13372,6 +13399,60 @@
         }
       ]
     },
+    "cloudflare-ai-gateway/openrouter/openai/gpt-6.3-astra": {
+      "cacheRead": 0.39999999999999997,
+      "cacheWrite": 10,
+      "input": 8,
+      "output": 40,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.39999999999999997,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 40,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.7999999999999999,
+          "cacheWrite": 20,
+          "input": 16,
+          "output": 60,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
+    "cloudflare-ai-gateway/openrouter/openai/gpt-6.3-astra:batch": {
+      "cacheRead": 0.19999999999999998,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.19999999999999998,
+          "cacheWrite": 5,
+          "input": 4,
+          "output": 20,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.39999999999999997,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 30,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
     "cloudflare-ai-gateway/openrouter/openai/gpt-audio": {
       "input": 2.5,
       "output": 10
@@ -13674,9 +13755,9 @@
       "output": 2.43
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.102,
-      "input": 0.113,
-      "output": 0.85
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -21215,9 +21296,9 @@
       "output": 0.6468
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "cacheRead": 0.2,
-      "input": 0.79613,
-      "output": 1.5581
+      "cacheRead": 0.22,
+      "input": 0.62375,
+      "output": 1.5016
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "cacheRead": 0.3,
@@ -21357,9 +21438,9 @@
       "output": 0.96
     },
     "huggingface/MiniMaxAI/MiniMax-M3.1-Flash": {
-      "cacheRead": 0.02,
-      "input": 0.1,
-      "output": 0.4
+      "cacheRead": 0.04,
+      "input": 0.05,
+      "output": 0.12
     },
     "huggingface/mistralai/Mistral-Large-4-1T-A52B": {
       "cacheRead": 0.07,
@@ -21517,9 +21598,9 @@
       "output": 3
     },
     "huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.075,
-      "input": 0.083,
-      "output": 0.122
+      "cacheRead": 0.0765,
+      "input": 0.085,
+      "output": 0.125
     },
     "huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -26790,9 +26871,9 @@
       "output": 0.6468
     },
     "kilocode/huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "cacheRead": 0.2,
-      "input": 0.79613,
-      "output": 1.5581
+      "cacheRead": 0.22,
+      "input": 0.62375,
+      "output": 1.5016
     },
     "kilocode/huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "cacheRead": 0.3,
@@ -26932,9 +27013,9 @@
       "output": 0.96
     },
     "kilocode/huggingface/MiniMaxAI/MiniMax-M3.1-Flash": {
-      "cacheRead": 0.02,
-      "input": 0.1,
-      "output": 0.4
+      "cacheRead": 0.04,
+      "input": 0.05,
+      "output": 0.12
     },
     "kilocode/huggingface/mistralai/Mistral-Large-4-1T-A52B": {
       "cacheRead": 0.07,
@@ -27097,9 +27178,9 @@
       "output": 3
     },
     "kilocode/huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.075,
-      "input": 0.083,
-      "output": 0.122
+      "cacheRead": 0.0765,
+      "input": 0.085,
+      "output": 0.125
     },
     "kilocode/huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -28558,10 +28639,9 @@
       "input": 0.37,
       "output": 1.25
     },
-    "kilocode/openai/gpt-5-image": {
-      "cacheRead": 1.25,
-      "input": 10,
-      "output": 10
+    "kilocode/openai/gpt-5-pro": {
+      "input": 15,
+      "output": 120
     },
     "kilocode/openai/gpt-5.4-image-2": {
       "cacheRead": 2,
@@ -28701,6 +28781,33 @@
         }
       ]
     },
+    "kilocode/openai/gpt-6.3-astra": {
+      "cacheRead": 0.4,
+      "cacheWrite": 10,
+      "input": 8,
+      "output": 40,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.4,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 40,
+          "range": [
+            0,
+            272000
+          ]
+        },
+        {
+          "cacheRead": 0.8,
+          "cacheWrite": 20,
+          "input": 16,
+          "output": 60,
+          "range": [
+            272000
+          ]
+        }
+      ]
+    },
     "kilocode/openai/gpt-daybreak-blue-latest": {
       "cacheRead": 0.5,
       "cacheWrite": 6.25,
@@ -28733,6 +28840,15 @@
       "cacheWrite": 15.625,
       "input": 12.5,
       "output": 75
+    },
+    "kilocode/openai/o3": {
+      "cacheRead": 0.5,
+      "input": 2,
+      "output": 8
+    },
+    "kilocode/openai/o3-pro": {
+      "input": 20,
+      "output": 80
     },
     "kilocode/openai/text-embedding-3-large": {
       "input": 0.13,
@@ -29773,9 +29889,9 @@
       "output": 0.6468
     },
     "kilocode/openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.21,
-      "input": 0.66431,
-      "output": 1.5510000000000002
+      "cacheRead": 0.22,
+      "input": 0.5527700000000001,
+      "output": 1.5439
     },
     "kilocode/openrouter/deepseek/deepseek-v4-pro-0813": {
       "cacheRead": 0.3,
@@ -29783,9 +29899,9 @@
       "output": 2
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.0018,
-      "input": 0.09,
-      "output": 0.36
+      "cacheRead": 0.018,
+      "input": 0.049999999999999996,
+      "output": 0.48
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "cacheRead": 0.0025,
@@ -30135,9 +30251,9 @@
       "output": 0.09999999999999999
     },
     "kilocode/openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.045,
-      "input": 0.09,
-      "output": 0.27
+      "cacheRead": 0.03375,
+      "input": 0.0675,
+      "output": 0.20249999999999999
     },
     "kilocode/openrouter/google/gemma-4-26b-a4b-it:tee": {
       "cacheRead": 0.00864,
@@ -30426,9 +30542,9 @@
       "output": 2.5
     },
     "kilocode/openrouter/moonshotai/kimi-k2.6": {
-      "cacheRead": 0.16,
-      "input": 0.95,
-      "output": 4
+      "cacheRead": 0.15,
+      "input": 0.65,
+      "output": 3.41
     },
     "kilocode/openrouter/moonshotai/kimi-k2.7-code": {
       "cacheRead": 0.15,
@@ -30496,9 +30612,9 @@
       "output": 1.2
     },
     "kilocode/openrouter/nvidia/nemotron-3.5-lightning": {
-      "cacheRead": 0.005,
-      "input": 0.024999999999999998,
-      "output": 0.09999999999999999
+      "cacheRead": 0.01,
+      "input": 0.049999999999999996,
+      "output": 0.16
     },
     "kilocode/openrouter/nvidia/nemotron-3.5-super-vl": {
       "cacheRead": 0.02,
@@ -31974,6 +32090,60 @@
         }
       ]
     },
+    "kilocode/openrouter/openai/gpt-6.3-astra": {
+      "cacheRead": 0.39999999999999997,
+      "cacheWrite": 10,
+      "input": 8,
+      "output": 40,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.39999999999999997,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 40,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.7999999999999999,
+          "cacheWrite": 20,
+          "input": 16,
+          "output": 60,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
+    "kilocode/openrouter/openai/gpt-6.3-astra:batch": {
+      "cacheRead": 0.19999999999999998,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.19999999999999998,
+          "cacheWrite": 5,
+          "input": 4,
+          "output": 20,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.39999999999999997,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 30,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
     "kilocode/openrouter/openai/gpt-audio": {
       "input": 2.5,
       "output": 10
@@ -32276,9 +32446,9 @@
       "output": 2.43
     },
     "kilocode/openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.102,
-      "input": 0.113,
-      "output": 0.85
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999
     },
     "kilocode/openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -33715,9 +33885,9 @@
       ]
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.03825,
-      "input": 0.0425,
-      "output": 0.0625
+      "cacheRead": 0.037,
+      "input": 0.041,
+      "output": 0.06
     },
     "kilocode/qwen/qwen3.5-omni-flash": {
       "input": 0.4,
@@ -38085,6 +38255,19 @@
       "input": 0,
       "output": 0
     },
+    "openai/gpt-5-pro": {
+      "input": 15,
+      "output": 120
+    },
+    "openai/o3": {
+      "cacheRead": 0.5,
+      "input": 2,
+      "output": 8
+    },
+    "openai/o3-pro": {
+      "input": 20,
+      "output": 80
+    },
     "openai/text-embedding-3-large": {
       "input": 0.13,
       "output": 0
@@ -39129,6 +39312,33 @@
           "cacheWrite": 5,
           "input": 4,
           "output": 15,
+          "range": [
+            272000
+          ]
+        }
+      ]
+    },
+    "opencode/gpt-6.3-astra": {
+      "cacheRead": 0.4,
+      "cacheWrite": 10,
+      "input": 8,
+      "output": 40,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.4,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 40,
+          "range": [
+            0,
+            272000
+          ]
+        },
+        {
+          "cacheRead": 0.8,
+          "cacheWrite": 20,
+          "input": 16,
+          "output": 60,
           "range": [
             272000
           ]
@@ -40229,9 +40439,9 @@
       "output": 0.6468
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.21,
-      "input": 0.66431,
-      "output": 1.5510000000000002
+      "cacheRead": 0.22,
+      "input": 0.5527700000000001,
+      "output": 1.5439
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
       "cacheRead": 0.3,
@@ -40239,9 +40449,9 @@
       "output": 2
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.0018,
-      "input": 0.09,
-      "output": 0.36
+      "cacheRead": 0.018,
+      "input": 0.049999999999999996,
+      "output": 0.48
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "cacheRead": 0.0025,
@@ -40591,9 +40801,9 @@
       "output": 0.09999999999999999
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.045,
-      "input": 0.09,
-      "output": 0.27
+      "cacheRead": 0.03375,
+      "input": 0.0675,
+      "output": 0.20249999999999999
     },
     "openrouter/google/gemma-4-26b-a4b-it:tee": {
       "cacheRead": 0.00864,
@@ -40882,9 +41092,9 @@
       "output": 2.5
     },
     "openrouter/moonshotai/kimi-k2.6": {
-      "cacheRead": 0.16,
-      "input": 0.95,
-      "output": 4
+      "cacheRead": 0.15,
+      "input": 0.65,
+      "output": 3.41
     },
     "openrouter/moonshotai/kimi-k2.7-code": {
       "cacheRead": 0.15,
@@ -40952,9 +41162,9 @@
       "output": 1.2
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
-      "cacheRead": 0.005,
-      "input": 0.024999999999999998,
-      "output": 0.09999999999999999
+      "cacheRead": 0.01,
+      "input": 0.049999999999999996,
+      "output": 0.16
     },
     "openrouter/nvidia/nemotron-3.5-super-vl": {
       "cacheRead": 0.02,
@@ -42430,6 +42640,60 @@
         }
       ]
     },
+    "openrouter/openai/gpt-6.3-astra": {
+      "cacheRead": 0.39999999999999997,
+      "cacheWrite": 10,
+      "input": 8,
+      "output": 40,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.39999999999999997,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 40,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.7999999999999999,
+          "cacheWrite": 20,
+          "input": 16,
+          "output": 60,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
+    "openrouter/openai/gpt-6.3-astra:batch": {
+      "cacheRead": 0.19999999999999998,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.19999999999999998,
+          "cacheWrite": 5,
+          "input": 4,
+          "output": 20,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.39999999999999997,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 30,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
     "openrouter/openai/gpt-audio": {
       "input": 2.5,
       "output": 10
@@ -42732,9 +42996,9 @@
       "output": 2.43
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.102,
-      "input": 0.113,
-      "output": 0.85
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999
     },
     "openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -46555,6 +46819,21 @@
       "input": 0.074,
       "output": 0.295
     },
+    "tencent-tokenhub/kimi-k2.6": {
+      "cacheRead": 0.145,
+      "input": 0.858,
+      "output": 3.566
+    },
+    "tencent-tokenhub/kimi-k2.7-code": {
+      "cacheRead": 0.19,
+      "input": 0.95,
+      "output": 4
+    },
+    "tencent-tokenhub/kimi-k2.7-code-highspeed": {
+      "cacheRead": 0.38,
+      "input": 1.9,
+      "output": 8
+    },
     "tencent-tokenhub/step-5-preview": {
       "cacheRead": 0.05,
       "input": 1,
@@ -46804,6 +47083,60 @@
       "cacheRead": 0.175,
       "input": 1.75,
       "output": 14
+    },
+    "venice/openai-gpt-63-astra": {
+      "cacheRead": 0.4,
+      "cacheWrite": 10,
+      "input": 8,
+      "output": 40,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.4,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 40,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.8,
+          "cacheWrite": 20,
+          "input": 16,
+          "output": 60,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
+    "venice/openai-gpt-63-astra-pro": {
+      "cacheRead": 0.4,
+      "cacheWrite": 10,
+      "input": 8,
+      "output": 40,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.4,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 40,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.8,
+          "cacheWrite": 20,
+          "input": 16,
+          "output": 60,
+          "range": [
+            272001
+          ]
+        }
+      ]
     },
     "vercel-ai-gateway/alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -51795,9 +52128,9 @@
       "output": 0.6468
     },
     "vercel-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "cacheRead": 0.2,
-      "input": 0.79613,
-      "output": 1.5581
+      "cacheRead": 0.22,
+      "input": 0.62375,
+      "output": 1.5016
     },
     "vercel-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "cacheRead": 0.3,
@@ -51937,9 +52270,9 @@
       "output": 0.96
     },
     "vercel-ai-gateway/huggingface/MiniMaxAI/MiniMax-M3.1-Flash": {
-      "cacheRead": 0.02,
-      "input": 0.1,
-      "output": 0.4
+      "cacheRead": 0.04,
+      "input": 0.05,
+      "output": 0.12
     },
     "vercel-ai-gateway/huggingface/mistralai/Mistral-Large-4-1T-A52B": {
       "cacheRead": 0.07,
@@ -52102,9 +52435,9 @@
       "output": 3
     },
     "vercel-ai-gateway/huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.075,
-      "input": 0.083,
-      "output": 0.122
+      "cacheRead": 0.0765,
+      "input": 0.085,
+      "output": 0.125
     },
     "vercel-ai-gateway/huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -52324,6 +52657,10 @@
       "cacheRead": 0.006,
       "input": 0.3,
       "output": 1.2
+    },
+    "vercel-ai-gateway/meta/llama-guard-4-12b": {
+      "input": 0.18,
+      "output": 0.18
     },
     "vercel-ai-gateway/meta/muse-ember-1.0": {
       "cacheRead": 0.004,
@@ -53556,6 +53893,10 @@
       "input": 2.5,
       "output": 10
     },
+    "vercel-ai-gateway/openai/gpt-5-pro": {
+      "input": 15,
+      "output": 120
+    },
     "vercel-ai-gateway/openai/gpt-5.1": {
       "cacheRead": 0.125,
       "input": 1.25,
@@ -53694,6 +54035,33 @@
         }
       ]
     },
+    "vercel-ai-gateway/openai/gpt-6.3-astra": {
+      "cacheRead": 0.4,
+      "cacheWrite": 10,
+      "input": 8,
+      "output": 40,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.4,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 40,
+          "range": [
+            0,
+            272000
+          ]
+        },
+        {
+          "cacheRead": 0.8,
+          "cacheWrite": 20,
+          "input": 16,
+          "output": 60,
+          "range": [
+            272000
+          ]
+        }
+      ]
+    },
     "vercel-ai-gateway/openai/gpt-daybreak-blue-latest": {
       "cacheRead": 0.5,
       "cacheWrite": 6.25,
@@ -53732,10 +54100,19 @@
       "input": 15,
       "output": 60
     },
+    "vercel-ai-gateway/openai/o3": {
+      "cacheRead": 0.5,
+      "input": 2,
+      "output": 8
+    },
     "vercel-ai-gateway/openai/o3-mini": {
       "cacheRead": 0.55,
       "input": 1.1,
       "output": 4.4
+    },
+    "vercel-ai-gateway/openai/o3-pro": {
+      "input": 20,
+      "output": 80
     },
     "vercel-ai-gateway/openai/o4-mini": {
       "cacheRead": 0.275,
@@ -54781,9 +55158,9 @@
       "output": 0.6468
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.21,
-      "input": 0.66431,
-      "output": 1.5510000000000002
+      "cacheRead": 0.22,
+      "input": 0.5527700000000001,
+      "output": 1.5439
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4-pro-0813": {
       "cacheRead": 0.3,
@@ -54791,9 +55168,9 @@
       "output": 2
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.0018,
-      "input": 0.09,
-      "output": 0.36
+      "cacheRead": 0.018,
+      "input": 0.049999999999999996,
+      "output": 0.48
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "cacheRead": 0.0025,
@@ -55143,9 +55520,9 @@
       "output": 0.09999999999999999
     },
     "vercel-ai-gateway/openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.045,
-      "input": 0.09,
-      "output": 0.27
+      "cacheRead": 0.03375,
+      "input": 0.0675,
+      "output": 0.20249999999999999
     },
     "vercel-ai-gateway/openrouter/google/gemma-4-26b-a4b-it:tee": {
       "cacheRead": 0.00864,
@@ -55434,9 +55811,9 @@
       "output": 2.5
     },
     "vercel-ai-gateway/openrouter/moonshotai/kimi-k2.6": {
-      "cacheRead": 0.16,
-      "input": 0.95,
-      "output": 4
+      "cacheRead": 0.15,
+      "input": 0.65,
+      "output": 3.41
     },
     "vercel-ai-gateway/openrouter/moonshotai/kimi-k2.7-code": {
       "cacheRead": 0.15,
@@ -55504,9 +55881,9 @@
       "output": 1.2
     },
     "vercel-ai-gateway/openrouter/nvidia/nemotron-3.5-lightning": {
-      "cacheRead": 0.005,
-      "input": 0.024999999999999998,
-      "output": 0.09999999999999999
+      "cacheRead": 0.01,
+      "input": 0.049999999999999996,
+      "output": 0.16
     },
     "vercel-ai-gateway/openrouter/nvidia/nemotron-3.5-super-vl": {
       "cacheRead": 0.02,
@@ -56982,6 +57359,60 @@
         }
       ]
     },
+    "vercel-ai-gateway/openrouter/openai/gpt-6.3-astra": {
+      "cacheRead": 0.39999999999999997,
+      "cacheWrite": 10,
+      "input": 8,
+      "output": 40,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.39999999999999997,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 40,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.7999999999999999,
+          "cacheWrite": 20,
+          "input": 16,
+          "output": 60,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
+    "vercel-ai-gateway/openrouter/openai/gpt-6.3-astra:batch": {
+      "cacheRead": 0.19999999999999998,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.19999999999999998,
+          "cacheWrite": 5,
+          "input": 4,
+          "output": 20,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.39999999999999997,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 30,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
     "vercel-ai-gateway/openrouter/openai/gpt-audio": {
       "input": 2.5,
       "output": 10
@@ -57284,9 +57715,9 @@
       "output": 2.43
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.102,
-      "input": 0.113,
-      "output": 0.85
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -69987,10 +70418,10 @@
         {
           "contextWindow": 1048576,
           "cost": {
-            "cacheRead": 0.2,
+            "cacheRead": 0.22,
             "cacheWrite": 0,
-            "input": 0.77585,
-            "output": 1.5793
+            "input": 0.61361,
+            "output": 1.5016
           },
           "id": "deepseek/deepseek-v4-pro",
           "input": [
@@ -70019,9 +70450,9 @@
         {
           "contextWindow": 1048576,
           "cost": {
-            "cacheRead": 0.0024,
+            "cacheRead": 0.018,
             "cacheWrite": 0,
-            "input": 0.12,
+            "input": 0.05,
             "output": 0.48
           },
           "id": "deepseek/deepseek-v4.1-flash",
@@ -70029,7 +70460,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 393216,
+          "maxTokens": 384000,
           "name": "DeepSeek V4.1 Flash",
           "reasoning": true
         },
@@ -70598,19 +71029,6 @@
           "reasoning": true
         },
         {
-          "contextWindow": 262144,
-          "id": "google/gemma-4-31b-it:free",
-          "input": [
-            "image",
-            "text"
-          ],
-          "maxTokens": 32768,
-          "name": "Google: Gemma 4 31B (free)",
-          "reasoning": true,
-          "status": "deprecated",
-          "statusReason": "kilocode no longer lists this model in its public model inventory."
-        },
-        {
           "contextWindow": 131072,
           "cost": {
             "cacheRead": 0.0708,
@@ -70951,18 +71369,6 @@
           "maxTokens": 8192,
           "name": "LiquidAI: LFM3-1.7B",
           "reasoning": true
-        },
-        {
-          "contextWindow": 262144,
-          "id": "liquid/lfm-3-1.7b:free",
-          "input": [
-            "text"
-          ],
-          "maxTokens": 8192,
-          "name": "LiquidAI: LFM3-1.7B (free)",
-          "reasoning": true,
-          "status": "deprecated",
-          "statusReason": "kilocode no longer lists this model in its public model inventory."
         },
         {
           "contextWindow": 1048576,
@@ -71317,10 +71723,10 @@
         {
           "contextWindow": 1048576,
           "cost": {
-            "cacheRead": 0.02,
+            "cacheRead": 0.04,
             "cacheWrite": 0,
-            "input": 0.1,
-            "output": 0.4
+            "input": 0.05,
+            "output": 0.12
           },
           "id": "minimax/minimax-m3.1-flash",
           "input": [
@@ -71690,10 +72096,10 @@
         {
           "contextWindow": 262144,
           "cost": {
-            "cacheRead": 0.16,
+            "cacheRead": 0.15,
             "cacheWrite": 0,
-            "input": 0.95,
-            "output": 4
+            "input": 0.65,
+            "output": 3.41
           },
           "id": "moonshotai/kimi-k2.6",
           "input": [
@@ -71896,10 +72302,10 @@
         {
           "contextWindow": 262144,
           "cost": {
-            "cacheRead": 0.005,
+            "cacheRead": 0.01,
             "cacheWrite": 0,
-            "input": 0.025,
-            "output": 0.1
+            "input": 0.02,
+            "output": 0.096
           },
           "id": "nvidia/nemotron-3.5-lightning",
           "input": [
@@ -71922,10 +72328,10 @@
         {
           "contextWindow": 1048576,
           "cost": {
-            "cacheRead": 0.08,
+            "cacheRead": 0.01,
             "cacheWrite": 0,
-            "input": 0.1,
-            "output": 0.4
+            "input": 0.06,
+            "output": 0.35
           },
           "id": "nvidia/nemotron-3.5-super-vl",
           "input": [
@@ -72253,25 +72659,7 @@
         {
           "contextWindow": 400000,
           "cost": {
-            "cacheRead": 0.25,
-            "cacheWrite": 0,
-            "input": 2.5,
-            "output": 20
-          },
-          "id": "openai/gpt-5-fast",
-          "input": [
-            "text",
-            "image",
-            "document"
-          ],
-          "maxTokens": 128000,
-          "name": "OpenAI: GPT-5 (Fast)",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 400000,
-          "cost": {
-            "cacheRead": 0.025,
+            "cacheRead": 0.03,
             "cacheWrite": 0,
             "input": 0.25,
             "output": 2
@@ -72289,25 +72677,7 @@
         {
           "contextWindow": 400000,
           "cost": {
-            "cacheRead": 0.045,
-            "cacheWrite": 0,
-            "input": 0.45,
-            "output": 3.6
-          },
-          "id": "openai/gpt-5-mini-fast",
-          "input": [
-            "text",
-            "image",
-            "document"
-          ],
-          "maxTokens": 128000,
-          "name": "OpenAI: GPT-5 mini (Fast)",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 400000,
-          "cost": {
-            "cacheRead": 0.005,
+            "cacheRead": 0.01,
             "cacheWrite": 0,
             "input": 0.05,
             "output": 0.4
@@ -72320,24 +72690,6 @@
           ],
           "maxTokens": 128000,
           "name": "GPT-5 Nano",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 400000,
-          "cost": {
-            "cacheRead": 0,
-            "cacheWrite": 0,
-            "input": 15,
-            "output": 120
-          },
-          "id": "openai/gpt-5-pro",
-          "input": [
-            "image",
-            "text",
-            "document"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-5 Pro",
           "reasoning": true
         },
         {
@@ -73329,10 +73681,10 @@
         {
           "contextWindow": 131072,
           "cost": {
-            "cacheRead": 0.009,
+            "cacheRead": 0.0085,
             "cacheWrite": 0,
-            "input": 0.018,
-            "output": 0.09
+            "input": 0.017,
+            "output": 0.085
           },
           "id": "openai/gpt-oss-20b",
           "input": [
@@ -73395,42 +73747,6 @@
         {
           "contextWindow": 200000,
           "cost": {
-            "cacheRead": 0.5,
-            "cacheWrite": 0,
-            "input": 2,
-            "output": 8
-          },
-          "id": "openai/o3",
-          "input": [
-            "text",
-            "image",
-            "document"
-          ],
-          "maxTokens": 100000,
-          "name": "o3",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 200000,
-          "cost": {
-            "cacheRead": 0.875,
-            "cacheWrite": 0,
-            "input": 3.5,
-            "output": 14
-          },
-          "id": "openai/o3-fast",
-          "input": [
-            "text",
-            "image",
-            "document"
-          ],
-          "maxTokens": 100000,
-          "name": "OpenAI: o3 (Fast)",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 200000,
-          "cost": {
             "cacheRead": 0.55,
             "cacheWrite": 0,
             "input": 1.1,
@@ -73443,24 +73759,6 @@
           ],
           "maxTokens": 100000,
           "name": "OpenAI: o3-mini",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 200000,
-          "cost": {
-            "cacheRead": 0,
-            "cacheWrite": 0,
-            "input": 20,
-            "output": 80
-          },
-          "id": "openai/o3-pro",
-          "input": [
-            "text",
-            "document",
-            "image"
-          ],
-          "maxTokens": 100000,
-          "name": "o3-pro",
           "reasoning": true
         },
         {
@@ -73570,6 +73868,40 @@
           ],
           "maxTokens": 8192,
           "name": "Perceptron: Perceptron Mk1.5",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 262144,
+          "cost": {
+            "cacheRead": 0.0375,
+            "cacheWrite": 0,
+            "input": 0.075,
+            "output": 0.5
+          },
+          "id": "prism-ml/ternary-bonsai-2-27b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 32768,
+          "name": "PrismML: Ternary Bonsai 2 27B",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 262144,
+          "cost": {
+            "cacheRead": 0.04,
+            "cacheWrite": 0,
+            "input": 0.08,
+            "output": 0.13
+          },
+          "id": "prism-ml/ternary-bonsai-2-9b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 65536,
+          "name": "PrismML: Ternary Bonsai 2 9B",
           "reasoning": true
         },
         {
@@ -73903,10 +74235,10 @@
         {
           "contextWindow": 262144,
           "cost": {
-            "cacheRead": 0.04,
+            "cacheRead": 0.0325,
             "cacheWrite": 0,
-            "input": 0.112,
-            "output": 0.8
+            "input": 0.065,
+            "output": 0.75
           },
           "id": "qwen/qwen3.5-35b-a3b",
           "input": [
@@ -74058,10 +74390,10 @@
         {
           "contextWindow": 262144,
           "cost": {
-            "cacheRead": 0.05,
+            "cacheRead": 0.025,
             "cacheWrite": 0,
-            "input": 0.056,
-            "output": 0.42
+            "input": 0.05,
+            "output": 0.7
           },
           "id": "qwen/qwen3.6-35b-a3b",
           "input": [
@@ -74175,17 +74507,17 @@
         {
           "contextWindow": 262144,
           "cost": {
-            "cacheRead": 0.01632,
+            "cacheRead": 0.0175,
             "cacheWrite": 0,
-            "input": 0.034,
-            "output": 1.25
+            "input": 0.035,
+            "output": 1.5
           },
           "id": "qwen/qwen3.8-27b",
           "input": [
             "text",
             "image"
           ],
-          "maxTokens": 131072,
+          "maxTokens": 65536,
           "name": "Qwen3.8 27B",
           "reasoning": true
         },
@@ -74194,7 +74526,7 @@
           "cost": {
             "cacheRead": 0.01632,
             "cacheWrite": 0,
-            "input": 0.034,
+            "input": 0.06,
             "output": 1.25
           },
           "id": "qwen/qwen3.8-27b:tee",
@@ -74294,10 +74626,10 @@
         {
           "contextWindow": 1048576,
           "cost": {
-            "cacheRead": 0.0015,
+            "cacheRead": 0.0012,
             "cacheWrite": 0,
-            "input": 0.03,
-            "output": 0.18
+            "input": 0.024,
+            "output": 0.144
           },
           "id": "qwen/qwen4-35b-a3b",
           "input": [
@@ -79353,6 +79685,45 @@
           "reasoning": true
         },
         {
+          "contextWindow": 1050000,
+          "cost": {
+            "cacheRead": 0.4,
+            "cacheWrite": 10,
+            "input": 8,
+            "output": 40,
+            "tieredPricing": [
+              {
+                "cacheRead": 0.4,
+                "cacheWrite": 10,
+                "input": 8,
+                "output": 40,
+                "range": [
+                  0,
+                  272000
+                ]
+              },
+              {
+                "cacheRead": 0.8,
+                "cacheWrite": 20,
+                "input": 16,
+                "output": 60,
+                "range": [
+                  272000
+                ]
+              }
+            ]
+          },
+          "id": "gpt-6.3-astra",
+          "input": [
+            "text",
+            "image",
+            "document"
+          ],
+          "maxTokens": 128000,
+          "name": "GPT-6.3 Astra",
+          "reasoning": true
+        },
+        {
           "compat": {
             "supportedReasoningEfforts": [
               "low",
@@ -81586,57 +81957,6 @@
           ],
           "maxTokens": 64000,
           "name": "Hy4 preview (TokenHub)",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 262144,
-          "cost": {
-            "cacheRead": 0.145,
-            "cacheWrite": 0,
-            "input": 0.858,
-            "output": 3.566
-          },
-          "id": "kimi-k2.6",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 262144,
-          "name": "Kimi K2.6",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 262144,
-          "cost": {
-            "cacheRead": 0.19,
-            "cacheWrite": 0,
-            "input": 0.95,
-            "output": 4
-          },
-          "id": "kimi-k2.7-code",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 262144,
-          "name": "Kimi K2.7 Code",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 262144,
-          "cost": {
-            "cacheRead": 0.38,
-            "cacheWrite": 0,
-            "input": 1.9,
-            "output": 8
-          },
-          "id": "kimi-k2.7-code-highspeed",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 262144,
-          "name": "Kimi K2.7 Code Highspeed",
           "reasoning": true
         },
         {
@@ -88224,7 +88544,7 @@
         {
           "contextWindow": 400000,
           "cost": {
-            "cacheRead": 0.125,
+            "cacheRead": 0.13,
             "cacheWrite": 0,
             "input": 1.25,
             "output": 10
@@ -88260,25 +88580,7 @@
         {
           "contextWindow": 400000,
           "cost": {
-            "cacheRead": 0.25,
-            "cacheWrite": 0,
-            "input": 2.5,
-            "output": 20
-          },
-          "id": "openai/gpt-5-fast",
-          "input": [
-            "text",
-            "image",
-            "document"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-5 (Fast)",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 400000,
-          "cost": {
-            "cacheRead": 0.025,
+            "cacheRead": 0.03,
             "cacheWrite": 0,
             "input": 0.25,
             "output": 2
@@ -88296,25 +88598,7 @@
         {
           "contextWindow": 400000,
           "cost": {
-            "cacheRead": 0.045,
-            "cacheWrite": 0,
-            "input": 0.45,
-            "output": 3.6
-          },
-          "id": "openai/gpt-5-mini-fast",
-          "input": [
-            "text",
-            "image",
-            "document"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-5 mini (Fast)",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 400000,
-          "cost": {
-            "cacheRead": 0.005,
+            "cacheRead": 0.01,
             "cacheWrite": 0,
             "input": 0.05,
             "output": 0.4
@@ -88327,24 +88611,6 @@
           ],
           "maxTokens": 128000,
           "name": "GPT-5 Nano",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 400000,
-          "cost": {
-            "cacheRead": 0,
-            "cacheWrite": 0,
-            "input": 15,
-            "output": 120
-          },
-          "id": "openai/gpt-5-pro",
-          "input": [
-            "text",
-            "image",
-            "document"
-          ],
-          "maxTokens": 272000,
-          "name": "GPT-5 pro",
           "reasoning": true
         },
         {
@@ -89706,60 +89972,6 @@
           "maxTokens": 4096,
           "name": "GPT-Realtime mini",
           "reasoning": false
-        },
-        {
-          "contextWindow": 200000,
-          "cost": {
-            "cacheRead": 0.5,
-            "cacheWrite": 0,
-            "input": 2,
-            "output": 8
-          },
-          "id": "openai/o3",
-          "input": [
-            "text",
-            "image",
-            "document"
-          ],
-          "maxTokens": 100000,
-          "name": "o3",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 200000,
-          "cost": {
-            "cacheRead": 0.875,
-            "cacheWrite": 0,
-            "input": 3.5,
-            "output": 14
-          },
-          "id": "openai/o3-fast",
-          "input": [
-            "text",
-            "image",
-            "document"
-          ],
-          "maxTokens": 100000,
-          "name": "o3 (Fast)",
-          "reasoning": true
-        },
-        {
-          "contextWindow": 200000,
-          "cost": {
-            "cacheRead": 0,
-            "cacheWrite": 0,
-            "input": 20,
-            "output": 80
-          },
-          "id": "openai/o3-pro",
-          "input": [
-            "text",
-            "image",
-            "document"
-          ],
-          "maxTokens": 100000,
-          "name": "o3 Pro",
-          "reasoning": true
         },
         {
           "contextWindow": 1048576,
@@ -92534,5 +92746,5 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "e1414d69c4afc29ca16838fa50e5813fbca9629e"
+  "sourceCommit": "e809749c87151e1103a776549d1d61866f39c08a"
 }
