@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797020980801,
+  "generatedAt": 1797036686979,
   "models": [
     {
       "id": "abliterated-model",
@@ -2806,28 +2806,6 @@
         "currency": "USD",
         "input": 0.3,
         "output": 0.9,
-        "source": "deepinfra",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true
-    },
-    {
-      "id": "inclusionAI/LingSante-3.1-air-VL",
-      "provider": "deepinfra",
-      "contextWindow": 131072,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 32768,
-      "name": "LingSante 3.1 Air VL",
-      "pricing": {
-        "cacheRead": 0.024000000000000004,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.12000000000000001,
-        "output": 0.36,
         "source": "deepinfra",
         "status": "known",
         "unit": "million_tokens"
@@ -9159,11 +9137,11 @@
       "maxTokens": 393216,
       "name": "DeepSeek V4 Pro",
       "pricing": {
-        "cacheRead": 0.22,
+        "cacheRead": 0.23,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.61361,
-        "output": 1.5016,
+        "input": 0.46151,
+        "output": 1.5157,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -11591,7 +11569,7 @@
     {
       "id": "nvidia/nemotron-3.5-lightning",
       "provider": "kilocode",
-      "contextWindow": 262144,
+      "contextWindow": 1048576,
       "input": [
         "text"
       ],
@@ -13268,6 +13246,52 @@
       "reasoning": true
     },
     {
+      "id": "openai/gpt-6.3-astra",
+      "provider": "kilocode",
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 128000,
+      "name": "OpenAI: GPT-6.3 Astra (new)",
+      "pricing": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "currency": "USD",
+        "input": 8,
+        "output": 40,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "openai/gpt-6.3-astra-fast",
+      "provider": "kilocode",
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 128000,
+      "name": "OpenAI: GPT-6.3 Astra (Fast) ($$$$)",
+      "pricing": {
+        "cacheRead": 0.8,
+        "cacheWrite": 20,
+        "currency": "USD",
+        "input": 16,
+        "output": 80,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "openai/gpt-audio",
       "provider": "kilocode",
       "contextWindow": 128000,
@@ -13575,8 +13599,8 @@
         "cacheRead": 0.03,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.25,
-        "output": 1,
+        "input": 0.07,
+        "output": 0.5,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -20720,7 +20744,38 @@
     {
       "id": "gpt-6.3-astra",
       "provider": "openai",
+      "compat": {
+        "cachesInstructions": false,
+        "defaultThinkingLevel": "medium",
+        "supportedReasoningEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "supportedServiceTiers": [
+          "default",
+          "priority"
+        ],
+        "supportsReasoningEffort": true,
+        "supportsTemperature": false,
+        "supportsTopP": false
+      },
       "contextWindow": 1050000,
+      "contextWindowDefault": "272k",
+      "contextWindows": [
+        {
+          "contextWindow": 272000,
+          "id": "272k",
+          "label": "272K"
+        },
+        {
+          "contextWindow": 1050000,
+          "id": "1m",
+          "label": "1M"
+        }
+      ],
       "input": [
         "text",
         "image",
@@ -20759,7 +20814,13 @@
         ],
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "max": "max",
+        "minimal": null,
+        "off": null,
+        "xhigh": "xhigh"
+      }
     },
     {
       "id": "gpt-daybreak-blue-latest",
@@ -27283,6 +27344,49 @@
       "reasoning": true
     },
     {
+      "id": "openai-gpt-63-astra",
+      "provider": "venice",
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 128000,
+      "name": "GPT-6.3 Astra",
+      "pricing": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "currency": "USD",
+        "input": 8,
+        "output": 40,
+        "source": "venice",
+        "status": "known",
+        "tieredPricing": [
+          {
+            "cacheRead": 0.4,
+            "cacheWrite": 10,
+            "input": 8,
+            "output": 40,
+            "range": [
+              0,
+              272001
+            ]
+          },
+          {
+            "cacheRead": 0.8,
+            "cacheWrite": 20,
+            "input": 16,
+            "output": 60,
+            "range": [
+              272001
+            ]
+          }
+        ],
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "openai-gpt-oss-120b",
       "provider": "venice",
       "contextWindow": 128000,
@@ -33052,6 +33156,94 @@
       "reasoning": true
     },
     {
+      "id": "openai/gpt-6.3-astra",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 128000,
+      "name": "GPT-6.3 Astra",
+      "pricing": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "currency": "USD",
+        "input": 8,
+        "output": 40,
+        "source": "modelsDev",
+        "status": "known",
+        "tieredPricing": [
+          {
+            "cacheRead": 0.4,
+            "cacheWrite": 10,
+            "input": 8,
+            "output": 40,
+            "range": [
+              0,
+              272001
+            ]
+          },
+          {
+            "cacheRead": 0.8,
+            "cacheWrite": 20,
+            "input": 16,
+            "output": 60,
+            "range": [
+              272001
+            ]
+          }
+        ],
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "openai/gpt-6.3-astra-fast",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 128000,
+      "name": "GPT-6.3 Astra (Fast)",
+      "pricing": {
+        "cacheRead": 0.8,
+        "cacheWrite": 20,
+        "currency": "USD",
+        "input": 16,
+        "output": 80,
+        "source": "modelsDev",
+        "status": "known",
+        "tieredPricing": [
+          {
+            "cacheRead": 0.8,
+            "cacheWrite": 20,
+            "input": 16,
+            "output": 80,
+            "range": [
+              0,
+              272001
+            ]
+          },
+          {
+            "cacheRead": 1.6,
+            "cacheWrite": 40,
+            "input": 32,
+            "output": 120,
+            "range": [
+              272001
+            ]
+          }
+        ],
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "openai/gpt-live-1",
       "provider": "vercel-ai-gateway",
       "input": [
@@ -33264,10 +33456,10 @@
       "maxTokens": 1048576,
       "name": "Particle-1",
       "pricing": {
-        "cacheRead": 0.015,
+        "cacheRead": 0.03,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.125,
+        "input": 0.07,
         "output": 0.5,
         "source": "modelsDev",
         "status": "known",
@@ -36874,6 +37066,12 @@
       "output": 0.13500000000000004,
       "source": "deepinfra"
     },
+    "deepinfra/inclusionAI/LingSante-3.1-air-VL": {
+      "cacheRead": 0.024000000000000004,
+      "input": 0.12000000000000001,
+      "output": 0.36,
+      "source": "deepinfra"
+    },
     "deepinfra/KoboldAI/LLaMA2-13B-Tiefighter": {
       "input": 0.1,
       "output": 0.1,
@@ -37846,8 +38044,8 @@
       "source": "modelsDev"
     },
     "kilocode/meta-llama/llama-guard-4-12b": {
-      "input": 0.144,
-      "output": 0.144,
+      "input": 0.18,
+      "output": 0.18,
       "source": "modelsDev"
     },
     "kilocode/microsoft/phi-4": {
@@ -40195,9 +40393,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.22,
-      "input": 0.5527700000000001,
-      "output": 1.5439,
+      "cacheRead": 0.22999999999999998,
+      "input": 0.42095000000000005,
+      "output": 1.5368,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -43013,9 +43211,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.108,
-      "input": 0.12,
-      "output": 0.8999999999999999,
+      "cacheRead": 0.099,
+      "input": 0.11,
+      "output": 0.824,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -43175,14 +43373,15 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-flash": {
-      "cacheRead": 0.014,
-      "cacheWrite": 0.17700000000000002,
-      "input": 0.113,
-      "output": 0.382,
+      "cacheRead": 0.016,
+      "cacheWrite": 0.19999999999999998,
+      "input": 0.15,
+      "output": 0.47,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-max-0902": {
       "cacheRead": 0.25,
+      "cacheWrite": 2.5,
       "input": 2,
       "output": 6,
       "source": "openRouter"
@@ -43399,9 +43598,9 @@
       "source": "openRouter"
     },
     "openrouter/thinkingmachines/inkling": {
-      "cacheRead": 0.2125,
-      "input": 1.25,
-      "output": 5.0625,
+      "cacheRead": 0.27,
+      "input": 1.2,
+      "output": 5,
       "source": "openRouter"
     },
     "openrouter/thinkingmachines/inkling-2-mini": {
@@ -43418,8 +43617,8 @@
     },
     "openrouter/thinkingmachines/inkling-2-small": {
       "cacheRead": 0.03,
-      "input": 0.15,
-      "output": 0.5,
+      "input": 0.3,
+      "output": 1,
       "source": "openRouter"
     },
     "openrouter/thinkingmachines/inkling-small": {
@@ -43809,8 +44008,8 @@
     },
     "openrouter/z-ai/glm-5.3-flash": {
       "cacheRead": 0.02,
-      "input": 0.105,
-      "output": 0.33999999999999997,
+      "input": 0.074,
+      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
@@ -44762,62 +44961,6 @@
       "output": 14,
       "source": "venice"
     },
-    "venice/openai-gpt-63-astra": {
-      "cacheRead": 0.4,
-      "cacheWrite": 10,
-      "input": 8,
-      "output": 40,
-      "source": "venice",
-      "tieredPricing": [
-        {
-          "cacheRead": 0.4,
-          "cacheWrite": 10,
-          "input": 8,
-          "output": 40,
-          "range": [
-            0,
-            272001
-          ]
-        },
-        {
-          "cacheRead": 0.8,
-          "cacheWrite": 20,
-          "input": 16,
-          "output": 60,
-          "range": [
-            272001
-          ]
-        }
-      ]
-    },
-    "venice/openai-gpt-63-astra-pro": {
-      "cacheRead": 0.4,
-      "cacheWrite": 10,
-      "input": 8,
-      "output": 40,
-      "source": "venice",
-      "tieredPricing": [
-        {
-          "cacheRead": 0.4,
-          "cacheWrite": 10,
-          "input": 8,
-          "output": 40,
-          "range": [
-            0,
-            272001
-          ]
-        },
-        {
-          "cacheRead": 0.8,
-          "cacheWrite": 20,
-          "input": 16,
-          "output": 60,
-          "range": [
-            272001
-          ]
-        }
-      ]
-    },
     "vercel-ai-gateway/elorian/glimpse": {
       "cacheRead": 0.06,
       "input": 0.6,
@@ -45436,7 +45579,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "e809749c87151e1103a776549d1d61866f39c08a",
+  "sourceCommit": "31534f530a1ddc3e3266ff5bcb659d322e799801",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -51455,7 +51598,7 @@
     "huggingface/Amazon-FMR/Ergo": {
       "cacheRead": 0.03,
       "input": 0.8,
-      "output": 2.5,
+      "output": 2.4,
       "source": "modelsDev"
     },
     "huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
@@ -51519,9 +51662,9 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "cacheRead": 0.22,
-      "input": 0.62375,
-      "output": 1.5016,
+      "cacheRead": 0.23,
+      "input": 0.48179,
+      "output": 1.5157,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -51569,9 +51712,9 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.03588,
-      "input": 0.06164,
-      "output": 0.2668,
+      "cacheRead": 0.03375,
+      "input": 0.0675,
+      "output": 0.2025,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
@@ -51905,9 +52048,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-35B-A3B": {
-      "cacheRead": 0.035,
-      "input": 0.1,
-      "output": 0.89,
+      "cacheRead": 0.105,
+      "input": 0.116,
+      "output": 0.872,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.8-2.4T-A95B": {
@@ -52004,9 +52147,9 @@
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.02,
-      "input": 0.3,
-      "output": 0.27,
+      "cacheRead": 0.0028,
+      "input": 0.14,
+      "output": 0.28,
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
@@ -55622,9 +55765,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.22,
-      "input": 0.5527700000000001,
-      "output": 1.5439,
+      "cacheRead": 0.22999999999999998,
+      "input": 0.42095000000000005,
+      "output": 1.5368,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -58440,9 +58583,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.108,
-      "input": 0.12,
-      "output": 0.8999999999999999,
+      "cacheRead": 0.099,
+      "input": 0.11,
+      "output": 0.824,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -58602,14 +58745,15 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-flash": {
-      "cacheRead": 0.014,
-      "cacheWrite": 0.17700000000000002,
-      "input": 0.113,
-      "output": 0.382,
+      "cacheRead": 0.016,
+      "cacheWrite": 0.19999999999999998,
+      "input": 0.15,
+      "output": 0.47,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-max-0902": {
       "cacheRead": 0.25,
+      "cacheWrite": 2.5,
       "input": 2,
       "output": 6,
       "source": "openRouter"
@@ -58826,9 +58970,9 @@
       "source": "openRouter"
     },
     "openrouter/thinkingmachines/inkling": {
-      "cacheRead": 0.2125,
-      "input": 1.25,
-      "output": 5.0625,
+      "cacheRead": 0.27,
+      "input": 1.2,
+      "output": 5,
       "source": "openRouter"
     },
     "openrouter/thinkingmachines/inkling-2-mini": {
@@ -58845,8 +58989,8 @@
     },
     "openrouter/thinkingmachines/inkling-2-small": {
       "cacheRead": 0.03,
-      "input": 0.15,
-      "output": 0.5,
+      "input": 0.3,
+      "output": 1,
       "source": "openRouter"
     },
     "openrouter/thinkingmachines/inkling-small": {
@@ -59236,8 +59380,8 @@
     },
     "openrouter/z-ai/glm-5.3-flash": {
       "cacheRead": 0.02,
-      "input": 0.105,
-      "output": 0.33999999999999997,
+      "input": 0.074,
+      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
@@ -62273,6 +62417,34 @@
           "output": 15,
           "range": [
             272000
+          ]
+        }
+      ]
+    },
+    "requesty/gpt-6.3-astra": {
+      "cacheRead": 0.4,
+      "cacheWrite": 10,
+      "input": 8,
+      "output": 40,
+      "source": "modelsDev",
+      "tieredPricing": [
+        {
+          "cacheRead": 0.4,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 40,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.8,
+          "cacheWrite": 20,
+          "input": 16,
+          "output": 60,
+          "range": [
+            272001
           ]
         }
       ]
