@@ -8,6 +8,7 @@ on:
       - "models/v1/catalog.json"
       - "models/v2/catalog.json"
       - "models/v3/catalog.json"
+      - "models/changes.json"
       - "scripts/**"
       - "static/**"
       - "wrangler.jsonc"
@@ -33,6 +34,14 @@ on:
         description: >-
           Manual publish only: accept an intended drop of more than 5% of rows or of a whole
           provider (publisher --allow-shrink).
+        required: false
+        default: false
+        type: boolean
+      allow_price_jump:
+        description: >-
+          Manual publish only: accept a known price that changes by more than 10x
+          (input, output, cacheRead, cacheWrite). Scheduled runs cannot set this.
+          Does not apply to rollback.
         required: false
         default: false
         type: boolean
@@ -74,6 +83,7 @@ jobs:
           ROLLBACK_TO: ${{ inputs.rollback_to }}
           V3_MIN_VERSION: ${{ inputs.v3_min_version }}
           ALLOW_SHRINK: ${{ inputs.allow_shrink }}
+          ALLOW_PRICE_JUMP: ${{ inputs.allow_price_jump }}
           ALLOW_ROW_LOSS: ${{ inputs.allow_row_loss }}
           SKIP_V3: ${{ inputs.skip_v3_check }}
           PAUSED: ${{ vars.CATALOG_PUBLISH_PAUSED }}
@@ -83,6 +93,13 @@ jobs:
             echo "::error::allow_row_loss must be a non-negative integer"
             exit 1
           fi
+          # Schedule and push have no workflow_dispatch inputs. Anything other than
+          # the exact string "true" from a manual run is false.
+          if [ "$EVENT" = "workflow_dispatch" ] && [ "$ALLOW_PRICE_JUMP" = true ]; then
+            allow_price_jump=true
+          else
+            allow_price_jump=false
+          fi
           if [ "$EVENT" = push ]; then
             mode=deploy
           elif [ -n "$ROLLBACK_TO" ]; then
@@ -91,8 +108,8 @@ jobs:
             echo "::error::v3_min_version needs rollback_to (use HEAD to keep the current content)"
             exit 1
           elif [ "$PAUSED" = true ]; then
-            if [ "$ALLOW_SHRINK" = true ] || [ -n "$ALLOW_ROW_LOSS" ] || [ "$SKIP_V3" = true ]; then
-              echo "::error::publishing is paused (CATALOG_PUBLISH_PAUSED); allow_shrink/allow_row_loss/skip_v3_check would have no effect"
+            if [ "$ALLOW_SHRINK" = true ] || [ -n "$ALLOW_ROW_LOSS" ] || [ "$SKIP_V3" = true ] || [ "$allow_price_jump" = true ]; then
+              echo "::error::publishing is paused (CATALOG_PUBLISH_PAUSED); allow_shrink/allow_row_loss/skip_v3_check/allow_price_jump would have no effect"
               exit 1
             fi
             echo "::notice::Catalog publishing is paused (CATALOG_PUBLISH_PAUSED); deploying the committed catalog only"
@@ -104,7 +121,12 @@ jobs:
             echo "::error::allow_shrink applies to a regenerated catalog, not a rollback"
             exit 1
           fi
+          if [ "$mode" = rollback ] && [ "$allow_price_jump" = true ]; then
+            echo "::error::allow_price_jump applies to a regenerated catalog, not a rollback"
+            exit 1
+          fi
           echo "mode=$mode" >> "$GITHUB_OUTPUT"
+          echo "allow_price_jump=$allow_price_jump" >> "$GITHUB_OUTPUT"
           echo "generate=$([ "$mode" = deploy ] && echo false || echo true)" >> "$GITHUB_OUTPUT"
 
       - name: Checkout catalog
@@ -181,6 +203,7 @@ jobs:
         env:
           MODE: ${{ steps.mode.outputs.mode }}
           ROLLBACK_TO: ${{ inputs.rollback_to }}
+          ALLOW_PRICE_JUMP: ${{ steps.mode.outputs.allow_price_jump }}
         run: |
           set -euo pipefail
           # A missing next file (v1 skipped by --skip-oversized-v1) keeps the published file.
@@ -213,23 +236,48 @@ jobs:
             rm -f models/v1/catalog.next.json models/v2/catalog.next.json models/v3/catalog.next.json
             exit 0
           fi
+          # catalog.json is still the previous publish. catalog.next.json is the candidate.
+          restored_from=""
+          short=""
+          if [ "$MODE" = rollback ]; then
+            restored_from=$(git rev-parse "$ROLLBACK_TO^{commit}")
+            short=$(git rev-parse --short "$ROLLBACK_TO^{commit}")
+            if ! [[ "$restored_from" =~ ^[0-9a-f]{40}$ ]]; then
+              echo "::error::rollback sha is not 40 hex chars: ${restored_from}"
+              exit 1
+            fi
+            if ! [[ "$short" =~ ^[0-9a-f]{7,40}$ ]]; then
+              echo "::error::rollback short sha is not hex: ${short}"
+              exit 1
+            fi
+          fi
+          summary=$(node scripts/changes-publish.mjs \
+            --models models \
+            --mode "$MODE" \
+            --allow-price-jump "${ALLOW_PRICE_JUMP:-false}" \
+            --restored-from "$restored_from")
+          phrase='^[+][0-9]+ models(, -[0-9]+ models)?, [0-9]+ price updates$'
+          if ! [[ "$summary" =~ $phrase ]]; then
+            echo "::error::changes summary is not safe to commit: ${summary}"
+            exit 1
+          fi
           # Keep all written versions on one source snapshot, even if only one changed.
           for version in "${written[@]}"; do
             mv "models/$version/catalog.next.json" "models/$version/catalog.json"
           done
           git config user.name "openclaw-catalog[bot]"
           git config user.email "catalog@openclaw.ai"
-          git add models/v1/catalog.json models/v2/catalog.json models/v3/catalog.json
+          git add models/v1/catalog.json models/v2/catalog.json models/v3/catalog.json models/changes.json
           # v2 has v1's providers and rows, and is always regenerated.
-          summary=$(jq -r '"\(.providers | length) providers, \(.models | length) models"' models/v2/catalog.json)
+          providers_models=$(jq -r '"\(.providers | length) providers, \(.models | length) models"' models/v2/catalog.json)
           if [ "$MODE" = rollback ]; then
-            git commit -m "catalog: roll back to $(git rev-parse --short "$ROLLBACK_TO^{commit}") content, $summary"
+            git commit -m "catalog: roll back to ${short} content, ${summary} (${providers_models})"
           else
-            git commit -m "catalog: $summary"
+            git commit -m "catalog: ${summary} (${providers_models})"
           fi
           # The deploy below runs these on the same files; a catalog that would not
           # deploy must fail here, before it reaches main.
-          node --test scripts/hosting.test.mjs scripts/guard.test.mjs
+          node --test scripts/hosting.test.mjs scripts/guard.test.mjs scripts/changes.test.mjs
           node scripts/build.mjs
           git push origin HEAD:main
 
@@ -249,7 +297,7 @@ jobs:
 
       - name: Test and stage static assets
         run: |
-          node --test scripts/hosting.test.mjs scripts/guard.test.mjs
+          node --test scripts/hosting.test.mjs scripts/guard.test.mjs scripts/changes.test.mjs
           node scripts/build.mjs
           npx --yes wrangler@4.162.0 deploy --dry-run --env preview
 

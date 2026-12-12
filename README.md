@@ -52,6 +52,20 @@ client limit, the publisher leaves it unwritten (`--skip-oversized-v1`): the
 published v1 stays live and v2/v3 still publish, so v1 can lag one or more
 generations behind v2/v3.
 
+The same commit writes `models/changes.json`, served at `/models/changes.json`
+with the same headers as the catalogs. It lists the rows added, the rows
+removed, and the price updates since the previous files. It is not a field on
+v1, v2, or v3. A known `input`, `output`, `cacheRead`, or `cacheWrite` that
+moves by more than 10x fails the publish before anything is committed. A manual
+run can set `allow_price_jump` to accept that move. Rollback does not take the
+flag, and a large restored price does not fail the gate. Replacing a tier
+range, or removing a row and adding it under a new id, is not a 10x check. A
+flat rate that becomes 0 or disappears while the row is still `known` fails
+the publish. A row that becomes `unknown` or `unavailable`, which is how the
+publisher drops a native price, is recorded and does not fail the publish. The
+commit subject includes the v2 delta, for example
+`catalog: +2 models, 12 price updates (47 providers, 1454 models)`.
+
 v1 and v2 are frozen. Released clients reject a v1/v2 file with any field or
 value they do not know, and then stop refreshing. The workflow runs the hosting
 tests and build on a new catalog commit before pushing it, so a catalog that
