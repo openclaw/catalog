@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797078943274,
+  "generatedAt": 1797093030445,
   "models": [
     {
       "id": "abliterated-model",
@@ -9137,11 +9137,11 @@
       "maxTokens": 393216,
       "name": "DeepSeek V4 Pro",
       "pricing": {
-        "cacheRead": 0.24,
+        "cacheRead": 0.2,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.25871,
-        "output": 1.5791,
+        "input": 0.89,
+        "output": 1.5069,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -10825,11 +10825,11 @@
       "maxTokens": 524288,
       "name": "MiniMax: MiniMax M3.1 Flash",
       "pricing": {
-        "cacheRead": 0.04,
+        "cacheRead": 0.01875,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.05,
-        "output": 0.12,
+        "input": 0.1875,
+        "output": 0.75,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -14312,11 +14312,11 @@
       "maxTokens": 65536,
       "name": "Qwen3.6 35B-A3B",
       "pricing": {
-        "cacheRead": 0.025,
+        "cacheRead": 0.04,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.05,
-        "output": 0.7,
+        "input": 0.045,
+        "output": 0.335,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -20294,6 +20294,50 @@
       }
     },
     {
+      "id": "gpt-6-luna-healthcare",
+      "provider": "openai",
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 128000,
+      "name": "GPT-6 Luna Healthcare",
+      "pricing": {
+        "cacheRead": 0.01,
+        "cacheWrite": 0.125,
+        "currency": "USD",
+        "input": 0.1,
+        "output": 0.5,
+        "source": "modelsDev",
+        "status": "known",
+        "tieredPricing": [
+          {
+            "cacheRead": 0.01,
+            "cacheWrite": 0.125,
+            "input": 0.1,
+            "output": 0.5,
+            "range": [
+              0,
+              272001
+            ]
+          },
+          {
+            "cacheRead": 0.02,
+            "cacheWrite": 0.25,
+            "input": 0.2,
+            "output": 0.75,
+            "range": [
+              272001
+            ]
+          }
+        ],
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "gpt-6-sol",
       "provider": "openai",
       "compat": {
@@ -20524,6 +20568,50 @@
         "off": "none",
         "xhigh": "xhigh"
       }
+    },
+    {
+      "id": "gpt-6.1-terra-healthcare",
+      "provider": "openai",
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 128000,
+      "name": "GPT-6.1 Terra Healthcare",
+      "pricing": {
+        "cacheRead": 0.05,
+        "cacheWrite": 1.25,
+        "currency": "USD",
+        "input": 1,
+        "output": 5,
+        "source": "modelsDev",
+        "status": "known",
+        "tieredPricing": [
+          {
+            "cacheRead": 0.05,
+            "cacheWrite": 1.25,
+            "input": 1,
+            "output": 5,
+            "range": [
+              0,
+              272001
+            ]
+          },
+          {
+            "cacheRead": 0.1,
+            "cacheWrite": 2.5,
+            "input": 2,
+            "output": 7.5,
+            "range": [
+              272001
+            ]
+          }
+        ],
+        "unit": "million_tokens"
+      },
+      "reasoning": true
     },
     {
       "id": "gpt-6.2-astra",
@@ -20817,6 +20905,50 @@
         "off": null,
         "xhigh": "xhigh"
       }
+    },
+    {
+      "id": "gpt-6.3-astra-healthcare",
+      "provider": "openai",
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 128000,
+      "name": "GPT-6.3 Astra Healthcare",
+      "pricing": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "currency": "USD",
+        "input": 8,
+        "output": 40,
+        "source": "modelsDev",
+        "status": "known",
+        "tieredPricing": [
+          {
+            "cacheRead": 0.4,
+            "cacheWrite": 10,
+            "input": 8,
+            "output": 40,
+            "range": [
+              0,
+              272001
+            ]
+          },
+          {
+            "cacheRead": 0.8,
+            "cacheWrite": 20,
+            "input": 16,
+            "output": 60,
+            "range": [
+              272001
+            ]
+          }
+        ],
+        "unit": "million_tokens"
+      },
+      "reasoning": true
     },
     {
       "id": "gpt-daybreak-blue-latest",
@@ -23387,7 +23519,7 @@
         "currency": "USD",
         "input": 0.834,
         "output": 2.501,
-        "source": "modelsDev",
+        "source": "manifest",
         "status": "known",
         "unit": "million_tokens"
       },
@@ -23938,12 +24070,12 @@
       "maxTokens": 64000,
       "name": "Hy4 preview (TokenPlan)",
       "pricing": {
-        "cacheRead": 0.044915,
+        "cacheRead": 0.042,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.898298,
-        "output": 2.694894,
-        "source": "modelsDev",
+        "input": 0.834,
+        "output": 2.501,
+        "source": "manifest",
         "status": "known",
         "unit": "million_tokens"
       },
@@ -38130,9 +38262,9 @@
       "source": "modelsDev"
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.037,
-      "input": 0.041,
-      "output": 0.06,
+      "cacheRead": 0.03825,
+      "input": 0.0425,
+      "output": 0.0625,
       "source": "modelsDev"
     },
     "kilocode/rekaai/reka-flash-3": {
@@ -40407,9 +40539,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.018,
-      "input": 0.049999999999999996,
-      "output": 0.48,
+      "cacheRead": 0.004200000000000001,
+      "input": 0.14,
+      "output": 0.42,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
@@ -41037,9 +41169,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -43137,9 +43269,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.075,
-      "input": 0.083,
-      "output": 0.12200000000000001,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -43357,9 +43489,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-27b": {
-      "cacheRead": 0.059,
-      "input": 0.06,
-      "output": 1.96,
+      "cacheRead": 0.018,
+      "input": 0.04,
+      "output": 1.35,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-27b:batch": {
@@ -45581,7 +45713,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "119f9faa4043d3531ffae1d107f4f055edcafb4b",
+  "sourceCommit": "9a675065639292dc675e6cf67335b7058024cb3f",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -51664,9 +51796,9 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "cacheRead": 0.24,
-      "input": 0.26885,
-      "output": 1.5579,
+      "cacheRead": 0.2,
+      "input": 0.89,
+      "output": 1.5069,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -52039,20 +52171,21 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.075,
-      "input": 0.083,
-      "output": 0.122,
+      "cacheRead": 0.0765,
+      "input": 0.085,
+      "output": 0.125,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-27B": {
-      "input": 0.32,
+      "cacheRead": 0.1,
+      "input": 0.45,
       "output": 3.2,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-35B-A3B": {
-      "cacheRead": 0.099,
-      "input": 0.11,
-      "output": 0.824,
+      "cacheRead": 0.035,
+      "input": 0.1,
+      "output": 0.89,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.8-2.4T-A95B": {
@@ -52149,9 +52282,9 @@
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.04,
-      "input": 0.3,
-      "output": 0.27,
+      "cacheRead": 0.0028,
+      "input": 0.14,
+      "output": 0.28,
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
@@ -52183,9 +52316,8 @@
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.2": {
-      "cacheRead": 0.105,
-      "input": 0.5625,
-      "output": 1.8,
+      "input": 0.0069,
+      "output": 2.61,
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.3": {
@@ -53902,32 +54034,6 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
-    "openai/gpt-5": {
-      "cacheRead": 0.125,
-      "input": 1.25,
-      "output": 10,
-      "passthroughOnly": true,
-      "source": "modelsDev"
-    },
-    "openai/gpt-5-mini": {
-      "cacheRead": 0.025,
-      "input": 0.25,
-      "output": 2,
-      "passthroughOnly": true,
-      "source": "modelsDev"
-    },
-    "openai/gpt-5-nano": {
-      "cacheRead": 0.005,
-      "input": 0.05,
-      "output": 0.4,
-      "passthroughOnly": true,
-      "source": "modelsDev"
-    },
-    "openai/gpt-5-pro": {
-      "input": 15,
-      "output": 120,
-      "source": "modelsDev"
-    },
     "openai/gpt-5.1": {
       "cacheRead": 0.125,
       "input": 1.25,
@@ -54281,6 +54387,35 @@
         }
       ]
     },
+    "openai/gpt-6-luna-healthcare": {
+      "cacheRead": 0.01,
+      "cacheWrite": 0.125,
+      "input": 0.1,
+      "output": 0.5,
+      "passthroughOnly": true,
+      "source": "modelsDev",
+      "tieredPricing": [
+        {
+          "cacheRead": 0.01,
+          "cacheWrite": 0.125,
+          "input": 0.1,
+          "output": 0.5,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.02,
+          "cacheWrite": 0.25,
+          "input": 0.2,
+          "output": 0.75,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
     "openai/gpt-6-sol": {
       "cacheRead": 0.2,
       "cacheWrite": 2.5,
@@ -54368,6 +54503,35 @@
       ]
     },
     "openai/gpt-6.1-terra": {
+      "cacheRead": 0.05,
+      "cacheWrite": 1.25,
+      "input": 1,
+      "output": 5,
+      "passthroughOnly": true,
+      "source": "modelsDev",
+      "tieredPricing": [
+        {
+          "cacheRead": 0.05,
+          "cacheWrite": 1.25,
+          "input": 1,
+          "output": 5,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.1,
+          "cacheWrite": 2.5,
+          "input": 2,
+          "output": 7.5,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
+    "openai/gpt-6.1-terra-healthcare": {
       "cacheRead": 0.05,
       "cacheWrite": 1.25,
       "input": 1,
@@ -54541,6 +54705,35 @@
         }
       ]
     },
+    "openai/gpt-6.3-astra-healthcare": {
+      "cacheRead": 0.4,
+      "cacheWrite": 10,
+      "input": 8,
+      "output": 40,
+      "passthroughOnly": true,
+      "source": "modelsDev",
+      "tieredPricing": [
+        {
+          "cacheRead": 0.4,
+          "cacheWrite": 10,
+          "input": 8,
+          "output": 40,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 0.8,
+          "cacheWrite": 20,
+          "input": 16,
+          "output": 60,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
     "openai/gpt-daybreak-blue-latest": {
       "cacheRead": 0.5,
       "cacheWrite": 6.25,
@@ -54576,17 +54769,6 @@
       "input": 12.5,
       "output": 75,
       "passthroughOnly": true,
-      "source": "modelsDev"
-    },
-    "openai/o3": {
-      "cacheRead": 0.5,
-      "input": 2,
-      "output": 8,
-      "source": "modelsDev"
-    },
-    "openai/o3-pro": {
-      "input": 20,
-      "output": 80,
       "source": "modelsDev"
     },
     "openai/text-embedding-3-large": {
@@ -55779,9 +55961,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.018,
-      "input": 0.049999999999999996,
-      "output": 0.48,
+      "cacheRead": 0.004200000000000001,
+      "input": 0.14,
+      "output": 0.42,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
@@ -56409,9 +56591,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -58509,9 +58691,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.075,
-      "input": 0.083,
-      "output": 0.12200000000000001,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -58729,9 +58911,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-27b": {
-      "cacheRead": 0.059,
-      "input": 0.06,
-      "output": 1.96,
+      "cacheRead": 0.018,
+      "input": 0.04,
+      "output": 1.35,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-27b:batch": {
@@ -63097,12 +63279,6 @@
       "output": 0.299433,
       "source": "modelsDev"
     },
-    "tencent-token-plan/hy4-preview": {
-      "cacheRead": 0.044915,
-      "input": 0.898298,
-      "output": 2.694894,
-      "source": "modelsDev"
-    },
     "tencent-token-plan/kimi-k2.7-code": {
       "cacheRead": 0.19517011,
       "input": 0.97585055,
@@ -63321,13 +63497,6 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
-    "tencent-tokenhub/hy4-preview": {
-      "cacheRead": 0.042,
-      "input": 0.834,
-      "output": 2.501,
-      "passthroughOnly": true,
-      "source": "modelsDev"
-    },
     "tencent-tokenhub/kimi-k2.6": {
       "cacheRead": 0.145,
       "input": 0.858,
@@ -63519,13 +63688,6 @@
       "cacheRead": 0.002994,
       "input": 0.074858,
       "output": 0.299433,
-      "passthroughOnly": true,
-      "source": "modelsDev"
-    },
-    "tencent-tokenplan/hy4-preview": {
-      "cacheRead": 0.044915,
-      "input": 0.898298,
-      "output": 2.694894,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
