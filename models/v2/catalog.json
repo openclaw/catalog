@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797123357826,
+  "generatedAt": 1797136345769,
   "models": [
     {
       "id": "abliterated-model",
@@ -9177,14 +9177,14 @@
         "text",
         "image"
       ],
-      "maxTokens": 393216,
+      "maxTokens": 384000,
       "name": "DeepSeek V4.1 Flash",
       "pricing": {
-        "cacheRead": 0.0042,
+        "cacheRead": 0.018,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.14,
-        "output": 0.42,
+        "input": 0.05,
+        "output": 0.48,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -13972,12 +13972,12 @@
     {
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
       "provider": "kilocode",
-      "contextWindow": 131072,
+      "contextWindow": 262144,
       "input": [
         "text",
         "image"
       ],
-      "maxTokens": 32768,
+      "maxTokens": 16384,
       "name": "Qwen3 VL 235B A22B Instruct",
       "pricing": {
         "cacheRead": 0.11,
@@ -14461,7 +14461,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 65536,
+      "maxTokens": 131072,
       "name": "Qwen3.8 27B",
       "pricing": {
         "cacheRead": 0.0175,
@@ -14640,11 +14640,11 @@
       "maxTokens": 65536,
       "name": "Qwen: Qwen4 35B A3B (TEE)",
       "pricing": {
-        "cacheRead": 0.002925,
+        "cacheRead": 0.00145,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.039,
-        "output": 0.29,
+        "input": 0.029,
+        "output": 0.175,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -15709,11 +15709,11 @@
       "maxTokens": 131072,
       "name": "GLM-4.7",
       "pricing": {
-        "cacheRead": 0.08,
+        "cacheRead": 0.11,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.4,
-        "output": 1.75,
+        "input": 0.6,
+        "output": 2.2,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -38262,9 +38262,9 @@
       "source": "modelsDev"
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.035,
-      "input": 0.039,
-      "output": 0.058,
+      "cacheRead": 0.033,
+      "input": 0.036,
+      "output": 0.053,
       "source": "modelsDev"
     },
     "kilocode/rekaai/reka-flash-3": {
@@ -41169,9 +41169,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -43269,9 +43269,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.075,
-      "input": 0.083,
-      "output": 0.12200000000000001,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -45716,7 +45716,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "a9e29fb4b505d81ec1dd2ce8076e7176c76e89aa",
+  "sourceCommit": "c01529eee784879a715f661d900160e736698048",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -51845,9 +51845,9 @@
       "source": "modelsDev"
     },
     "huggingface/Amazon-FMR/Ergo": {
-      "cacheRead": 0.025038,
-      "input": 0.78,
-      "output": 2.34,
+      "cacheRead": 0.03,
+      "input": 0.8,
+      "output": 2.5,
       "source": "modelsDev"
     },
     "huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
@@ -52084,9 +52084,9 @@
       "source": "modelsDev"
     },
     "huggingface/MiniMaxAI/MiniMax-M3.1-Flash": {
-      "cacheRead": 0.03,
-      "input": 0.12,
-      "output": 0.5,
+      "cacheRead": 0.04,
+      "input": 0.1,
+      "output": 0.28,
       "source": "modelsDev"
     },
     "huggingface/mistralai/Mistral-Large-4-1T-A52B": {
@@ -52396,9 +52396,9 @@
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.04,
-      "input": 0.3,
-      "output": 0.27,
+      "cacheRead": 0.0028,
+      "input": 0.14,
+      "output": 0.28,
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
@@ -56706,9 +56706,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -58806,9 +58806,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.075,
-      "input": 0.083,
-      "output": 0.12200000000000001,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
