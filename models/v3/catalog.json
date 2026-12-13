@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797179416287,
+  "generatedAt": 1797193785533,
   "models": [
     {
       "id": "abliterated-model",
@@ -9518,11 +9518,11 @@
       "maxTokens": 393216,
       "name": "DeepSeek V4.1 Flash",
       "pricing": {
-        "cacheRead": 0.000996,
+        "cacheRead": 0.0042,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.0498,
-        "output": 0.1992,
+        "input": 0.14,
+        "output": 0.42,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -11163,11 +11163,11 @@
       "maxTokens": 524288,
       "name": "MiniMax: MiniMax M3.1 Flash",
       "pricing": {
-        "cacheRead": 0.04,
+        "cacheRead": 0.015,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.1,
-        "output": 0.4,
+        "input": 0.15,
+        "output": 0.6,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -14464,12 +14464,12 @@
     {
       "id": "qwen/qwen3.5-397b-a17b",
       "provider": "kilocode",
-      "contextWindow": 262144,
+      "contextWindow": 256000,
       "input": [
         "text",
         "image"
       ],
-      "maxTokens": 81920,
+      "maxTokens": 64000,
       "name": "Qwen3.5 397B-A17B",
       "pricing": {
         "cacheRead": 0.176,
@@ -14650,11 +14650,11 @@
       "maxTokens": 65536,
       "name": "Qwen3.6 35B-A3B",
       "pricing": {
-        "cacheRead": 0.044,
+        "cacheRead": 0.025,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.049,
-        "output": 0.37,
+        "input": 0.05,
+        "output": 0.7,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -16047,11 +16047,11 @@
       "maxTokens": 131072,
       "name": "GLM-4.7",
       "pricing": {
-        "cacheRead": 0.08,
+        "cacheRead": 0.11,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.4,
-        "output": 1.75,
+        "input": 0.6,
+        "output": 2.2,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -42339,9 +42339,9 @@
       "source": "openRouter"
     },
     "openrouter/meta/muse-glimmer-30b": {
-      "cacheRead": 0.04,
-      "input": 0.3,
-      "output": 1.2,
+      "cacheRead": 0.02,
+      "input": 0.13,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/meta/muse-glimmer-30b:batch": {
@@ -42631,9 +42631,9 @@
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
-      "cacheRead": 0.01,
-      "input": 0.049999999999999996,
-      "output": 0.16,
+      "cacheRead": 0.005,
+      "input": 0.02,
+      "output": 0.09,
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-super-vl": {
@@ -46982,7 +46982,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "9248074937d5028f247e535ed8b119e6fb1c85ac",
+  "sourceCommit": "c2e2cb75fbbdb572de9edeb4de30d091bd8196f9",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -53111,9 +53111,9 @@
       "source": "modelsDev"
     },
     "huggingface/Amazon-FMR/Ergo": {
-      "cacheRead": 0.025004,
-      "input": 0.76,
-      "output": 2.28,
+      "cacheRead": 0.02504,
+      "input": 0.8,
+      "output": 2.4,
       "source": "modelsDev"
     },
     "huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
@@ -53352,7 +53352,7 @@
     "huggingface/MiniMaxAI/MiniMax-M3.1-Flash": {
       "cacheRead": 0.03,
       "input": 0.12,
-      "output": 0.53,
+      "output": 0.52,
       "source": "modelsDev"
     },
     "huggingface/mistralai/Mistral-Large-4-1T-A52B": {
@@ -53662,9 +53662,9 @@
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.03,
-      "input": 0.25,
-      "output": 0.27,
+      "cacheRead": 0.0028,
+      "input": 0.14,
+      "output": 0.28,
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
@@ -53709,7 +53709,7 @@
     "huggingface/zai-org/GLM-5.3-Flash": {
       "cacheRead": 0.03,
       "input": 0.0356,
-      "output": 0.0784,
+      "output": 0.0815,
       "source": "modelsDev"
     },
     "kimi-coding/kimi-k2.6": {
@@ -57890,9 +57890,9 @@
       "source": "openRouter"
     },
     "openrouter/meta/muse-glimmer-30b": {
-      "cacheRead": 0.04,
-      "input": 0.3,
-      "output": 1.2,
+      "cacheRead": 0.02,
+      "input": 0.13,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/meta/muse-glimmer-30b:batch": {
@@ -58182,9 +58182,9 @@
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
-      "cacheRead": 0.01,
-      "input": 0.049999999999999996,
-      "output": 0.16,
+      "cacheRead": 0.005,
+      "input": 0.02,
+      "output": 0.09,
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-super-vl": {
@@ -64556,6 +64556,12 @@
       "cacheRead": 0.3,
       "input": 1.5,
       "output": 3.5,
+      "source": "modelsDev"
+    },
+    "synthetic/hf:Amazon-FMR/Ergo": {
+      "cacheRead": 0.03,
+      "input": 1,
+      "output": 3,
       "source": "modelsDev"
     },
     "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017": {
