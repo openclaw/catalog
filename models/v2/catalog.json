@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797222986570,
+  "generatedAt": 1797237357335,
   "models": [
     {
       "id": "abliterated-model",
@@ -9140,7 +9140,7 @@
         "cacheRead": 0.2,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.89,
+        "input": 0.888188,
         "output": 1.5069,
         "source": "modelsDev",
         "status": "known",
@@ -9177,14 +9177,14 @@
         "text",
         "image"
       ],
-      "maxTokens": 393216,
+      "maxTokens": 384000,
       "name": "DeepSeek V4.1 Flash",
       "pricing": {
-        "cacheRead": 0.000996,
+        "cacheRead": 0.018,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.0498,
-        "output": 0.1992,
+        "input": 0.05,
+        "output": 0.48,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -10825,11 +10825,11 @@
       "maxTokens": 524288,
       "name": "MiniMax: MiniMax M3.1 Flash",
       "pricing": {
-        "cacheRead": 0.015,
+        "cacheRead": 0.0075,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.15,
-        "output": 0.6,
+        "input": 0.09,
+        "output": 0.45,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -15011,7 +15011,14 @@
       "maxTokens": 4194304,
       "name": "SubQ Savant 1.4",
       "pricing": {
-        "status": "unknown"
+        "cacheRead": 0.01,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.1,
+        "output": 0.5,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
       },
       "reasoning": true
     },
@@ -15814,11 +15821,11 @@
       "maxTokens": 131072,
       "name": "GLM-5.1",
       "pricing": {
-        "cacheRead": 0.17446,
+        "cacheRead": 0.26,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.9394,
-        "output": 2.9524,
+        "input": 1.4,
+        "output": 4.4,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -34384,7 +34391,14 @@
       "maxTokens": 4194304,
       "name": "SubQ Savant 1.4",
       "pricing": {
-        "status": "unknown"
+        "cacheRead": 0.01,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.1,
+        "output": 0.5,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
       },
       "reasoning": true
     },
@@ -39844,7 +39858,7 @@
     },
     "openrouter/~moonshotai/kimi-pro-latest": {
       "cacheRead": 0.18,
-      "input": 0.22999999999999998,
+      "input": 0.21,
       "output": 8.1,
       "source": "openRouter"
     },
@@ -40545,9 +40559,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -40942,9 +40956,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.03375,
-      "input": 0.0675,
-      "output": 0.20249999999999999,
+      "cacheRead": 0.045,
+      "input": 0.09,
+      "output": 0.27,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it:tee": {
@@ -41319,7 +41333,7 @@
     },
     "openrouter/moonshotai/kimi-k3.1-pro": {
       "cacheRead": 0.18,
-      "input": 0.22999999999999998,
+      "input": 0.21,
       "output": 8.1,
       "source": "openRouter"
     },
@@ -43449,27 +43463,27 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.7-plus": {
-      "cacheRead": 0.0448,
-      "cacheWrite": 0.2752,
-      "input": 0.2208,
-      "output": 0.8808,
+      "cacheRead": 0.064,
+      "cacheWrite": 0.39999999999999997,
+      "input": 0.32,
+      "output": 1.28,
       "source": "openRouter",
       "tieredPricing": [
         {
-          "cacheRead": 0.0448,
-          "cacheWrite": 0.2752,
-          "input": 0.2208,
-          "output": 0.8808,
+          "cacheRead": 0.064,
+          "cacheWrite": 0.39999999999999997,
+          "input": 0.32,
+          "output": 1.28,
           "range": [
             0,
             256001
           ]
         },
         {
-          "cacheRead": 0.1328,
-          "cacheWrite": 0.8256,
-          "input": 0.6607999999999999,
-          "output": 2.6408,
+          "cacheRead": 0.192,
+          "cacheWrite": 1.2,
+          "input": 0.96,
+          "output": 3.84,
           "range": [
             256001
           ]
@@ -45715,7 +45729,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "1627c9ef5599566b6641e0538ba5fcc1ab12eded",
+  "sourceCommit": "2c6fa0a8c54d2ccc36cb1b1cf50b8e329935538c",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -51911,7 +51925,7 @@
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
       "cacheRead": 0.2,
-      "input": 0.89,
+      "input": 0.888188,
       "output": 1.5069,
       "source": "modelsDev"
     },
@@ -55380,7 +55394,7 @@
     },
     "openrouter/~moonshotai/kimi-pro-latest": {
       "cacheRead": 0.18,
-      "input": 0.22999999999999998,
+      "input": 0.21,
       "output": 8.1,
       "source": "openRouter"
     },
@@ -56081,9 +56095,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -56478,9 +56492,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.03375,
-      "input": 0.0675,
-      "output": 0.20249999999999999,
+      "cacheRead": 0.045,
+      "input": 0.09,
+      "output": 0.27,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it:tee": {
@@ -56855,7 +56869,7 @@
     },
     "openrouter/moonshotai/kimi-k3.1-pro": {
       "cacheRead": 0.18,
-      "input": 0.22999999999999998,
+      "input": 0.21,
       "output": 8.1,
       "source": "openRouter"
     },
@@ -58985,27 +58999,27 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.7-plus": {
-      "cacheRead": 0.0448,
-      "cacheWrite": 0.2752,
-      "input": 0.2208,
-      "output": 0.8808,
+      "cacheRead": 0.064,
+      "cacheWrite": 0.39999999999999997,
+      "input": 0.32,
+      "output": 1.28,
       "source": "openRouter",
       "tieredPricing": [
         {
-          "cacheRead": 0.0448,
-          "cacheWrite": 0.2752,
-          "input": 0.2208,
-          "output": 0.8808,
+          "cacheRead": 0.064,
+          "cacheWrite": 0.39999999999999997,
+          "input": 0.32,
+          "output": 1.28,
           "range": [
             0,
             256001
           ]
         },
         {
-          "cacheRead": 0.1328,
-          "cacheWrite": 0.8256,
-          "input": 0.6607999999999999,
-          "output": 2.6408,
+          "cacheRead": 0.192,
+          "cacheWrite": 1.2,
+          "input": 0.96,
+          "output": 3.84,
           "range": [
             256001
           ]
