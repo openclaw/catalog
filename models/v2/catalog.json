@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797209758084,
+  "generatedAt": 1797222986570,
   "models": [
     {
       "id": "abliterated-model",
@@ -9180,11 +9180,11 @@
       "maxTokens": 393216,
       "name": "DeepSeek V4.1 Flash",
       "pricing": {
-        "cacheRead": 0.0042,
+        "cacheRead": 0.000996,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.14,
-        "output": 0.42,
+        "input": 0.0498,
+        "output": 0.1992,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -10554,14 +10554,14 @@
         "image",
         "document"
       ],
-      "maxTokens": 16384,
+      "maxTokens": 131072,
       "name": "Muse Glimmer 30B",
       "pricing": {
-        "cacheRead": 0.03,
+        "cacheRead": 0.02,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.25,
-        "output": 1.1,
+        "input": 0.13,
+        "output": 0.9,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -11576,11 +11576,11 @@
       "maxTokens": 262144,
       "name": "Nemotron 3.5 Lightning 30B A3B",
       "pricing": {
-        "cacheRead": 0.01,
+        "cacheRead": 0.005,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.02,
-        "output": 0.096,
+        "output": 0.09,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -14265,7 +14265,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 65536,
+      "maxTokens": 81920,
       "name": "Qwen3.6 27B",
       "pricing": {
         "cacheRead": 0.09462,
@@ -14456,7 +14456,7 @@
     {
       "id": "qwen/qwen3.8-27b",
       "provider": "kilocode",
-      "contextWindow": 262144,
+      "contextWindow": 1000000,
       "input": [
         "text",
         "image"
@@ -39790,9 +39790,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
-      "cacheRead": 0.017471999999999998,
-      "input": 0.5491199999999999,
-      "output": 1.6473600000000002,
+      "cacheRead": 0.3,
+      "input": 0.55,
+      "output": 2,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-v4-flash-latest": {
@@ -39844,7 +39844,7 @@
     },
     "openrouter/~moonshotai/kimi-pro-latest": {
       "cacheRead": 0.18,
-      "input": 0.253,
+      "input": 0.22999999999999998,
       "output": 8.1,
       "source": "openRouter"
     },
@@ -40528,7 +40528,7 @@
     },
     "openrouter/deepseek/deepseek-v4-pro": {
       "cacheRead": 0.19999999999999998,
-      "input": 0.8899999999999999,
+      "input": 0.888188,
       "output": 1.5069,
       "source": "openRouter"
     },
@@ -40539,9 +40539,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.0009960000000000001,
-      "input": 0.049800000000000004,
-      "output": 0.19920000000000002,
+      "cacheRead": 0.018,
+      "input": 0.049999999999999996,
+      "output": 0.48,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
@@ -41169,9 +41169,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -41319,7 +41319,7 @@
     },
     "openrouter/moonshotai/kimi-k3.1-pro": {
       "cacheRead": 0.18,
-      "input": 0.253,
+      "input": 0.22999999999999998,
       "output": 8.1,
       "source": "openRouter"
     },
@@ -43344,9 +43344,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.105,
-      "input": 0.117,
-      "output": 0.878,
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -44116,9 +44116,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.1": {
-      "cacheRead": 0.17445999999999998,
-      "input": 0.9393999999999999,
-      "output": 2.9524,
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.1:tee": {
@@ -45715,7 +45715,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "804d1e8a8fad18a7f5c98053cb47763171fa16d7",
+  "sourceCommit": "1627c9ef5599566b6641e0538ba5fcc1ab12eded",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -52049,9 +52049,9 @@
       "source": "modelsDev"
     },
     "huggingface/meta-models/Muse-Glimmer-30B": {
-      "cacheRead": 0.03,
-      "input": 0.25,
-      "output": 1.1,
+      "cacheRead": 0.02,
+      "input": 0.13,
+      "output": 0.9,
       "source": "modelsDev"
     },
     "huggingface/meta-models/Muse-Spark-Open-816B-A42B": {
@@ -52083,9 +52083,9 @@
       "source": "modelsDev"
     },
     "huggingface/MiniMaxAI/MiniMax-M3.1-Flash": {
-      "cacheRead": 0.03,
-      "input": 0.12,
-      "output": 0.52,
+      "cacheRead": 0.0075,
+      "input": 0.09,
+      "output": 0.45,
       "source": "modelsDev"
     },
     "huggingface/mistralai/Mistral-Large-4-1T-A52B": {
@@ -52148,8 +52148,8 @@
     },
     "huggingface/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": {
       "cacheRead": 0.005,
-      "input": 0.025,
-      "output": 0.1,
+      "input": 0.02,
+      "output": 0.09,
       "source": "modelsDev"
     },
     "huggingface/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
@@ -55326,9 +55326,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
-      "cacheRead": 0.017471999999999998,
-      "input": 0.5491199999999999,
-      "output": 1.6473600000000002,
+      "cacheRead": 0.3,
+      "input": 0.55,
+      "output": 2,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-v4-flash-latest": {
@@ -55380,7 +55380,7 @@
     },
     "openrouter/~moonshotai/kimi-pro-latest": {
       "cacheRead": 0.18,
-      "input": 0.253,
+      "input": 0.22999999999999998,
       "output": 8.1,
       "source": "openRouter"
     },
@@ -56064,7 +56064,7 @@
     },
     "openrouter/deepseek/deepseek-v4-pro": {
       "cacheRead": 0.19999999999999998,
-      "input": 0.8899999999999999,
+      "input": 0.888188,
       "output": 1.5069,
       "source": "openRouter"
     },
@@ -56075,9 +56075,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.0009960000000000001,
-      "input": 0.049800000000000004,
-      "output": 0.19920000000000002,
+      "cacheRead": 0.018,
+      "input": 0.049999999999999996,
+      "output": 0.48,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
@@ -56705,9 +56705,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -56855,7 +56855,7 @@
     },
     "openrouter/moonshotai/kimi-k3.1-pro": {
       "cacheRead": 0.18,
-      "input": 0.253,
+      "input": 0.22999999999999998,
       "output": 8.1,
       "source": "openRouter"
     },
@@ -58880,9 +58880,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.105,
-      "input": 0.117,
-      "output": 0.878,
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -59652,9 +59652,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.1": {
-      "cacheRead": 0.17445999999999998,
-      "input": 0.9393999999999999,
-      "output": 2.9524,
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.1:tee": {
