@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797251918280,
+  "generatedAt": 1797265890205,
   "models": [
     {
       "id": "abliterated-model",
@@ -8146,6 +8146,27 @@
       "reasoning": true
     },
     {
+      "id": "~z-ai/glm-latest:free",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 943718,
+      "name": "Z.ai: GLM Latest (free)",
+      "pricing": {
+        "cacheRead": 0.26,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1.4,
+        "output": 4.4,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "aion-labs/aion-2.0",
       "provider": "kilocode",
       "contextWindow": 131072,
@@ -9478,8 +9499,8 @@
         "cacheRead": 0.2,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.888188,
-        "output": 1.5069,
+        "input": 0.81303,
+        "output": 1.5534,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -15578,6 +15599,20 @@
       "reasoning": true
     },
     {
+      "id": "upstage/solar-mini-4-5-free",
+      "provider": "kilocode",
+      "contextWindow": 524288,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 131072,
+      "name": "Upstage: Solar Mini 4.5 (free)",
+      "pricing": {
+        "status": "unknown"
+      },
+      "reasoning": true
+    },
+    {
       "id": "upstage/solar-pro-4-contributor",
       "provider": "kilocode",
       "contextWindow": 524288,
@@ -16381,6 +16416,20 @@
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "z-ai/glm-5.3:free",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 131072,
+      "name": "Z.ai: GLM 5.3 (free)",
+      "pricing": {
+        "status": "unknown"
       },
       "reasoning": true
     },
@@ -17219,7 +17268,14 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "high": "high",
+        "low": "low",
+        "max": "max",
+        "off": "none",
+        "xhigh": "xhigh"
+      }
     },
     {
       "id": "devstral-medium-latest",
@@ -17751,6 +17807,9 @@
     {
       "id": "zai-glm-5-4",
       "provider": "mistral",
+      "compat": {
+        "thinkingRequired": true
+      },
       "contextWindow": 1048576,
       "input": [
         "text",
@@ -17768,7 +17827,12 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "high": "high",
+        "low": "low",
+        "max": "max"
+      }
     },
     {
       "id": "kimi-k2.7-code",
@@ -41152,9 +41216,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.002,
+      "input": 0.09999999999999999,
+      "output": 0.39999999999999997,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -41218,7 +41282,7 @@
     },
     "openrouter/~moonshotai/kimi-pro-latest": {
       "cacheRead": 0.18,
-      "input": 0.21,
+      "input": 0.19899999999999998,
       "output": 8.1,
       "source": "openRouter"
     },
@@ -41901,9 +41965,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.19999999999999998,
-      "input": 0.8130299999999999,
-      "output": 1.5534000000000001,
+      "cacheRead": 0.21,
+      "input": 0.76402,
+      "output": 1.5028000000000001,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -41919,9 +41983,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0013000000000000002,
+      "input": 0.026000000000000002,
+      "output": 0.26,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -42549,9 +42613,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -42699,7 +42763,7 @@
     },
     "openrouter/moonshotai/kimi-k3.1-pro": {
       "cacheRead": 0.18,
-      "input": 0.21,
+      "input": 0.19899999999999998,
       "output": 8.1,
       "source": "openRouter"
     },
@@ -42759,9 +42823,9 @@
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
-      "cacheRead": 0.005,
-      "input": 0.02,
-      "output": 0.09,
+      "cacheRead": 0.006,
+      "input": 0.03,
+      "output": 0.15,
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-super-vl": {
@@ -44649,9 +44713,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.074,
-      "input": 0.082,
-      "output": 0.12100000000000001,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -44868,9 +44932,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-27b": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.44999999999999996,
-      "output": 3,
+      "cacheRead": 0.0175,
+      "input": 0.035,
+      "output": 1.5,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-27b:batch": {
@@ -47109,7 +47173,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "7b9dc6184f53ad3369ec02c767aeebe1bbc4dec1",
+  "sourceCommit": "36df56b33b649604a06ab34e9e4d32b7e9b47bd2",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -53238,9 +53302,9 @@
       "source": "modelsDev"
     },
     "huggingface/Amazon-FMR/Ergo": {
-      "cacheRead": 0.02504,
+      "cacheRead": 0.03,
       "input": 0.8,
-      "output": 2.4,
+      "output": 2.5,
       "source": "modelsDev"
     },
     "huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
@@ -53305,8 +53369,8 @@
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
       "cacheRead": 0.2,
-      "input": 0.888188,
-      "output": 1.5069,
+      "input": 0.82317,
+      "output": 1.5534,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -53354,9 +53418,9 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.03375,
-      "input": 0.0675,
-      "output": 0.2025,
+      "cacheRead": 0.03588,
+      "input": 0.06164,
+      "output": 0.2668,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
@@ -53506,9 +53570,9 @@
       "source": "modelsDev"
     },
     "huggingface/moonshotai/Kimi-K3": {
-      "cacheRead": 0.3,
-      "input": 0.45,
-      "output": 3.5,
+      "cacheRead": 0.15,
+      "input": 1.5,
+      "output": 7.5,
       "source": "modelsDev"
     },
     "huggingface/moonshotai/Kimi-K3.1-Pro": {
@@ -53587,8 +53651,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-14B": {
-      "input": 0.12,
-      "output": 0.24,
+      "input": 0.18,
+      "output": 0.36,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-235B-A22B-Instruct-2507": {
@@ -53789,8 +53853,8 @@
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.0028,
-      "input": 0.14,
+      "cacheRead": 0.04,
+      "input": 0.25,
       "output": 0.28,
       "source": "modelsDev"
     },
@@ -56708,9 +56772,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.002,
+      "input": 0.09999999999999999,
+      "output": 0.39999999999999997,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -56774,7 +56838,7 @@
     },
     "openrouter/~moonshotai/kimi-pro-latest": {
       "cacheRead": 0.18,
-      "input": 0.21,
+      "input": 0.19899999999999998,
       "output": 8.1,
       "source": "openRouter"
     },
@@ -57457,9 +57521,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.19999999999999998,
-      "input": 0.8130299999999999,
-      "output": 1.5534000000000001,
+      "cacheRead": 0.21,
+      "input": 0.76402,
+      "output": 1.5028000000000001,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -57475,9 +57539,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0013000000000000002,
+      "input": 0.026000000000000002,
+      "output": 0.26,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -58105,9 +58169,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -58255,7 +58319,7 @@
     },
     "openrouter/moonshotai/kimi-k3.1-pro": {
       "cacheRead": 0.18,
-      "input": 0.21,
+      "input": 0.19899999999999998,
       "output": 8.1,
       "source": "openRouter"
     },
@@ -58315,9 +58379,9 @@
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
-      "cacheRead": 0.005,
-      "input": 0.02,
-      "output": 0.09,
+      "cacheRead": 0.006,
+      "input": 0.03,
+      "output": 0.15,
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3.5-super-vl": {
@@ -60205,9 +60269,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.074,
-      "input": 0.082,
-      "output": 0.12100000000000001,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -60424,9 +60488,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-27b": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.44999999999999996,
-      "output": 3,
+      "cacheRead": 0.0175,
+      "input": 0.035,
+      "output": 1.5,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-27b:batch": {
