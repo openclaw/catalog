@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797366683028,
+  "generatedAt": 1797381806960,
   "models": [
     {
       "id": "abliterated-model",
@@ -23241,6 +23241,23 @@
       "reasoning": true
     },
     {
+      "id": "requesty-free",
+      "provider": "requesty",
+      "compat": {
+        "supportsReasoningEffort": true
+      },
+      "contextWindow": 1048576,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 65536,
+      "name": "Requesty Free",
+      "pricing": {
+        "status": "unknown"
+      },
+      "reasoning": true
+    },
+    {
       "id": "step-1o-turbo-vision",
       "provider": "stepfun",
       "contextWindow": 32768,
@@ -40359,9 +40376,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
-      "cacheRead": 0.3,
-      "input": 0.55,
-      "output": 2,
+      "cacheRead": 0.022,
+      "input": 0.66,
+      "output": 1.9800000000000002,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-v4-flash-latest": {
@@ -41034,8 +41051,8 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-chat": {
-      "input": 0.32,
-      "output": 0.8899999999999999,
+      "input": 0.2574,
+      "output": 1.0287,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-chat-v3-0324": {
@@ -41096,15 +41113,15 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.21,
-      "input": 0.71501,
-      "output": 1.5157,
+      "cacheRead": 0.22,
+      "input": 0.61192,
+      "output": 1.5028000000000001,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
-      "cacheRead": 0.3,
-      "input": 0.55,
-      "output": 2,
+      "cacheRead": 0.022,
+      "input": 0.66,
+      "output": 1.9800000000000002,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
@@ -41598,6 +41615,11 @@
       "output": 0.15,
       "source": "openRouter"
     },
+    "openrouter/juice/juice-1": {
+      "input": 4,
+      "output": 22,
+      "source": "openRouter"
+    },
     "openrouter/kt/midm-k-3.0-pro": {
       "cacheRead": 0.04,
       "input": 0.19999999999999998,
@@ -41656,7 +41678,6 @@
     },
     "openrouter/meta/muse-ember": {
       "cacheRead": 0.004,
-      "cacheWrite": 0.125,
       "input": 0.09999999999999999,
       "output": 0.5,
       "source": "openRouter"
@@ -43833,7 +43854,7 @@
     },
     "openrouter/qwen/qwen3.5-35b-a3b": {
       "cacheRead": 0.049999999999999996,
-      "input": 0.14,
+      "input": 0.15,
       "output": 1,
       "source": "openRouter"
     },
@@ -43919,9 +43940,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.111,
-      "output": 0.8350000000000001,
+      "cacheRead": 0.105,
+      "input": 0.117,
+      "output": 0.878,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -44085,6 +44106,12 @@
       "cacheWrite": 0.19999999999999998,
       "input": 0.15,
       "output": 0.47,
+      "source": "openRouter"
+    },
+    "openrouter/qwen/qwen3.8-flash-next": {
+      "cacheRead": 0.03,
+      "input": 0.15,
+      "output": 0.5,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-max-0902": {
@@ -44325,8 +44352,8 @@
     },
     "openrouter/thinkingmachines/inkling-2-small": {
       "cacheRead": 0.03,
-      "input": 0.3,
-      "output": 1,
+      "input": 0.15,
+      "output": 0.5,
       "source": "openRouter"
     },
     "openrouter/thinkingmachines/inkling-small": {
@@ -44348,9 +44375,9 @@
       "source": "openRouter"
     },
     "openrouter/upstage/solar-mini-4-5": {
-      "cacheRead": 0.001,
-      "input": 0.01,
-      "output": 0.04,
+      "cacheRead": 0.003,
+      "input": 0.03,
+      "output": 0.12,
       "source": "openRouter"
     },
     "openrouter/upstage/solar-pro-4-contributor": {
@@ -46319,7 +46346,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "f4f13d3a2429906d948848de234cc27e7231d1e0",
+  "sourceCommit": "f20b278c28397afa7ab3c7bf128038f56536bdcf",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -55656,6 +55683,12 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
+    "opencode-go/deepseek-v4.1-flash-fast": {
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2,
+      "source": "modelsDev"
+    },
     "opencode-go/gemini-4-argon": {
       "cacheRead": 0.2,
       "input": 4,
@@ -56040,9 +56073,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
-      "cacheRead": 0.3,
-      "input": 0.55,
-      "output": 2,
+      "cacheRead": 0.022,
+      "input": 0.66,
+      "output": 1.9800000000000002,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-v4-flash-latest": {
@@ -56715,8 +56748,8 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-chat": {
-      "input": 0.32,
-      "output": 0.8899999999999999,
+      "input": 0.2574,
+      "output": 1.0287,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-chat-v3-0324": {
@@ -56777,15 +56810,15 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.21,
-      "input": 0.71501,
-      "output": 1.5157,
+      "cacheRead": 0.22,
+      "input": 0.61192,
+      "output": 1.5028000000000001,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
-      "cacheRead": 0.3,
-      "input": 0.55,
-      "output": 2,
+      "cacheRead": 0.022,
+      "input": 0.66,
+      "output": 1.9800000000000002,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
@@ -57279,6 +57312,11 @@
       "output": 0.15,
       "source": "openRouter"
     },
+    "openrouter/juice/juice-1": {
+      "input": 4,
+      "output": 22,
+      "source": "openRouter"
+    },
     "openrouter/kt/midm-k-3.0-pro": {
       "cacheRead": 0.04,
       "input": 0.19999999999999998,
@@ -57337,7 +57375,6 @@
     },
     "openrouter/meta/muse-ember": {
       "cacheRead": 0.004,
-      "cacheWrite": 0.125,
       "input": 0.09999999999999999,
       "output": 0.5,
       "source": "openRouter"
@@ -59514,7 +59551,7 @@
     },
     "openrouter/qwen/qwen3.5-35b-a3b": {
       "cacheRead": 0.049999999999999996,
-      "input": 0.14,
+      "input": 0.15,
       "output": 1,
       "source": "openRouter"
     },
@@ -59600,9 +59637,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.111,
-      "output": 0.8350000000000001,
+      "cacheRead": 0.105,
+      "input": 0.117,
+      "output": 0.878,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -59766,6 +59803,12 @@
       "cacheWrite": 0.19999999999999998,
       "input": 0.15,
       "output": 0.47,
+      "source": "openRouter"
+    },
+    "openrouter/qwen/qwen3.8-flash-next": {
+      "cacheRead": 0.03,
+      "input": 0.15,
+      "output": 0.5,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-max-0902": {
@@ -60006,8 +60049,8 @@
     },
     "openrouter/thinkingmachines/inkling-2-small": {
       "cacheRead": 0.03,
-      "input": 0.3,
-      "output": 1,
+      "input": 0.15,
+      "output": 0.5,
       "source": "openRouter"
     },
     "openrouter/thinkingmachines/inkling-small": {
@@ -60029,9 +60072,9 @@
       "source": "openRouter"
     },
     "openrouter/upstage/solar-mini-4-5": {
-      "cacheRead": 0.001,
-      "input": 0.01,
-      "output": 0.04,
+      "cacheRead": 0.003,
+      "input": 0.03,
+      "output": 0.12,
       "source": "openRouter"
     },
     "openrouter/upstage/solar-pro-4-contributor": {
