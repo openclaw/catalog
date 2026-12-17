@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797524827731,
+  "generatedAt": 1797539192199,
   "models": [
     {
       "id": "abliterated-model",
@@ -4081,30 +4081,6 @@
         "unit": "million_tokens"
       },
       "reasoning": true
-    },
-    {
-      "id": "thinkingmachines/Inkling-Small",
-      "provider": "deepinfra",
-      "contextWindow": 524288,
-      "input": [
-        "text",
-        "image"
-      ],
-      "maxTokens": 524288,
-      "name": "Inkling Small",
-      "pricing": {
-        "cacheRead": 0.099999999,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.45,
-        "output": 1.2,
-        "source": "deepinfra",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "deepinfra no longer lists this model in its public model inventory."
     },
     {
       "id": "XiaomiMiMo/MiMo-V2.6-Flash",
@@ -8472,6 +8448,20 @@
       "reasoning": true
     },
     {
+      "id": "~recursive/flint-latest:free",
+      "provider": "kilocode",
+      "contextWindow": 262144,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 235929,
+      "name": "Recursive: Flint Latest (free)",
+      "pricing": {
+        "status": "unknown"
+      },
+      "reasoning": true
+    },
+    {
       "id": "~x-ai/grok-latest",
       "provider": "kilocode",
       "contextWindow": 500000,
@@ -8502,7 +8492,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 131072,
+      "maxTokens": 943718,
       "name": "Z.ai: GLM Flash Latest",
       "pricing": {
         "cacheRead": 0.03,
@@ -8689,11 +8679,11 @@
       "maxTokens": 131072,
       "name": "Ergo 1.0",
       "pricing": {
-        "cacheRead": 0.028475,
-        "cacheWrite": 0,
+        "cacheRead": 0.03,
+        "cacheWrite": 1.25,
         "currency": "USD",
-        "input": 0.85,
-        "output": 2.65,
+        "input": 1,
+        "output": 3,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -8710,11 +8700,11 @@
       "maxTokens": 131072,
       "name": "Amazon Ergo (TEE)",
       "pricing": {
-        "cacheRead": 0.028475,
+        "cacheRead": 0.021356,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.85,
-        "output": 2.65,
+        "input": 0.6375,
+        "output": 1.9875,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -9815,8 +9805,8 @@
         "cacheRead": 0.2,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.888188,
-        "output": 1.5082,
+        "input": 0.84347,
+        "output": 1.5381,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -11513,11 +11503,11 @@
       "maxTokens": 524288,
       "name": "MiniMax: MiniMax M3.1 Flash",
       "pricing": {
-        "cacheRead": 0.0075,
+        "cacheRead": 0.015,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.09,
-        "output": 0.45,
+        "input": 0.15,
+        "output": 0.6,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -11721,6 +11711,50 @@
         "unit": "million_tokens"
       },
       "reasoning": false
+    },
+    {
+      "id": "mistralai/mistral-5-flash",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 262144,
+      "name": "Mistral: Mistral 5 Flash",
+      "pricing": {
+        "cacheRead": 0.025,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.21,
+        "output": 0.6,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 262144,
+      "name": "Mistral: Mistral 5 Nano",
+      "pricing": {
+        "cacheRead": 0.0125,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.105,
+        "output": 0.3,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
     },
     {
       "id": "mistralai/mistral-large-2512",
@@ -15037,11 +15071,11 @@
       "maxTokens": 65536,
       "name": "Qwen3.6 35B-A3B",
       "pricing": {
-        "cacheRead": 0.025,
+        "cacheRead": 0.045,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.05,
-        "output": 0.7,
+        "output": 0.375,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -15186,7 +15220,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 131072,
+      "maxTokens": 65536,
       "name": "Qwen3.8 27B",
       "pricing": {
         "cacheRead": 0.0175,
@@ -17791,6 +17825,142 @@
       "reasoning": false
     },
     {
+      "id": "mistral-5-0-flash",
+      "provider": "mistral",
+      "compat": {
+        "defaultThinkingLevel": "high",
+        "supportsTemperature": false,
+        "thinkingLevels": [
+          "low",
+          "high",
+          "max"
+        ],
+        "thinkingRequired": true
+      },
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 16384,
+      "name": "Mistral 5.0 Flash",
+      "pricing": {
+        "status": "unknown"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "high": "high",
+        "low": "low",
+        "max": "max",
+        "medium": "high",
+        "minimal": "low",
+        "off": "low",
+        "xhigh": "max"
+      }
+    },
+    {
+      "id": "mistral-5-0-nano",
+      "provider": "mistral",
+      "compat": {
+        "defaultThinkingLevel": "high",
+        "supportsTemperature": false,
+        "thinkingLevels": [
+          "low",
+          "high",
+          "max"
+        ],
+        "thinkingRequired": true
+      },
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 16384,
+      "name": "Mistral 5.0 Nano",
+      "pricing": {
+        "status": "unknown"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "high": "high",
+        "low": "low",
+        "max": "max",
+        "medium": "high",
+        "minimal": "low",
+        "off": "low",
+        "xhigh": "max"
+      }
+    },
+    {
+      "id": "mistral-5-flash",
+      "provider": "mistral",
+      "compat": {
+        "defaultThinkingLevel": "high",
+        "supportsTemperature": false,
+        "thinkingLevels": [
+          "low",
+          "high",
+          "max"
+        ],
+        "thinkingRequired": true
+      },
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 16384,
+      "name": "Mistral 5 Flash",
+      "pricing": {
+        "status": "unknown"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "high": "high",
+        "low": "low",
+        "max": "max",
+        "medium": "high",
+        "minimal": "low",
+        "off": "low",
+        "xhigh": "max"
+      }
+    },
+    {
+      "id": "mistral-5-nano",
+      "provider": "mistral",
+      "compat": {
+        "defaultThinkingLevel": "high",
+        "supportsTemperature": false,
+        "thinkingLevels": [
+          "low",
+          "high",
+          "max"
+        ],
+        "thinkingRequired": true
+      },
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 16384,
+      "name": "Mistral 5 Nano",
+      "pricing": {
+        "status": "unknown"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "high": "high",
+        "low": "low",
+        "max": "max",
+        "medium": "high",
+        "minimal": "low",
+        "off": "low",
+        "xhigh": "max"
+      }
+    },
+    {
       "id": "mistral-large-4",
       "provider": "mistral",
       "compat": {
@@ -18177,7 +18347,7 @@
       "maxTokens": 16384,
       "name": "Z.ai GLM 5.4",
       "pricing": {
-        "cacheRead": 0.14,
+        "cacheRead": 0.18,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 1.4,
@@ -32081,7 +32251,7 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": false
+      "reasoning": true
     },
     {
       "id": "google/gemini-3.8-live-extended-thinking",
@@ -32102,7 +32272,7 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": false
+      "reasoning": true
     },
     {
       "id": "google/gemini-4-argon",
@@ -33006,6 +33176,52 @@
         "unit": "million_tokens"
       },
       "reasoning": false
+    },
+    {
+      "id": "mistral/mistral-5-flash",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 262144,
+      "name": "Mistral 5 Flash",
+      "pricing": {
+        "cacheRead": 0.025,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.21,
+        "output": 0.6,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "mistral/mistral-5-nano",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 262144,
+      "name": "Mistral 5 Nano",
+      "pricing": {
+        "cacheRead": 0.0125,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.105,
+        "output": 0.3,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
     },
     {
       "id": "mistral/mistral-large-3",
@@ -35404,7 +35620,7 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": false
+      "reasoning": true
     },
     {
       "id": "openai/gpt-realtime-2.1",
@@ -39762,6 +39978,12 @@
       "output": 4.05,
       "source": "deepinfra"
     },
+    "deepinfra/thinkingmachines/Inkling-Small": {
+      "cacheRead": 0.099999999,
+      "input": 0.45,
+      "output": 1.2,
+      "source": "deepinfra"
+    },
     "deepinfra/XiaomiMiMo/MiMo-V2.5": {
       "cacheRead": 0.0026599999999999996,
       "input": 0.13299999999999998,
@@ -42024,9 +42246,9 @@
       ]
     },
     "openrouter/~z-ai/glm-flash-latest": {
-      "cacheRead": 0.041,
-      "input": 0.041999999999999996,
-      "output": 0.184,
+      "cacheRead": 0.02,
+      "input": 0.074,
+      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/~z-ai/glm-flash-latest:tee": {
@@ -42558,7 +42780,7 @@
     },
     "openrouter/deepseek/deepseek-v4-pro": {
       "cacheRead": 0.19999999999999998,
-      "input": 0.84514,
+      "input": 0.8434699999999999,
       "output": 1.5381,
       "source": "openRouter"
     },
@@ -42575,9 +42797,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.0025,
-      "input": 0.045,
-      "output": 0.25,
+      "cacheRead": 0.002,
+      "input": 0.09999999999999999,
+      "output": 0.39999999999999997,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -42983,9 +43205,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.045,
-      "input": 0.09,
-      "output": 0.27,
+      "cacheRead": 0.03825,
+      "input": 0.0765,
+      "output": 0.2295,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it:tee": {
@@ -45397,9 +45619,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.105,
-      "input": 0.117,
-      "output": 0.878,
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -45541,9 +45763,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-27b": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.44999999999999996,
-      "output": 3,
+      "cacheRead": 0.018,
+      "input": 0.04,
+      "output": 1.35,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-27b:batch": {
@@ -46192,9 +46414,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash": {
-      "cacheRead": 0.041,
-      "input": 0.041999999999999996,
-      "output": 0.184,
+      "cacheRead": 0.02,
+      "input": 0.074,
+      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
@@ -47818,7 +48040,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "92f6313c5faa84c6952fbbf72a2d863d8e251151",
+  "sourceCommit": "96f7967a154320053b8b48fd389676d35ec051cf",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -54096,9 +54318,9 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V3-0324": {
-      "cacheRead": 0.02,
-      "input": 1,
-      "output": 2.625,
+      "cacheRead": 0.0134,
+      "input": 0.67,
+      "output": 1.75875,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V3.1": {
@@ -54134,8 +54356,8 @@
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
       "cacheRead": 0.2,
-      "input": 0.888188,
-      "output": 1.5082,
+      "input": 0.84347,
+      "output": 1.5381,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -54515,9 +54737,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125,
+      "cacheRead": 0.069,
+      "input": 0.076,
+      "output": 0.112,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-27B": {
@@ -54555,9 +54777,9 @@
       "source": "modelsDev"
     },
     "huggingface/RadixArk/DaisyRose-27B": {
-      "cacheRead": 0.0375,
-      "input": 0.15,
-      "output": 1.875,
+      "cacheRead": 0.05,
+      "input": 0.2,
+      "output": 2.5,
       "source": "modelsDev"
     },
     "huggingface/reflection/Beam-1.0-501B-A23B": {
@@ -54625,8 +54847,8 @@
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.06,
-      "input": 0.35,
+      "cacheRead": 0.0028,
+      "input": 0.14,
       "output": 0.28,
       "source": "modelsDev"
     },
@@ -54665,9 +54887,8 @@
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.3": {
-      "cacheRead": 0.05,
-      "input": 0.25,
-      "output": 0.9,
+      "input": 0.0698,
+      "output": 1.32,
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.3-Flash": {
@@ -55071,7 +55292,7 @@
       "source": "modelsDev"
     },
     "mistral/zai-glm-5-4": {
-      "cacheRead": 0.14,
+      "cacheRead": 0.18,
       "input": 1.4,
       "output": 4.4,
       "passthroughOnly": true,
@@ -57799,9 +58020,9 @@
       ]
     },
     "openrouter/~z-ai/glm-flash-latest": {
-      "cacheRead": 0.041,
-      "input": 0.041999999999999996,
-      "output": 0.184,
+      "cacheRead": 0.02,
+      "input": 0.074,
+      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/~z-ai/glm-flash-latest:tee": {
@@ -58333,7 +58554,7 @@
     },
     "openrouter/deepseek/deepseek-v4-pro": {
       "cacheRead": 0.19999999999999998,
-      "input": 0.84514,
+      "input": 0.8434699999999999,
       "output": 1.5381,
       "source": "openRouter"
     },
@@ -58350,9 +58571,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.0025,
-      "input": 0.045,
-      "output": 0.25,
+      "cacheRead": 0.002,
+      "input": 0.09999999999999999,
+      "output": 0.39999999999999997,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -58758,9 +58979,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.045,
-      "input": 0.09,
-      "output": 0.27,
+      "cacheRead": 0.03825,
+      "input": 0.0765,
+      "output": 0.2295,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it:tee": {
@@ -61172,9 +61393,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.105,
-      "input": 0.117,
-      "output": 0.878,
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -61316,9 +61537,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-27b": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.44999999999999996,
-      "output": 3,
+      "cacheRead": 0.018,
+      "input": 0.04,
+      "output": 1.35,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.8-27b:batch": {
@@ -61967,9 +62188,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash": {
-      "cacheRead": 0.041,
-      "input": 0.041999999999999996,
-      "output": 0.184,
+      "cacheRead": 0.02,
+      "input": 0.074,
+      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
