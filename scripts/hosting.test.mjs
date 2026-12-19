@@ -6,12 +6,18 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
+import { freshnessBytes } from "./freshness.mjs";
 import { generationProblems } from "./generations.mjs";
 
 const build = fileURLToPath(new URL("build.mjs", import.meta.url));
 const smoke = fileURLToPath(new URL("smoke.mjs", import.meta.url));
 const headersFile = new URL("../static/_headers", import.meta.url);
-const catalog = Buffer.from('{"providers":[]}\n');
+const catalog = Buffer.from(JSON.stringify({
+  schemaVersion: 1,
+  generatedAt: 1753499999999,
+  sourceCommit: "fixture-v1",
+  providers: { example: { models: [{ id: "model" }, { id: "legacy-only" }] } },
+}) + "\n");
 const catalogV2 = Buffer.from(JSON.stringify({
   schemaVersion: 2,
   generatedAt: 1753500000000,
@@ -27,11 +33,17 @@ const catalogV3 = Buffer.from(JSON.stringify({
     inference: { chat: false, decision: { protocol: "example-decisions", input: ["text"] } },
   }],
 }) + "\n");
+const expectedFreshness = freshnessBytes(
+  JSON.parse(catalog.toString("utf8")),
+  JSON.parse(catalogV2.toString("utf8")),
+  JSON.parse(catalogV3.toString("utf8")),
+);
 const expectedCatalogs = new Map([
   ["/models/v1/catalog.json", catalog],
   ["/models/catalog.json", catalog],
   ["/models/v2/catalog.json", catalogV2],
   ["/models/v3/catalog.json", catalogV3],
+  ["/models/freshness.json", expectedFreshness],
 ]);
 const catalogPaths = [...expectedCatalogs.keys()];
 
@@ -108,15 +120,38 @@ test("staging preserves bytes and excludes old output and repository files", asy
   await writeFile(join(cwd, "README.md"), "not a public asset");
   const result = await run(build, [], cwd);
   assert.equal(result.code, 0, result.output);
-  assert.deepEqual((await readdir(join(cwd, "dist"), { recursive: true })).sort(), [
-    "_headers", "models", "models/catalog.json", "models/v1", "models/v1/catalog.json",
+  assert.deepEqual((await readdir(join(cwd, "dist"), { recursive: true })).map((entry) => entry.split(/[/\\]/).join("/")).sort(), [
+    "_headers", "models", "models/catalog.json", "models/freshness.json", "models/v1", "models/v1/catalog.json",
     "models/v2", "models/v2/catalog.json",
     "models/v3", "models/v3/catalog.json",
   ]);
   for (const [path, expected] of expectedCatalogs) {
     assert.deepEqual(await readFile(join(cwd, "dist", path)), expected);
   }
-  const refreshed = Buffer.from('{"providers":[{"id":"example"}]}\n');
+  // v2 and v3 stay put, so a build that ignored v1 would keep the same freshness bytes.
+  const v1Only = Buffer.from(JSON.stringify({
+    schemaVersion: 1,
+    generatedAt: 1753500000002,
+    sourceCommit: "fixture",
+    providers: { example: { models: [{ id: "model" }] } },
+  }) + "\n");
+  await writeFile(join(cwd, "models/v1/catalog.json"), v1Only);
+  assert.equal((await run(build, [], cwd)).code, 0);
+  assert.deepEqual(await readFile(join(cwd, "dist/models/v2/catalog.json")), catalogV2);
+  assert.deepEqual(await readFile(join(cwd, "dist/models/v3/catalog.json")), catalogV3);
+  const v1OnlyFreshness = freshnessBytes(
+    JSON.parse(v1Only.toString("utf8")),
+    JSON.parse(catalogV2.toString("utf8")),
+    JSON.parse(catalogV3.toString("utf8")),
+  );
+  assert.notDeepEqual(await readFile(join(cwd, "dist/models/freshness.json")), expectedFreshness);
+  assert.deepEqual(await readFile(join(cwd, "dist/models/freshness.json")), v1OnlyFreshness);
+  const refreshed = Buffer.from(JSON.stringify({
+    schemaVersion: 1,
+    generatedAt: 1753500000001,
+    sourceCommit: "fixture-next",
+    providers: { example: { models: [{ id: "next" }] } },
+  }) + "\n");
   const refreshedV2 = Buffer.from(JSON.stringify({
     ...JSON.parse(catalogV2), generatedAt: 1753500000001,
   }) + "\n");
@@ -127,8 +162,17 @@ test("staging preserves bytes and excludes old output and repository files", asy
   await writeFile(join(cwd, "models/v2/catalog.json"), refreshedV2);
   await writeFile(join(cwd, "models/v3/catalog.json"), refreshedV3);
   assert.equal((await run(build, [], cwd)).code, 0);
+  const refreshedFreshness = freshnessBytes(
+    JSON.parse(refreshed.toString("utf8")),
+    JSON.parse(refreshedV2.toString("utf8")),
+    JSON.parse(refreshedV3.toString("utf8")),
+  );
   const refreshedCatalogs = new Map(catalogPaths.map((path) => [
-    path, path.includes("/v3/") ? refreshedV3 : path.includes("/v2/") ? refreshedV2 : refreshed,
+    path,
+    path.endsWith("/freshness.json") ? refreshedFreshness
+      : path.includes("/v3/") ? refreshedV3
+      : path.includes("/v2/") ? refreshedV2
+      : refreshed,
   ]));
   for (const path of catalogPaths) {
     assert.deepEqual(await readFile(join(cwd, "dist", path)), refreshedCatalogs.get(path));
