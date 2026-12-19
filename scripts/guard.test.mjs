@@ -8,6 +8,7 @@ import test from "node:test";
 
 const releasedReaders = fileURLToPath(new URL("released-readers.mjs", import.meta.url));
 const rollback = fileURLToPath(new URL("rollback.mjs", import.meta.url));
+const HOSTING_FIXTURE_FILES = ["hosting.test.mjs", "generations.mjs"];
 
 function run(script, args, cwd, env = {}) {
   return new Promise((resolve, reject) => {
@@ -279,7 +280,7 @@ test("rollback restores a v1 the publisher kept from an older run, never mixed v
     await writeFile(join(cwd, "models", version, "catalog.json"), await readFile(join(cwd, "models", version, "catalog.next.json")));
   }
   await mkdir(join(cwd, "scripts"));
-  for (const file of ["hosting.test.mjs", "generations.mjs"]) {
+  for (const file of HOSTING_FIXTURE_FILES) {
     await writeFile(join(cwd, "scripts", file), await readFile(new URL(file, import.meta.url)));
   }
   const hosting = await new Promise((resolve) => {
@@ -301,4 +302,11 @@ test("rollback restores a v1 the publisher kept from an older run, never mixed v
   const mixed = await run(rollback, ["--from", "HEAD"], cwd);
   assert.notEqual(mixed.code, 0);
   assert.match(mixed.output, /mixes v2\/v3 source snapshots/);
+});
+
+test("the hosting fixture copies every local import", async () => {
+  const source = await readFile(new URL("./hosting.test.mjs", import.meta.url), "utf8");
+  const specs = [...source.matchAll(/from "(\.\/[^"]+)"/g)].map((match) => match[1].slice(2));
+  assert.deepEqual(specs, ["generations.mjs"]);
+  for (const spec of specs) assert.ok(HOSTING_FIXTURE_FILES.includes(spec), spec);
 });
