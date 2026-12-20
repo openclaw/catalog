@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797727265642,
+  "generatedAt": 1797740825703,
   "models": [
     {
       "id": "abliterated-model",
@@ -3031,6 +3031,28 @@
       "reasoning": false
     },
     {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "provider": "deepinfra",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 1048576,
+      "name": "Muse Glimmer 1.5",
+      "pricing": {
+        "cacheRead": 0.039999999,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.3,
+        "output": 1.2,
+        "source": "deepinfra",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "meta-models/Muse-Glimmer-30B",
       "provider": "deepinfra",
       "contextWindow": 131072,
@@ -5205,6 +5227,28 @@
         "currency": "USD",
         "input": 0.075,
         "output": 0.25,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+      "provider": "fireworks",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 131072,
+      "name": "GLM 5.3 Flash Ultra-fast",
+      "pricing": {
+        "cacheRead": 0.03,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.15,
+        "output": 0.5,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -9637,7 +9681,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 384000,
+      "maxTokens": 393216,
       "name": "DeepSeek V4.1 Flash 1017",
       "pricing": {
         "cacheRead": 0.007,
@@ -10362,14 +10406,14 @@
         "text",
         "image"
       ],
-      "maxTokens": 16384,
+      "maxTokens": 131072,
       "name": "Gemma 3 27B IT",
       "pricing": {
-        "cacheRead": 0,
+        "cacheRead": 0.04,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.08,
-        "output": 0.16,
+        "output": 0.45,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -11815,10 +11859,10 @@
         "text",
         "image"
       ],
-      "maxTokens": 262144,
+      "maxTokens": 131072,
       "name": "Kimi K2.5",
       "pricing": {
-        "cacheRead": 0.15,
+        "cacheRead": 0,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.6,
@@ -14718,14 +14762,14 @@
         "text",
         "image"
       ],
-      "maxTokens": 131072,
+      "maxTokens": 65536,
       "name": "Qwen3.5 35B-A3B",
       "pricing": {
-        "cacheRead": 0.0325,
+        "cacheRead": 0.05,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.065,
-        "output": 0.75,
+        "input": 0.15,
+        "output": 1,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -38708,12 +38752,6 @@
       "output": 0.05,
       "source": "deepinfra"
     },
-    "deepinfra/meta-models/Muse-Glimmer-1.5-30B": {
-      "cacheRead": 0.039999999,
-      "input": 0.3,
-      "output": 1.2,
-      "source": "deepinfra"
-    },
     "deepinfra/microsoft/Phi-3-medium-4k-instruct": {
       "input": 0.13999999999999999,
       "output": 0.13999999999999999,
@@ -39686,9 +39724,9 @@
       "source": "modelsDev"
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125,
+      "cacheRead": 0.054,
+      "input": 0.06,
+      "output": 0.088,
       "source": "modelsDev"
     },
     "kilocode/rekaai/reka-flash-3": {
@@ -42651,9 +42689,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -44777,9 +44815,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.054,
-      "input": 0.06,
-      "output": 0.088,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -44853,9 +44891,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.108,
-      "input": 0.12,
-      "output": 0.8999999999999999,
+      "cacheRead": 0.105,
+      "input": 0.117,
+      "output": 0.878,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -47245,7 +47283,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "e5c877878f0b2c5a156a5b957722c03579566346",
+  "sourceCommit": "9e2a581830d15047511cc9884d8dfe9992ce3c80",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -50967,6 +51005,12 @@
       "output": 0.25,
       "source": "modelsDev"
     },
+    "fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast": {
+      "cacheRead": 0.03,
+      "input": 0.15,
+      "output": 0.5,
+      "source": "modelsDev"
+    },
     "fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-us": {
       "cacheRead": 0.045,
       "input": 0.225,
@@ -51437,6 +51481,13 @@
       "cacheRead": 0.015,
       "input": 0.075,
       "output": 0.25,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "fireworks/accounts/fireworks/routers/glm-5p3-flash-ultrafast": {
+      "cacheRead": 0.03,
+      "input": 0.15,
+      "output": 0.5,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
@@ -53591,15 +53642,15 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
-      "cacheRead": 0.0025,
-      "input": 0.045,
-      "output": 0.27,
+      "cacheRead": 0.0021,
+      "input": 0.051,
+      "output": 0.25,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-      "cacheRead": 0.0006,
-      "input": 0.019,
-      "output": 0.095,
+      "cacheRead": 0.001,
+      "input": 0.035,
+      "output": 0.22,
       "source": "modelsDev"
     },
     "huggingface/dphn/Dolphin-Mistral-24B-Venice-Edition": {
@@ -53623,8 +53674,9 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-3-4b-it": {
-      "input": 0.05,
-      "output": 0.1,
+      "cacheRead": 0.02,
+      "input": 0.04,
+      "output": 0.05,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
@@ -53716,6 +53768,12 @@
       "output": 0.18,
       "source": "modelsDev"
     },
+    "huggingface/meta-models/Muse-Glimmer-1.5-30B": {
+      "cacheRead": 0.04,
+      "input": 0.3,
+      "output": 1.2,
+      "source": "modelsDev"
+    },
     "huggingface/meta-models/Muse-Glimmer-30B": {
       "cacheRead": 0.04,
       "input": 0.3,
@@ -53799,9 +53857,9 @@
       "source": "modelsDev"
     },
     "huggingface/moonshotai/Kimi-K3.1-Pro": {
-      "cacheRead": 0.08,
-      "input": 0.93,
-      "output": 4.99,
+      "cacheRead": 0.1,
+      "input": 1,
+      "output": 5,
       "source": "modelsDev"
     },
     "huggingface/NousResearch/Hermes-4-405B": {
@@ -53966,9 +54024,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.047,
-      "input": 0.052,
-      "output": 0.076,
+      "cacheRead": 0.054,
+      "input": 0.06,
+      "output": 0.088,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-27B": {
@@ -58459,9 +58517,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -60585,9 +60643,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.054,
-      "input": 0.06,
-      "output": 0.088,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -60661,9 +60719,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.108,
-      "input": 0.12,
-      "output": 0.8999999999999999,
+      "cacheRead": 0.105,
+      "input": 0.117,
+      "output": 0.878,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
