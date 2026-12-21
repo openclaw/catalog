@@ -279,7 +279,7 @@ test("rollback restores a v1 the publisher kept from an older run, never mixed v
     await writeFile(join(cwd, "models", version, "catalog.json"), await readFile(join(cwd, "models", version, "catalog.next.json")));
   }
   await mkdir(join(cwd, "scripts"));
-  for (const file of ["hosting.test.mjs", "generations.mjs"]) {
+  for (const file of ["hosting.test.mjs", "generations.mjs", "freshness.mjs"]) {
     await writeFile(join(cwd, "scripts", file), await readFile(new URL(file, import.meta.url)));
   }
   const hosting = await new Promise((resolve) => {

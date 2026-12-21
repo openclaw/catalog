@@ -52,6 +52,16 @@ client limit, the publisher leaves it unwritten (`--skip-oversized-v1`): the
 published v1 stays live and v2/v3 still publish, so v1 can lag one or more
 generations behind v2/v3.
 
+`/models/freshness.json` is not a catalog feed. The deploy build derives it
+from the three catalog files, so a client that rejects an unknown catalog
+field never parses it. It records each feed's row count, `generatedAt`, and
+`sourceCommit`, whether v1 came from the same source commit as v2, and the
+provider and id rows that are only on v1 or only on v2. Decision rows that
+exist only on v3 are left out of that comparison. Trust those id lists for the
+catalog bodies you just fetched: `feeds.v1`, `feeds.v2`, and `feeds.v3` have
+to match those responses' `sourceCommit` and `generatedAt`. An edge can still
+be serving the previous file for one URL while another URL has the new one.
+
 v1 and v2 are frozen. Released clients reject a v1/v2 file with any field or
 value they do not know, and then stop refreshing. The workflow runs the hosting
 tests and build on a new catalog commit before pushing it, so a catalog that
@@ -99,7 +109,8 @@ Cloudflare Workers Static Assets serves the catalog directly from the CDN. There
 is no Worker script, R2 bucket, or request-time catalog assembly. Unlike the docs
 site, this feed does not need HTML routing, Markdown negotiation, or search.
 
-`node scripts/build.mjs` stages the v1 catalog, its alias, the v2/v3 catalogs, and
+`node scripts/build.mjs` stages the v1 catalog, its alias, the v2/v3 catalogs,
+`models/freshness.json` (derived from those three files, not committed), and
 `static/_headers` in `dist/`. Repository files and the upstream OpenClaw checkout
 never become assets.
 The response is UTF-8 JSON with public CORS, an exposed native `ETag`, and
@@ -134,7 +145,7 @@ wrangler dev --env preview --ip 127.0.0.1 --port 8787
 node scripts/smoke.mjs http://127.0.0.1:8787
 ```
 
-The smoke check verifies all four URLs for version-specific byte equality,
+The smoke check verifies all four catalog URLs and `/models/freshness.json` for byte equality,
 content type, cache/CORS headers, GET, HEAD, and conditional `304`, plus `404` for
 missing and repository-only files. It also runs against the public hostname after
 each deployment. Edges pick up a deployment gradually, so the check retries
