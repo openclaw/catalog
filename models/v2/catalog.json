@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797856353133,
+  "generatedAt": 1797870444043,
   "models": [
     {
       "id": "abliterated-model",
@@ -8384,6 +8384,27 @@
       "reasoning": true
     },
     {
+      "id": "~z-ai/glm-latest:tee",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 943718,
+      "name": "Z.ai: GLM Latest (TEE)",
+      "pricing": {
+        "cacheRead": 0.45,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1.8,
+        "output": 5.75,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "aion-labs/aion-2.0",
       "provider": "kilocode",
       "contextWindow": 131072,
@@ -8799,81 +8820,6 @@
         "unit": "million_tokens"
       },
       "reasoning": true
-    },
-    {
-      "id": "anthropic/claude-mythos-5",
-      "provider": "kilocode",
-      "contextWindow": 1000000,
-      "input": [
-        "text",
-        "image",
-        "document"
-      ],
-      "maxTokens": 128000,
-      "name": "Anthropic: Claude Mythos 5",
-      "pricing": {
-        "cacheRead": 1,
-        "cacheWrite": 12.5,
-        "currency": "USD",
-        "input": 10,
-        "output": 50,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "kilocode no longer lists this model in its public model inventory."
-    },
-    {
-      "id": "anthropic/claude-mythos-5.1",
-      "provider": "kilocode",
-      "contextWindow": 1000000,
-      "input": [
-        "text",
-        "image",
-        "document"
-      ],
-      "maxTokens": 128000,
-      "name": "Anthropic: Claude Mythos 5.1",
-      "pricing": {
-        "cacheRead": 0.25,
-        "cacheWrite": 12.5,
-        "currency": "USD",
-        "input": 10,
-        "output": 50,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "kilocode no longer lists this model in its public model inventory."
-    },
-    {
-      "id": "anthropic/claude-mythos-5.2",
-      "provider": "kilocode",
-      "contextWindow": 1000000,
-      "input": [
-        "text",
-        "image",
-        "document"
-      ],
-      "maxTokens": 128000,
-      "name": "Anthropic: Claude Mythos 5.2",
-      "pricing": {
-        "cacheRead": 0.2,
-        "cacheWrite": 10,
-        "currency": "USD",
-        "input": 8,
-        "output": 40,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "kilocode no longer lists this model in its public model inventory."
     },
     {
       "id": "anthropic/claude-opus-4.1",
@@ -9778,7 +9724,7 @@
         "image"
       ],
       "maxTokens": 384000,
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (new)",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "pricing": {
         "cacheRead": 0.005,
         "cacheWrite": 0,
@@ -9922,7 +9868,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "kilocode no longer lists this model in its public model inventory."
     },
     {
       "id": "google/gemini-3-flash",
@@ -11418,53 +11366,6 @@
         "unit": "million_tokens"
       },
       "reasoning": true
-    },
-    {
-      "id": "mistralai/codestral",
-      "provider": "kilocode",
-      "contextWindow": 128000,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 4000,
-      "name": "Mistral: Mistral Codestral",
-      "pricing": {
-        "cacheRead": 0.03,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.3,
-        "output": 0.9,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": false,
-      "status": "deprecated",
-      "statusReason": "kilocode no longer lists this model in its public model inventory."
-    },
-    {
-      "id": "mistralai/codestral-2508",
-      "provider": "kilocode",
-      "contextWindow": 256000,
-      "input": [
-        "text",
-        "document"
-      ],
-      "maxTokens": 204800,
-      "name": "Codestral 25.08",
-      "pricing": {
-        "cacheRead": 0.03,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.3,
-        "output": 0.9,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": false,
-      "status": "deprecated",
-      "statusReason": "kilocode no longer lists this model in its public model inventory."
     },
     {
       "id": "mistralai/ministral-14b",
@@ -16741,6 +16642,27 @@
         "currency": "USD",
         "input": 1.68,
         "output": 5.28,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "z-ai/glm-5.3:tee",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 131072,
+      "name": "Z.ai: GLM 5.3 (TEE)",
+      "pricing": {
+        "cacheRead": 0.45,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1.8,
+        "output": 5.75,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -39748,6 +39670,11 @@
       "output": 0.15,
       "source": "modelsDev"
     },
+    "kilocode/juice/juice-1": {
+      "input": 4,
+      "output": 22,
+      "source": "modelsDev"
+    },
     "kilocode/meta-llama/llama-3.2-3b-instruct": {
       "input": 0.05,
       "output": 0.33,
@@ -39838,9 +39765,9 @@
       "source": "modelsDev"
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125,
+      "cacheRead": 0.067,
+      "input": 0.075,
+      "output": 0.11,
       "source": "modelsDev"
     },
     "kilocode/rekaai/reka-flash-3": {
@@ -41475,6 +41402,12 @@
       "output": 8.991000000000001,
       "source": "openRouter"
     },
+    "openrouter/~moonshotai/kimi-pro-latest:tee": {
+      "cacheRead": 0.39999999999999997,
+      "input": 4,
+      "output": 20,
+      "source": "openRouter"
+    },
     "openrouter/~openai/gpt-astra-latest": {
       "cacheRead": 0.39999999999999997,
       "cacheWrite": 10,
@@ -42210,7 +42143,7 @@
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
       "input": 0.045,
-      "output": 0.191,
+      "output": 0.196,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -42828,9 +42761,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -42971,9 +42904,9 @@
       "source": "openRouter"
     },
     "openrouter/moonshotai/kimi-k2.7-code": {
-      "cacheRead": 0.15,
-      "input": 0.63,
-      "output": 3.5,
+      "cacheRead": 0.2099,
+      "input": 0.8892,
+      "output": 4.300000000000001,
       "source": "openRouter"
     },
     "openrouter/moonshotai/kimi-k3": {
@@ -43004,6 +42937,12 @@
       "cacheRead": 0.09999999999999999,
       "input": 0.372,
       "output": 5.582999999999999,
+      "source": "openRouter"
+    },
+    "openrouter/moonshotai/kimi-k3.1-pro:tee": {
+      "cacheRead": 0.39999999999999997,
+      "input": 4,
+      "output": 20,
       "source": "openRouter"
     },
     "openrouter/morph/morph-v3-fast": {
@@ -44956,9 +44895,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.067,
-      "input": 0.075,
-      "output": 0.11,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -45032,9 +44971,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.108,
-      "input": 0.12,
-      "output": 0.8999999999999999,
+      "cacheRead": 0.105,
+      "input": 0.117,
+      "output": 0.878,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -47438,7 +47377,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "66a63b28250ec3de9704a7f7ceea0496bde26259",
+  "sourceCommit": "be8ae9a4a18ca41cc50f07bd366e12e768896150",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -53829,14 +53768,15 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-3-4b-it": {
-      "input": 0.05,
-      "output": 0.1,
+      "cacheRead": 0.02,
+      "input": 0.04,
+      "output": 0.05,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.028125,
-      "input": 0.05625,
-      "output": 0.16875,
+      "cacheRead": 0.0375,
+      "input": 0.075,
+      "output": 0.225,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
@@ -53981,9 +53921,9 @@
       "source": "modelsDev"
     },
     "huggingface/moonshotai/Kimi-K2.6": {
-      "cacheRead": 0.15,
-      "input": 0.7125,
-      "output": 3.41,
+      "cacheRead": 0.114,
+      "input": 0.57,
+      "output": 2.4,
       "source": "modelsDev"
     },
     "huggingface/moonshotai/Kimi-K2.7-Code": {
@@ -53993,9 +53933,9 @@
       "source": "modelsDev"
     },
     "huggingface/moonshotai/Kimi-K3": {
-      "cacheRead": 0.15,
-      "input": 1.5,
-      "output": 7.5,
+      "cacheRead": 0.1443,
+      "input": 0.30636,
+      "output": 10.656,
       "source": "modelsDev"
     },
     "huggingface/moonshotai/Kimi-K3.1-Pro": {
@@ -57331,6 +57271,12 @@
       "output": 8.991000000000001,
       "source": "openRouter"
     },
+    "openrouter/~moonshotai/kimi-pro-latest:tee": {
+      "cacheRead": 0.39999999999999997,
+      "input": 4,
+      "output": 20,
+      "source": "openRouter"
+    },
     "openrouter/~openai/gpt-astra-latest": {
       "cacheRead": 0.39999999999999997,
       "cacheWrite": 10,
@@ -58066,7 +58012,7 @@
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
       "input": 0.045,
-      "output": 0.191,
+      "output": 0.196,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -58684,9 +58630,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -58827,9 +58773,9 @@
       "source": "openRouter"
     },
     "openrouter/moonshotai/kimi-k2.7-code": {
-      "cacheRead": 0.15,
-      "input": 0.63,
-      "output": 3.5,
+      "cacheRead": 0.2099,
+      "input": 0.8892,
+      "output": 4.300000000000001,
       "source": "openRouter"
     },
     "openrouter/moonshotai/kimi-k3": {
@@ -58860,6 +58806,12 @@
       "cacheRead": 0.09999999999999999,
       "input": 0.372,
       "output": 5.582999999999999,
+      "source": "openRouter"
+    },
+    "openrouter/moonshotai/kimi-k3.1-pro:tee": {
+      "cacheRead": 0.39999999999999997,
+      "input": 4,
+      "output": 20,
       "source": "openRouter"
     },
     "openrouter/morph/morph-v3-fast": {
@@ -60812,9 +60764,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.067,
-      "input": 0.075,
-      "output": 0.11,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -60888,9 +60840,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.108,
-      "input": 0.12,
-      "output": 0.8999999999999999,
+      "cacheRead": 0.105,
+      "input": 0.117,
+      "output": 0.878,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -65134,11 +65086,6 @@
     "requesty/nvidia-nemotron-3-super-120b-a12b": {
       "input": 0.1,
       "output": 0.5,
-      "source": "modelsDev"
-    },
-    "requesty/nvidia-nemotron-3-ultra": {
-      "input": 0.5,
-      "output": 2.5,
       "source": "modelsDev"
     },
     "requesty/qwen3.5-27b": {
