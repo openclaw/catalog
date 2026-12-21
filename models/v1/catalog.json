@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797870444043,
+  "generatedAt": 1797884825007,
   "minVersion": "2026.7.0",
   "pricing": {
     "alibaba/deepseek-v4-flash-0731": {
@@ -5261,6 +5261,12 @@
       "input": 4,
       "output": 20
     },
+    "cloudflare-ai-gateway/anthropic/claude-opus-5-6": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
     "cloudflare-ai-gateway/anthropic/claude-sonnet-4-6": {
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
@@ -5274,6 +5280,12 @@
       "output": 10
     },
     "cloudflare-ai-gateway/anthropic/claude-sonnet-5-5": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "cloudflare-ai-gateway/anthropic/claude-sonnet-5-6": {
       "cacheRead": 0.1,
       "cacheWrite": 2.5,
       "input": 2,
@@ -7370,6 +7382,12 @@
       "input": 4,
       "output": 20
     },
+    "cloudflare-ai-gateway/google-vertex/claude-opus-5-6@default": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
     "cloudflare-ai-gateway/google-vertex/claude-opus-5@default": {
       "cacheRead": 0.5,
       "cacheWrite": 6.25,
@@ -7383,6 +7401,12 @@
       "output": 15
     },
     "cloudflare-ai-gateway/google-vertex/claude-sonnet-5-5@default": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "cloudflare-ai-gateway/google-vertex/claude-sonnet-5-6@default": {
       "cacheRead": 0.1,
       "cacheWrite": 2.5,
       "input": 2,
@@ -8048,8 +8072,8 @@
     },
     "cloudflare-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Pro": {
       "cacheRead": 0.2,
-      "input": 0.888188,
-      "output": 1.5082
+      "input": 0.82655,
+      "output": 1.544
     },
     "cloudflare-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "cacheRead": 0.3,
@@ -8093,9 +8117,9 @@
       "output": 0.05
     },
     "cloudflare-ai-gateway/huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.225
+      "cacheRead": 0.045,
+      "input": 0.08,
+      "output": 0.22
     },
     "cloudflare-ai-gateway/huggingface/google/gemma-4-31B-it": {
       "cacheRead": 0.09,
@@ -8224,9 +8248,9 @@
       "output": 3
     },
     "cloudflare-ai-gateway/huggingface/moonshotai/Kimi-K3": {
-      "cacheRead": 0.1443,
-      "input": 0.30636,
-      "output": 10.656
+      "cacheRead": 0.15,
+      "input": 1.5,
+      "output": 7.5
     },
     "cloudflare-ai-gateway/huggingface/moonshotai/Kimi-K3.1-Pro": {
       "cacheRead": 0.1,
@@ -8370,9 +8394,9 @@
       "output": 3
     },
     "cloudflare-ai-gateway/huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cacheRead": 0.066,
+      "input": 0.073,
+      "output": 0.108
     },
     "cloudflare-ai-gateway/huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -8456,9 +8480,9 @@
       "output": 1
     },
     "cloudflare-ai-gateway/huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.0028,
-      "input": 0.14,
-      "output": 0.28
+      "cacheRead": 0.05,
+      "input": 0.25,
+      "output": 0.8
     },
     "cloudflare-ai-gateway/huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
       "cacheRead": 0.00324,
@@ -11465,6 +11489,12 @@
       "input": 2,
       "output": 10
     },
+    "cloudflare-ai-gateway/openrouter/anthropic/claude-opus-5.6": {
+      "cacheRead": 0.19999999999999998,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
     "cloudflare-ai-gateway/openrouter/anthropic/claude-sonnet-4.5": {
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
@@ -11506,6 +11536,12 @@
       "cacheWrite": 1.25,
       "input": 1,
       "output": 5
+    },
+    "cloudflare-ai-gateway/openrouter/anthropic/claude-sonnet-5.6": {
+      "cacheRead": 0.09999999999999999,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
     },
     "cloudflare-ai-gateway/openrouter/baidu/ernie-5.5-flash-preview": {
       "cacheRead": 0.028,
@@ -11577,8 +11613,8 @@
       "output": 0.19999999999999998
     },
     "cloudflare-ai-gateway/openrouter/cognitivecomputations/dolphin-mistral-24b-venice-edition": {
-      "input": 0.19999999999999998,
-      "output": 0.8999999999999999
+      "input": 0.09999999999999999,
+      "output": 0.44999999999999996
     },
     "cloudflare-ai-gateway/openrouter/cohere/command-a": {
       "input": 2.5,
@@ -11654,8 +11690,8 @@
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4-pro": {
       "cacheRead": 0.19999999999999998,
-      "input": 0.888188,
-      "output": 1.5082
+      "input": 0.78599,
+      "output": 1.5652000000000001
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4-pro-0813": {
       "cacheRead": 0.022,
@@ -12032,9 +12068,9 @@
       "output": 0.09999999999999999
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.22499999999999998
+      "cacheRead": 0.031875,
+      "input": 0.06375,
+      "output": 0.19125
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-4-26b-a4b-it:tee": {
       "cacheRead": 0.00864,
@@ -12336,9 +12372,9 @@
       "output": 3.41
     },
     "cloudflare-ai-gateway/openrouter/moonshotai/kimi-k2.7-code": {
-      "cacheRead": 0.2099,
-      "input": 0.8892,
-      "output": 4.300000000000001
+      "cacheRead": 0.15,
+      "input": 0.63,
+      "output": 3.5
     },
     "cloudflare-ai-gateway/openrouter/moonshotai/kimi-k3": {
       "cacheRead": 0.182,
@@ -14184,9 +14220,9 @@
       "output": 3
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.08499999999999999,
-      "output": 0.125
+      "cacheRead": 0.06599999999999999,
+      "input": 0.07300000000000001,
+      "output": 0.108
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.5-flash-02-23": {
       "input": 0.065,
@@ -14564,6 +14600,11 @@
       "cacheRead": 0.09999999999999999,
       "input": 1,
       "output": 2.7
+    },
+    "cloudflare-ai-gateway/openrouter/subquadratic/subq-savant-1.5": {
+      "cacheRead": 0.005,
+      "input": 0.049999999999999996,
+      "output": 0.25
     },
     "cloudflare-ai-gateway/openrouter/tencent/hy-mt2-1.8b": {
       "input": 0.044,
@@ -21440,6 +21481,12 @@
       "input": 4,
       "output": 20
     },
+    "google-vertex/claude-opus-5-6@default": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
     "google-vertex/claude-opus-5@default": {
       "cacheRead": 0.5,
       "cacheWrite": 6.25,
@@ -21453,6 +21500,12 @@
       "output": 15
     },
     "google-vertex/claude-sonnet-5-5@default": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "google-vertex/claude-sonnet-5-6@default": {
       "cacheRead": 0.1,
       "cacheWrite": 2.5,
       "input": 2,
@@ -21931,8 +21984,8 @@
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
       "cacheRead": 0.2,
-      "input": 0.888188,
-      "output": 1.5082
+      "input": 0.82655,
+      "output": 1.544
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "cacheRead": 0.3,
@@ -21976,9 +22029,9 @@
       "output": 0.05
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.225
+      "cacheRead": 0.045,
+      "input": 0.08,
+      "output": 0.22
     },
     "huggingface/google/gemma-4-31B-it": {
       "cacheRead": 0.09,
@@ -22107,9 +22160,9 @@
       "output": 3
     },
     "huggingface/moonshotai/Kimi-K3": {
-      "cacheRead": 0.1443,
-      "input": 0.30636,
-      "output": 10.656
+      "cacheRead": 0.15,
+      "input": 1.5,
+      "output": 7.5
     },
     "huggingface/moonshotai/Kimi-K3.1-Pro": {
       "cacheRead": 0.1,
@@ -22248,9 +22301,9 @@
       "output": 3
     },
     "huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cacheRead": 0.066,
+      "input": 0.073,
+      "output": 0.108
     },
     "huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -22334,9 +22387,9 @@
       "output": 1
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.0028,
-      "input": 0.14,
-      "output": 0.28
+      "cacheRead": 0.05,
+      "input": 0.25,
+      "output": 0.8
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
       "cacheRead": 0.00324,
@@ -25039,6 +25092,12 @@
       "input": 4,
       "output": 20
     },
+    "kilocode/anthropic/claude-opus-5-6": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
     "kilocode/anthropic/claude-sonnet-4-6": {
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
@@ -25046,6 +25105,12 @@
       "output": 15
     },
     "kilocode/anthropic/claude-sonnet-5-5": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "kilocode/anthropic/claude-sonnet-5-6": {
       "cacheRead": 0.1,
       "cacheWrite": 2.5,
       "input": 2,
@@ -27124,6 +27189,12 @@
       "input": 4,
       "output": 20
     },
+    "kilocode/google-vertex/claude-opus-5-6@default": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
     "kilocode/google-vertex/claude-opus-5@default": {
       "cacheRead": 0.5,
       "cacheWrite": 6.25,
@@ -27137,6 +27208,12 @@
       "output": 15
     },
     "kilocode/google-vertex/claude-sonnet-5-5@default": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "kilocode/google-vertex/claude-sonnet-5-6@default": {
       "cacheRead": 0.1,
       "cacheWrite": 2.5,
       "input": 2,
@@ -27725,8 +27802,8 @@
     },
     "kilocode/huggingface/deepseek-ai/DeepSeek-V4-Pro": {
       "cacheRead": 0.2,
-      "input": 0.888188,
-      "output": 1.5082
+      "input": 0.82655,
+      "output": 1.544
     },
     "kilocode/huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "cacheRead": 0.3,
@@ -27770,9 +27847,9 @@
       "output": 0.05
     },
     "kilocode/huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.225
+      "cacheRead": 0.045,
+      "input": 0.08,
+      "output": 0.22
     },
     "kilocode/huggingface/google/gemma-4-31B-it": {
       "cacheRead": 0.09,
@@ -27901,9 +27978,9 @@
       "output": 3
     },
     "kilocode/huggingface/moonshotai/Kimi-K3": {
-      "cacheRead": 0.1443,
-      "input": 0.30636,
-      "output": 10.656
+      "cacheRead": 0.15,
+      "input": 1.5,
+      "output": 7.5
     },
     "kilocode/huggingface/moonshotai/Kimi-K3.1-Pro": {
       "cacheRead": 0.1,
@@ -28047,9 +28124,9 @@
       "output": 3
     },
     "kilocode/huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cacheRead": 0.066,
+      "input": 0.073,
+      "output": 0.108
     },
     "kilocode/huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -28133,9 +28210,9 @@
       "output": 1
     },
     "kilocode/huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.0028,
-      "input": 0.14,
-      "output": 0.28
+      "cacheRead": 0.05,
+      "input": 0.25,
+      "output": 0.8
     },
     "kilocode/huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
       "cacheRead": 0.00324,
@@ -30683,6 +30760,12 @@
       "input": 2,
       "output": 10
     },
+    "kilocode/openrouter/anthropic/claude-opus-5.6": {
+      "cacheRead": 0.19999999999999998,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
     "kilocode/openrouter/anthropic/claude-sonnet-4.5": {
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
@@ -30724,6 +30807,12 @@
       "cacheWrite": 1.25,
       "input": 1,
       "output": 5
+    },
+    "kilocode/openrouter/anthropic/claude-sonnet-5.6": {
+      "cacheRead": 0.09999999999999999,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
     },
     "kilocode/openrouter/baidu/ernie-5.5-flash-preview": {
       "cacheRead": 0.028,
@@ -30795,8 +30884,8 @@
       "output": 0.19999999999999998
     },
     "kilocode/openrouter/cognitivecomputations/dolphin-mistral-24b-venice-edition": {
-      "input": 0.19999999999999998,
-      "output": 0.8999999999999999
+      "input": 0.09999999999999999,
+      "output": 0.44999999999999996
     },
     "kilocode/openrouter/cohere/command-a": {
       "input": 2.5,
@@ -30872,8 +30961,8 @@
     },
     "kilocode/openrouter/deepseek/deepseek-v4-pro": {
       "cacheRead": 0.19999999999999998,
-      "input": 0.888188,
-      "output": 1.5082
+      "input": 0.78599,
+      "output": 1.5652000000000001
     },
     "kilocode/openrouter/deepseek/deepseek-v4-pro-0813": {
       "cacheRead": 0.022,
@@ -31250,9 +31339,9 @@
       "output": 0.09999999999999999
     },
     "kilocode/openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.22499999999999998
+      "cacheRead": 0.031875,
+      "input": 0.06375,
+      "output": 0.19125
     },
     "kilocode/openrouter/google/gemma-4-26b-a4b-it:tee": {
       "cacheRead": 0.00864,
@@ -31554,9 +31643,9 @@
       "output": 3.41
     },
     "kilocode/openrouter/moonshotai/kimi-k2.7-code": {
-      "cacheRead": 0.2099,
-      "input": 0.8892,
-      "output": 4.300000000000001
+      "cacheRead": 0.15,
+      "input": 0.63,
+      "output": 3.5
     },
     "kilocode/openrouter/moonshotai/kimi-k3": {
       "cacheRead": 0.182,
@@ -33402,9 +33491,9 @@
       "output": 3
     },
     "kilocode/openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.08499999999999999,
-      "output": 0.125
+      "cacheRead": 0.06599999999999999,
+      "input": 0.07300000000000001,
+      "output": 0.108
     },
     "kilocode/openrouter/qwen/qwen3.5-flash-02-23": {
       "input": 0.065,
@@ -33782,6 +33871,11 @@
       "cacheRead": 0.09999999999999999,
       "input": 1,
       "output": 2.7
+    },
+    "kilocode/openrouter/subquadratic/subq-savant-1.5": {
+      "cacheRead": 0.005,
+      "input": 0.049999999999999996,
+      "output": 0.25
     },
     "kilocode/openrouter/tencent/hy-mt2-1.8b": {
       "input": 0.044,
@@ -34931,9 +35025,9 @@
       ]
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.067,
-      "input": 0.075,
-      "output": 0.11
+      "cacheRead": 0.073,
+      "input": 0.081,
+      "output": 0.119
     },
     "kilocode/qwen/qwen3.5-omni-flash": {
       "input": 0.4,
@@ -39831,6 +39925,12 @@
       "input": 4,
       "output": 20
     },
+    "opencode/claude-opus-5-6": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
     "opencode/claude-sonnet-4": {
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
@@ -39898,6 +39998,12 @@
       "output": 10
     },
     "opencode/claude-sonnet-5-5": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "opencode/claude-sonnet-5-6": {
       "cacheRead": 0.1,
       "cacheWrite": 2.5,
       "input": 2,
@@ -41433,6 +41539,12 @@
       "input": 2,
       "output": 10
     },
+    "openrouter/anthropic/claude-opus-5.6": {
+      "cacheRead": 0.19999999999999998,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
     "openrouter/anthropic/claude-sonnet-4.5": {
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
@@ -41474,6 +41586,12 @@
       "cacheWrite": 1.25,
       "input": 1,
       "output": 5
+    },
+    "openrouter/anthropic/claude-sonnet-5.6": {
+      "cacheRead": 0.09999999999999999,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
     },
     "openrouter/baidu/ernie-5.5-flash-preview": {
       "cacheRead": 0.028,
@@ -41545,8 +41663,8 @@
       "output": 0.19999999999999998
     },
     "openrouter/cognitivecomputations/dolphin-mistral-24b-venice-edition": {
-      "input": 0.19999999999999998,
-      "output": 0.8999999999999999
+      "input": 0.09999999999999999,
+      "output": 0.44999999999999996
     },
     "openrouter/cohere/command-a": {
       "input": 2.5,
@@ -41622,8 +41740,8 @@
     },
     "openrouter/deepseek/deepseek-v4-pro": {
       "cacheRead": 0.19999999999999998,
-      "input": 0.888188,
-      "output": 1.5082
+      "input": 0.78599,
+      "output": 1.5652000000000001
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
       "cacheRead": 0.022,
@@ -42000,9 +42118,9 @@
       "output": 0.09999999999999999
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.22499999999999998
+      "cacheRead": 0.031875,
+      "input": 0.06375,
+      "output": 0.19125
     },
     "openrouter/google/gemma-4-26b-a4b-it:tee": {
       "cacheRead": 0.00864,
@@ -42304,9 +42422,9 @@
       "output": 3.41
     },
     "openrouter/moonshotai/kimi-k2.7-code": {
-      "cacheRead": 0.2099,
-      "input": 0.8892,
-      "output": 4.300000000000001
+      "cacheRead": 0.15,
+      "input": 0.63,
+      "output": 3.5
     },
     "openrouter/moonshotai/kimi-k3": {
       "cacheRead": 0.182,
@@ -44152,9 +44270,9 @@
       "output": 3
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.08499999999999999,
-      "output": 0.125
+      "cacheRead": 0.06599999999999999,
+      "input": 0.07300000000000001,
+      "output": 0.108
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
       "input": 0.065,
@@ -44532,6 +44650,11 @@
       "cacheRead": 0.09999999999999999,
       "input": 1,
       "output": 2.7
+    },
+    "openrouter/subquadratic/subq-savant-1.5": {
+      "cacheRead": 0.005,
+      "input": 0.049999999999999996,
+      "output": 0.25
     },
     "openrouter/tencent/hy-mt2-1.8b": {
       "input": 0.044,
@@ -48256,13 +48379,13 @@
       "output": 1.2
     },
     "venice/e2ee-deepseek-v4-1-flash-1017-abliterated": {
-      "cacheRead": 0.0075,
-      "input": 0.375,
-      "output": 1.5
+      "cacheRead": 0.00375,
+      "input": 0.1875,
+      "output": 0.75
     },
     "venice/e2ee-gemma-4-26b-a4b-uncensored-p": {
-      "input": 0.19,
-      "output": 0.88
+      "input": 0.095,
+      "output": 0.44
     },
     "venice/e2ee-glm-5-3-flash": {
       "cacheRead": 0.038,
@@ -50837,6 +50960,12 @@
       "input": 4,
       "output": 20
     },
+    "vercel-ai-gateway/anthropic/claude-opus-5-6": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
     "vercel-ai-gateway/anthropic/claude-sonnet-4-6": {
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
@@ -50844,6 +50973,12 @@
       "output": 15
     },
     "vercel-ai-gateway/anthropic/claude-sonnet-5-5": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "vercel-ai-gateway/anthropic/claude-sonnet-5-6": {
       "cacheRead": 0.1,
       "cacheWrite": 2.5,
       "input": 2,
@@ -52930,6 +53065,12 @@
       "input": 4,
       "output": 20
     },
+    "vercel-ai-gateway/google-vertex/claude-opus-5-6@default": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
     "vercel-ai-gateway/google-vertex/claude-opus-5@default": {
       "cacheRead": 0.5,
       "cacheWrite": 6.25,
@@ -52943,6 +53084,12 @@
       "output": 15
     },
     "vercel-ai-gateway/google-vertex/claude-sonnet-5-5@default": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "vercel-ai-gateway/google-vertex/claude-sonnet-5-6@default": {
       "cacheRead": 0.1,
       "cacheWrite": 2.5,
       "input": 2,
@@ -53543,8 +53690,8 @@
     },
     "vercel-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Pro": {
       "cacheRead": 0.2,
-      "input": 0.888188,
-      "output": 1.5082
+      "input": 0.82655,
+      "output": 1.544
     },
     "vercel-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "cacheRead": 0.3,
@@ -53588,9 +53735,9 @@
       "output": 0.05
     },
     "vercel-ai-gateway/huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.225
+      "cacheRead": 0.045,
+      "input": 0.08,
+      "output": 0.22
     },
     "vercel-ai-gateway/huggingface/google/gemma-4-31B-it": {
       "cacheRead": 0.09,
@@ -53719,9 +53866,9 @@
       "output": 3
     },
     "vercel-ai-gateway/huggingface/moonshotai/Kimi-K3": {
-      "cacheRead": 0.1443,
-      "input": 0.30636,
-      "output": 10.656
+      "cacheRead": 0.15,
+      "input": 1.5,
+      "output": 7.5
     },
     "vercel-ai-gateway/huggingface/moonshotai/Kimi-K3.1-Pro": {
       "cacheRead": 0.1,
@@ -53865,9 +54012,9 @@
       "output": 3
     },
     "vercel-ai-gateway/huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cacheRead": 0.066,
+      "input": 0.073,
+      "output": 0.108
     },
     "vercel-ai-gateway/huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -53951,9 +54098,9 @@
       "output": 1
     },
     "vercel-ai-gateway/huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.0028,
-      "input": 0.14,
-      "output": 0.28
+      "cacheRead": 0.05,
+      "input": 0.25,
+      "output": 0.8
     },
     "vercel-ai-gateway/huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
       "cacheRead": 0.00324,
@@ -56493,6 +56640,12 @@
       "input": 2,
       "output": 10
     },
+    "vercel-ai-gateway/openrouter/anthropic/claude-opus-5.6": {
+      "cacheRead": 0.19999999999999998,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
     "vercel-ai-gateway/openrouter/anthropic/claude-sonnet-4.5": {
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
@@ -56534,6 +56687,12 @@
       "cacheWrite": 1.25,
       "input": 1,
       "output": 5
+    },
+    "vercel-ai-gateway/openrouter/anthropic/claude-sonnet-5.6": {
+      "cacheRead": 0.09999999999999999,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
     },
     "vercel-ai-gateway/openrouter/baidu/ernie-5.5-flash-preview": {
       "cacheRead": 0.028,
@@ -56605,8 +56764,8 @@
       "output": 0.19999999999999998
     },
     "vercel-ai-gateway/openrouter/cognitivecomputations/dolphin-mistral-24b-venice-edition": {
-      "input": 0.19999999999999998,
-      "output": 0.8999999999999999
+      "input": 0.09999999999999999,
+      "output": 0.44999999999999996
     },
     "vercel-ai-gateway/openrouter/cohere/command-a": {
       "input": 2.5,
@@ -56682,8 +56841,8 @@
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4-pro": {
       "cacheRead": 0.19999999999999998,
-      "input": 0.888188,
-      "output": 1.5082
+      "input": 0.78599,
+      "output": 1.5652000000000001
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4-pro-0813": {
       "cacheRead": 0.022,
@@ -57060,9 +57219,9 @@
       "output": 0.09999999999999999
     },
     "vercel-ai-gateway/openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.22499999999999998
+      "cacheRead": 0.031875,
+      "input": 0.06375,
+      "output": 0.19125
     },
     "vercel-ai-gateway/openrouter/google/gemma-4-26b-a4b-it:tee": {
       "cacheRead": 0.00864,
@@ -57364,9 +57523,9 @@
       "output": 3.41
     },
     "vercel-ai-gateway/openrouter/moonshotai/kimi-k2.7-code": {
-      "cacheRead": 0.2099,
-      "input": 0.8892,
-      "output": 4.300000000000001
+      "cacheRead": 0.15,
+      "input": 0.63,
+      "output": 3.5
     },
     "vercel-ai-gateway/openrouter/moonshotai/kimi-k3": {
       "cacheRead": 0.182,
@@ -59212,9 +59371,9 @@
       "output": 3
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.08499999999999999,
-      "output": 0.125
+      "cacheRead": 0.06599999999999999,
+      "input": 0.07300000000000001,
+      "output": 0.108
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.5-flash-02-23": {
       "input": 0.065,
@@ -59592,6 +59751,11 @@
       "cacheRead": 0.09999999999999999,
       "input": 1,
       "output": 2.7
+    },
+    "vercel-ai-gateway/openrouter/subquadratic/subq-savant-1.5": {
+      "cacheRead": 0.005,
+      "input": 0.049999999999999996,
+      "output": 0.25
     },
     "vercel-ai-gateway/openrouter/tencent/hy-mt2-1.8b": {
       "input": 0.044,
@@ -60040,6 +60204,11 @@
       "cacheRead": 0.24,
       "input": 1.2,
       "output": 4
+    },
+    "vercel-ai-gateway/perplexity/sonar": {
+      "cacheWrite": 0.0625,
+      "input": 0.25,
+      "output": 2.5
     },
     "vercel-ai-gateway/qwen-token-plan/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -65263,6 +65432,24 @@
         {
           "contextWindow": 1000000,
           "cost": {
+            "cacheRead": 0.2,
+            "cacheWrite": 5,
+            "input": 4,
+            "output": 20
+          },
+          "id": "claude-opus-5-6",
+          "input": [
+            "text",
+            "image",
+            "document"
+          ],
+          "maxTokens": 128000,
+          "name": "Claude Opus 5.6",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
             "cacheRead": 0.3,
             "cacheWrite": 3.75,
             "input": 3,
@@ -65366,6 +65553,24 @@
             "minimal": "low",
             "xhigh": "xhigh"
           }
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.1,
+            "cacheWrite": 2.5,
+            "input": 2,
+            "output": 10
+          },
+          "id": "claude-sonnet-5-6",
+          "input": [
+            "text",
+            "image",
+            "document"
+          ],
+          "maxTokens": 128000,
+          "name": "Claude Sonnet 5.6",
+          "reasoning": true
         }
       ]
     },
@@ -71331,6 +71536,23 @@
           "reasoning": true
         },
         {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.4,
+            "cacheWrite": 0,
+            "input": 4,
+            "output": 20
+          },
+          "id": "~moonshotai/kimi-pro-latest:tee",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 943718,
+          "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+          "reasoning": true
+        },
+        {
           "contextWindow": 1050000,
           "cost": {
             "cacheRead": 0.4,
@@ -72036,6 +72258,24 @@
           "reasoning": true
         },
         {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.1,
+            "cacheWrite": 2.5,
+            "input": 2,
+            "output": 10
+          },
+          "id": "anthropic/claude-sonnet-5.6",
+          "input": [
+            "text",
+            "image",
+            "document"
+          ],
+          "maxTokens": 128000,
+          "name": "Anthropic: Claude Sonnet 5.6",
+          "reasoning": true
+        },
+        {
           "contextWindow": 1024000,
           "cost": {
             "cacheRead": 0.028,
@@ -72563,6 +72803,23 @@
         {
           "contextWindow": 1048576,
           "cost": {
+            "cacheRead": 0.0075,
+            "cacheWrite": 0,
+            "input": 0.375,
+            "output": 1.5
+          },
+          "id": "deepseek/deepseek-v4.1-flash-1214-ultrafast",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 1048576,
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 Ultrafast",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
             "cacheRead": 0.077,
             "cacheWrite": 0,
             "input": 0.55,
@@ -72627,26 +72884,6 @@
           "maxTokens": 131072,
           "name": "Fireworks: Ember-1",
           "reasoning": true
-        },
-        {
-          "contextWindow": 1048576,
-          "cost": {
-            "cacheRead": 0.125,
-            "cacheWrite": 0.375,
-            "input": 1.25,
-            "output": 10
-          },
-          "id": "google/gemini-2.5-pro-preview",
-          "input": [
-            "document",
-            "image",
-            "text"
-          ],
-          "maxTokens": 65536,
-          "name": "Gemini 2.5 Pro Preview 06-05",
-          "reasoning": true,
-          "status": "deprecated",
-          "statusReason": "kilocode no longer lists this model in its public model inventory."
         },
         {
           "contextWindow": 1000000,
@@ -73789,7 +74026,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 1000000,
+          "contextWindow": 1048576,
           "cost": {
             "cacheRead": 0.05,
             "cacheWrite": 0,
@@ -73801,7 +74038,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 524288,
+          "maxTokens": 262144,
           "name": "MiniMax: MiniMax M4",
           "reasoning": true
         },
@@ -74265,6 +74502,23 @@
           ],
           "maxTokens": 1048576,
           "name": "MoonshotAI: Kimi K3.1 Pro Highspeed",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.4,
+            "cacheWrite": 0,
+            "input": 4,
+            "output": 20
+          },
+          "id": "moonshotai/kimi-k3.1-pro:tee",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 1048576,
+          "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
           "reasoning": true
         },
         {
@@ -76858,6 +77112,16 @@
           "reasoning": true
         },
         {
+          "contextWindow": 1048576,
+          "id": "reflection/beam-contributor",
+          "input": [
+            "text"
+          ],
+          "maxTokens": 131072,
+          "name": "Reflection: Beam 1.0 Contributor",
+          "reasoning": true
+        },
+        {
           "contextWindow": 16384,
           "cost": {
             "cacheRead": 0,
@@ -77067,6 +77331,24 @@
           ],
           "maxTokens": 4194304,
           "name": "SubQ Savant 1.4",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 4194304,
+          "cost": {
+            "cacheRead": 0.005,
+            "cacheWrite": 0,
+            "input": 0.05,
+            "output": 0.25
+          },
+          "id": "subquadratic/subq-savant-1.5",
+          "input": [
+            "text",
+            "image",
+            "document"
+          ],
+          "maxTokens": 32768,
+          "name": "Subquadratic: SubQ Savant 1.5",
           "reasoning": true
         },
         {
@@ -85846,10 +86128,10 @@
         {
           "contextWindow": 1000000,
           "cost": {
-            "cacheRead": 0.125,
+            "cacheRead": 0.0625,
             "cacheWrite": 0,
-            "input": 1.25,
-            "output": 2.5
+            "input": 0.625,
+            "output": 1.25
           },
           "id": "abliteration-abliterated-model-large-flash",
           "input": [
@@ -85863,10 +86145,10 @@
         {
           "contextWindow": 1000000,
           "cost": {
-            "cacheRead": 0.125,
+            "cacheRead": 0.0625,
             "cacheWrite": 0,
-            "input": 1.25,
-            "output": 2.5
+            "input": 0.625,
+            "output": 1.25
           },
           "id": "abliteration-abliterated-model-large-flash-v2",
           "input": [
@@ -85880,10 +86162,10 @@
         {
           "contextWindow": 1000000,
           "cost": {
-            "cacheRead": 0.3,
+            "cacheRead": 0.15,
             "cacheWrite": 0,
-            "input": 3,
-            "output": 5
+            "input": 1.5,
+            "output": 2.5
           },
           "id": "abliteration-abliterated-model-large-v2",
           "input": [
@@ -85896,10 +86178,10 @@
         {
           "contextWindow": 128000,
           "cost": {
-            "cacheRead": 0.9375,
+            "cacheRead": 0.46875,
             "cacheWrite": 0,
-            "input": 3.75,
-            "output": 7.5
+            "input": 1.875,
+            "output": 3.75
           },
           "id": "aion-labs-aion-3-0",
           "input": [
@@ -85912,10 +86194,10 @@
         {
           "contextWindow": 128000,
           "cost": {
-            "cacheRead": 0.225,
+            "cacheRead": 0.1125,
             "cacheWrite": 0,
-            "input": 0.875,
-            "output": 1.75
+            "input": 0.4375,
+            "output": 0.875
           },
           "id": "aion-labs-aion-3-0-mini",
           "input": [
@@ -85928,10 +86210,10 @@
         {
           "contextWindow": 262144,
           "cost": {
-            "cacheRead": 0.9375,
+            "cacheRead": 0.46875,
             "cacheWrite": 0,
-            "input": 3.75,
-            "output": 7.5
+            "input": 1.875,
+            "output": 3.75
           },
           "id": "aion-labs-aion-3-5",
           "input": [
@@ -85944,10 +86226,10 @@
         {
           "contextWindow": 262144,
           "cost": {
-            "cacheRead": 0.225,
+            "cacheRead": 0.1125,
             "cacheWrite": 0,
-            "input": 0.875,
-            "output": 1.75
+            "input": 0.4375,
+            "output": 0.875
           },
           "id": "aion-labs-aion-3-5-mini",
           "input": [
@@ -86175,6 +86457,23 @@
         {
           "contextWindow": 1000000,
           "cost": {
+            "cacheRead": 0.2,
+            "cacheWrite": 5,
+            "input": 4,
+            "output": 20
+          },
+          "id": "claude-opus-5-6",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 128000,
+          "name": "Claude Opus 5.6",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
             "cacheRead": 1,
             "cacheWrite": 12.5,
             "input": 10,
@@ -86244,6 +86543,23 @@
           "reasoning": true
         },
         {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.1,
+            "cacheWrite": 2.5,
+            "input": 2,
+            "output": 10
+          },
+          "id": "claude-sonnet-5-6",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 128000,
+          "name": "Claude Sonnet 5.6",
+          "reasoning": true
+        },
+        {
           "compat": {
             "supportsUsageInStreaming": false
           },
@@ -86282,10 +86598,10 @@
         {
           "contextWindow": 1000000,
           "cost": {
-            "cacheRead": 0.00825,
+            "cacheRead": 0.004125,
             "cacheWrite": 0,
-            "input": 0.33,
-            "output": 1.32
+            "input": 0.165,
+            "output": 0.66
           },
           "id": "deepseek-v4-1-flash-1017-uncensored",
           "input": [
@@ -86316,10 +86632,10 @@
         {
           "contextWindow": 1000000,
           "cost": {
-            "cacheRead": 0.00825,
+            "cacheRead": 0.004125,
             "cacheWrite": 0,
-            "input": 0.33,
-            "output": 1.32
+            "input": 0.165,
+            "output": 0.66
           },
           "id": "deepseek-v4-1-flash-uncensored",
           "input": [
@@ -86591,10 +86907,10 @@
         {
           "contextWindow": 1048576,
           "cost": {
-            "cacheRead": 0.033,
+            "cacheRead": 0.0165,
             "cacheWrite": 0,
-            "input": 0.165,
-            "output": 0.55
+            "input": 0.0825,
+            "output": 0.275
           },
           "id": "glm-5-3-flash-uncensored",
           "input": [
@@ -87215,10 +87531,10 @@
         {
           "contextWindow": 1000000,
           "cost": {
-            "cacheRead": 0.2,
+            "cacheRead": 0.1,
             "cacheWrite": 0,
-            "input": 2,
-            "output": 10
+            "input": 1,
+            "output": 5
           },
           "id": "obliteratus-kimi-k3-1-pro",
           "input": [
@@ -87232,10 +87548,10 @@
         {
           "contextWindow": 200000,
           "cost": {
-            "cacheRead": 0.035,
+            "cacheRead": 0.0175,
             "cacheWrite": 0,
-            "input": 0.07,
-            "output": 0.4
+            "input": 0.035,
+            "output": 0.2
           },
           "id": "olafangensan-glm-4.7-flash-heretic",
           "input": [
@@ -88136,26 +88452,26 @@
         {
           "contextWindow": 1000000,
           "cost": {
-            "cacheRead": 0.0625,
-            "cacheWrite": 0.78,
-            "input": 0.625,
-            "output": 3.75,
+            "cacheRead": 0.03125,
+            "cacheWrite": 0.39,
+            "input": 0.3125,
+            "output": 1.875,
             "tieredPricing": [
               {
-                "cacheRead": 0.0625,
-                "cacheWrite": 0.78,
-                "input": 0.625,
-                "output": 3.75,
+                "cacheRead": 0.03125,
+                "cacheWrite": 0.39,
+                "input": 0.3125,
+                "output": 1.875,
                 "range": [
                   0,
                   256001
                 ]
               },
               {
-                "cacheRead": 0.0625,
-                "cacheWrite": 0.78,
-                "input": 2.5,
-                "output": 7.5,
+                "cacheRead": 0.03125,
+                "cacheWrite": 0.39,
+                "input": 1.25,
+                "output": 3.75,
                 "range": [
                   256001
                 ]
@@ -88253,8 +88569,8 @@
           "cost": {
             "cacheRead": 0,
             "cacheWrite": 0,
-            "input": 0.45,
-            "output": 3.2
+            "input": 0.225,
+            "output": 1.6
           },
           "id": "qwen-3-8-27b",
           "input": [
@@ -88512,8 +88828,8 @@
           "cost": {
             "cacheRead": 0,
             "cacheWrite": 0,
-            "input": 0.2,
-            "output": 0.9
+            "input": 0.1,
+            "output": 0.45
           },
           "id": "venice-uncensored-1-2",
           "input": [
@@ -88529,8 +88845,8 @@
           "cost": {
             "cacheRead": 0,
             "cacheWrite": 0,
-            "input": 0.5,
-            "output": 2
+            "input": 0.25,
+            "output": 1
           },
           "id": "venice-uncensored-role-play",
           "input": [
@@ -89556,6 +89872,24 @@
         {
           "contextWindow": 1000000,
           "cost": {
+            "cacheRead": 0.2,
+            "cacheWrite": 5,
+            "input": 4,
+            "output": 20
+          },
+          "id": "anthropic/claude-opus-5.6",
+          "input": [
+            "text",
+            "image",
+            "document"
+          ],
+          "maxTokens": 128000,
+          "name": "Claude Opus 5.6",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
             "cacheRead": 0.3,
             "cacheWrite": 3.75,
             "input": 3,
@@ -89644,6 +89978,24 @@
           ],
           "maxTokens": 128000,
           "name": "Claude Sonnet 5.5",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.1,
+            "cacheWrite": 2.5,
+            "input": 2,
+            "output": 10
+          },
+          "id": "anthropic/claude-sonnet-5.6",
+          "input": [
+            "text",
+            "image",
+            "document"
+          ],
+          "maxTokens": 128000,
+          "name": "Claude Sonnet 5.6",
           "reasoning": true
         },
         {
@@ -89742,7 +90094,7 @@
           ],
           "maxTokens": 8000,
           "name": "DeepSeek V3.2",
-          "reasoning": false
+          "reasoning": true
         },
         {
           "contextWindow": 128000,
@@ -89944,6 +90296,23 @@
           ],
           "maxTokens": 262144,
           "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.0075,
+            "cacheWrite": 0,
+            "input": 0.375,
+            "output": 1.5
+          },
+          "id": "deepseek/deepseek-v4.1-flash-1214-ultrafast",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 1048576,
+          "name": "DeepSeek V4.1 Flash 1214 Ultrafast",
           "reasoning": true
         },
         {
@@ -91716,7 +92085,7 @@
             "document"
           ],
           "maxTokens": 128000,
-          "name": "GPT 5.2 ",
+          "name": "GPT-5.2 Pro",
           "reasoning": true
         },
         {
@@ -93030,23 +93399,6 @@
           "reasoning": true
         },
         {
-          "contextWindow": 127000,
-          "cost": {
-            "cacheRead": 0,
-            "cacheWrite": 0.0625,
-            "input": 0.25,
-            "output": 2.5
-          },
-          "id": "perplexity/sonar",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 8000,
-          "name": "Sonar",
-          "reasoning": true
-        },
-        {
           "contextWindow": 131072,
           "cost": {
             "cacheRead": 0.4,
@@ -93735,6 +94087,23 @@
           ],
           "maxTokens": 4194304,
           "name": "SubQ Savant 1.4",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 4194304,
+          "cost": {
+            "cacheRead": 0.005,
+            "cacheWrite": 0,
+            "input": 0.05,
+            "output": 0.25
+          },
+          "id": "subquadratic/subq-savant-1.5",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 4194304,
+          "name": "SubQ Savant 1.5",
           "reasoning": true
         },
         {
@@ -95597,7 +95966,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 64000,
+          "contextWindow": 65536,
           "cost": {
             "cacheRead": 0.11,
             "cacheWrite": 0,
@@ -95910,5 +96279,5 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "be8ae9a4a18ca41cc50f07bd366e12e768896150"
+  "sourceCommit": "409bc86c43e1c9e129fbed5635be65b38e5410f2"
 }
