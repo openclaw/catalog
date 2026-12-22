@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797884825007,
+  "generatedAt": 1797900073536,
   "models": [
     {
       "id": "abliterated-model",
@@ -643,13 +643,36 @@
     {
       "id": "claude-opus-5-6",
       "provider": "anthropic",
+      "compat": {
+        "codeMode": "preferred"
+      },
       "contextWindow": 1000000,
+      "contextWindowDefault": "1m",
+      "contextWindows": [
+        {
+          "contextWindow": 200000,
+          "id": "200k",
+          "label": "200K"
+        },
+        {
+          "contextWindow": 1000000,
+          "id": "1m",
+          "label": "1M"
+        }
+      ],
       "input": [
         "text",
         "image",
         "document"
       ],
       "maxTokens": 128000,
+      "mediaInput": {
+        "image": {
+          "maxSidePx": 2576,
+          "preferredSidePx": 2576,
+          "tokenMode": "provider"
+        }
+      },
       "name": "Claude Opus 5.6",
       "pricing": {
         "cacheRead": 0.2,
@@ -661,7 +684,12 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "max": "max",
+        "minimal": "low",
+        "xhigh": "xhigh"
+      }
     },
     {
       "id": "claude-sonnet-4-6",
@@ -788,13 +816,36 @@
     {
       "id": "claude-sonnet-5-6",
       "provider": "anthropic",
+      "compat": {
+        "codeMode": "preferred"
+      },
       "contextWindow": 1000000,
+      "contextWindowDefault": "1m",
+      "contextWindows": [
+        {
+          "contextWindow": 200000,
+          "id": "200k",
+          "label": "200K"
+        },
+        {
+          "contextWindow": 1000000,
+          "id": "1m",
+          "label": "1M"
+        }
+      ],
       "input": [
         "text",
         "image",
         "document"
       ],
       "maxTokens": 128000,
+      "mediaInput": {
+        "image": {
+          "maxSidePx": 2576,
+          "preferredSidePx": 2576,
+          "tokenMode": "provider"
+        }
+      },
       "name": "Claude Sonnet 5.6",
       "pricing": {
         "cacheRead": 0.1,
@@ -806,7 +857,12 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "max": "max",
+        "minimal": "low",
+        "xhigh": "xhigh"
+      }
     },
     {
       "id": "decision-models/baseten-elephant-9b-latest",
@@ -42924,9 +42980,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.016499999999999997,
+      "cacheRead": 0.009,
       "input": 0.034,
-      "output": 0.6,
+      "output": 0.45999999999999996,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -43147,9 +43203,9 @@
       ]
     },
     "openrouter/~z-ai/glm-flash-latest": {
-      "cacheRead": 0.041,
-      "input": 0.041999999999999996,
-      "output": 0.184,
+      "cacheRead": 0.02,
+      "input": 0.11,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/~z-ai/glm-flash-latest:tee": {
@@ -43706,9 +43762,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.19999999999999998,
-      "input": 0.78599,
-      "output": 1.5652000000000001,
+      "cacheRead": 0.21,
+      "input": 0.69296,
+      "output": 1.5522,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -43742,9 +43798,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.016499999999999997,
+      "cacheRead": 0.009,
       "input": 0.034,
-      "output": 0.6,
+      "output": 0.45999999999999996,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
@@ -46053,6 +46109,34 @@
         }
       ]
     },
+    "openrouter/openai/gpt-6.2-cyber": {
+      "cacheRead": 2,
+      "cacheWrite": 50,
+      "input": 40,
+      "output": 200,
+      "source": "openRouter",
+      "tieredPricing": [
+        {
+          "cacheRead": 2,
+          "cacheWrite": 50,
+          "input": 40,
+          "output": 200,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 4,
+          "cacheWrite": 100,
+          "input": 80,
+          "output": 300,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
     "openrouter/openai/gpt-6.2-sol": {
       "cacheRead": 0.09999999999999999,
       "cacheWrite": 2.5,
@@ -46238,9 +46322,8 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-120b": {
-      "cacheRead": 0.0185,
-      "input": 0.037,
-      "output": 0.16999999999999998,
+      "input": 0.09,
+      "output": 0.36,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-120b:batch": {
@@ -46502,9 +46585,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.06599999999999999,
-      "input": 0.07300000000000001,
-      "output": 0.108,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -46578,9 +46661,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.105,
-      "input": 0.117,
-      "output": 0.878,
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -47373,9 +47456,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash": {
-      "cacheRead": 0.041,
-      "input": 0.041999999999999996,
-      "output": 0.184,
+      "cacheRead": 0.02,
+      "input": 0.11,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
@@ -49010,7 +49093,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "409bc86c43e1c9e129fbed5635be65b38e5410f2",
+  "sourceCommit": "8d495f8c6fd54ba1eff22b4d0a5933148edb2cf6",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -58863,9 +58946,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.016499999999999997,
+      "cacheRead": 0.009,
       "input": 0.034,
-      "output": 0.6,
+      "output": 0.45999999999999996,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -59086,9 +59169,9 @@
       ]
     },
     "openrouter/~z-ai/glm-flash-latest": {
-      "cacheRead": 0.041,
-      "input": 0.041999999999999996,
-      "output": 0.184,
+      "cacheRead": 0.02,
+      "input": 0.11,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/~z-ai/glm-flash-latest:tee": {
@@ -59645,9 +59728,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.19999999999999998,
-      "input": 0.78599,
-      "output": 1.5652000000000001,
+      "cacheRead": 0.21,
+      "input": 0.69296,
+      "output": 1.5522,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -59681,9 +59764,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.016499999999999997,
+      "cacheRead": 0.009,
       "input": 0.034,
-      "output": 0.6,
+      "output": 0.45999999999999996,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
@@ -61992,6 +62075,34 @@
         }
       ]
     },
+    "openrouter/openai/gpt-6.2-cyber": {
+      "cacheRead": 2,
+      "cacheWrite": 50,
+      "input": 40,
+      "output": 200,
+      "source": "openRouter",
+      "tieredPricing": [
+        {
+          "cacheRead": 2,
+          "cacheWrite": 50,
+          "input": 40,
+          "output": 200,
+          "range": [
+            0,
+            272001
+          ]
+        },
+        {
+          "cacheRead": 4,
+          "cacheWrite": 100,
+          "input": 80,
+          "output": 300,
+          "range": [
+            272001
+          ]
+        }
+      ]
+    },
     "openrouter/openai/gpt-6.2-sol": {
       "cacheRead": 0.09999999999999999,
       "cacheWrite": 2.5,
@@ -62177,9 +62288,8 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-120b": {
-      "cacheRead": 0.0185,
-      "input": 0.037,
-      "output": 0.16999999999999998,
+      "input": 0.09,
+      "output": 0.36,
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-120b:batch": {
@@ -62441,9 +62551,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.06599999999999999,
-      "input": 0.07300000000000001,
-      "output": 0.108,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -62517,9 +62627,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.105,
-      "input": 0.117,
-      "output": 0.878,
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -63312,9 +63422,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash": {
-      "cacheRead": 0.041,
-      "input": 0.041999999999999996,
-      "output": 0.184,
+      "cacheRead": 0.02,
+      "input": 0.11,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
