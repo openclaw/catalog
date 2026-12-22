@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797928187901,
+  "generatedAt": 1797942678375,
   "models": [
     {
       "id": "abliterated-model",
@@ -25239,6 +25239,567 @@
       "reasoning": true
     },
     {
+      "id": "anthropic/claude-fable-5-2",
+      "provider": "stencil",
+      "api": "anthropic-messages",
+      "compat": {
+        "codeMode": "preferred"
+      },
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 128000,
+      "name": "Claude Fable 5.2",
+      "pricing": {
+        "cacheRead": 0.2,
+        "cacheWrite": 10,
+        "currency": "USD",
+        "input": 8,
+        "output": 40,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "max": "max",
+        "minimal": "low",
+        "xhigh": "xhigh"
+      }
+    },
+    {
+      "id": "anthropic/claude-haiku-5-5",
+      "provider": "stencil",
+      "api": "anthropic-messages",
+      "compat": {
+        "codeMode": "capable"
+      },
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 128000,
+      "name": "Claude Haiku 5.5",
+      "pricing": {
+        "cacheRead": 0.01,
+        "cacheWrite": 0.125,
+        "currency": "USD",
+        "input": 0.1,
+        "output": 0.5,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "max": "max",
+        "minimal": "low",
+        "xhigh": "xhigh"
+      }
+    },
+    {
+      "id": "anthropic/claude-opus-5-5",
+      "provider": "stencil",
+      "api": "anthropic-messages",
+      "compat": {
+        "codeMode": "preferred"
+      },
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 128000,
+      "name": "Claude Opus 5.5",
+      "pricing": {
+        "cacheRead": 0.2,
+        "cacheWrite": 5,
+        "currency": "USD",
+        "input": 4,
+        "output": 20,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "max": "max",
+        "minimal": "low",
+        "xhigh": "xhigh"
+      }
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-5",
+      "provider": "stencil",
+      "api": "anthropic-messages",
+      "compat": {
+        "codeMode": "preferred"
+      },
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 128000,
+      "name": "Claude Sonnet 5.5",
+      "pricing": {
+        "cacheRead": 0.1,
+        "cacheWrite": 2.5,
+        "currency": "USD",
+        "input": 2,
+        "output": 10,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "max": "max",
+        "minimal": "low",
+        "xhigh": "xhigh"
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "provider": "stencil",
+      "compat": {
+        "codeMode": "capable",
+        "supportedReasoningEfforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "supportsReasoningEffort": true
+      },
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 384000,
+      "name": "DeepSeek V4.1 Flash",
+      "pricing": {
+        "cacheRead": 0.003,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.15,
+        "output": 0.6,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "provider": "stencil",
+      "compat": {
+        "codeMode": "preferred"
+      },
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Gemini 4 Carbon",
+      "pricing": {
+        "cacheRead": 0.2,
+        "cacheWrite": 4,
+        "currency": "USD",
+        "input": 4,
+        "output": 20,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "minimal": null
+      }
+    },
+    {
+      "id": "google/gemini-4-helium",
+      "provider": "stencil",
+      "compat": {
+        "codeMode": "preferred"
+      },
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Gemini 4 Helium",
+      "pricing": {
+        "cacheRead": 0.075,
+        "cacheWrite": 1.5,
+        "currency": "USD",
+        "input": 1.5,
+        "output": 7.5,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "minimal": null
+      }
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "provider": "stencil",
+      "compat": {
+        "codeMode": "preferred"
+      },
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Gemini 4 Hydrogen",
+      "pricing": {
+        "cacheRead": 0.075,
+        "cacheWrite": 1.5,
+        "currency": "USD",
+        "input": 1.5,
+        "output": 7.5,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "minimal": null
+      }
+    },
+    {
+      "id": "google/gemini-4-neon",
+      "provider": "stencil",
+      "compat": {
+        "codeMode": "preferred"
+      },
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Gemini 4 Neon",
+      "pricing": {
+        "cacheRead": 0.15,
+        "cacheWrite": 3,
+        "currency": "USD",
+        "input": 3,
+        "output": 15,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "minimal": null
+      }
+    },
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "provider": "stencil",
+      "compat": {
+        "supportedReasoningEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "supportsReasoningEffort": true
+      },
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 131072,
+      "name": "Muse Glimmer 1.5",
+      "pricing": {
+        "status": "unknown"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "minimal": null
+      }
+    },
+    {
+      "id": "openai/gpt-6-astra",
+      "provider": "stencil",
+      "api": "openai-responses",
+      "compat": {
+        "codeMode": "preferred",
+        "supportedReasoningEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "supportsReasoningEffort": true,
+        "supportsTemperature": false
+      },
+      "contextTokens": 272000,
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 128000,
+      "name": "GPT-6 Astra",
+      "pricing": {
+        "cacheRead": 1,
+        "cacheWrite": 12.5,
+        "currency": "USD",
+        "input": 10,
+        "output": 50,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "max": "max",
+        "minimal": "low",
+        "off": null,
+        "xhigh": "xhigh"
+      }
+    },
+    {
+      "id": "openai/gpt-6-luna",
+      "provider": "stencil",
+      "api": "openai-responses",
+      "compat": {
+        "codeMode": "preferred",
+        "supportedReasoningEfforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "supportsReasoningEffort": true,
+        "supportsTemperature": false
+      },
+      "contextTokens": 272000,
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 128000,
+      "name": "GPT-6 Luna",
+      "pricing": {
+        "cacheRead": 0.01,
+        "cacheWrite": 0.125,
+        "currency": "USD",
+        "input": 0.1,
+        "output": 0.5,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "max": "max",
+        "minimal": "low",
+        "off": "none",
+        "xhigh": "xhigh"
+      }
+    },
+    {
+      "id": "openai/gpt-6.1-terra",
+      "provider": "stencil",
+      "api": "openai-responses",
+      "compat": {
+        "defaultThinkingLevel": "medium",
+        "supportedReasoningEfforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "supportsReasoningEffort": true,
+        "supportsTemperature": false
+      },
+      "contextTokens": 272000,
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 128000,
+      "name": "GPT-6.1 Terra",
+      "pricing": {
+        "cacheRead": 0.05,
+        "cacheWrite": 1.25,
+        "currency": "USD",
+        "input": 1,
+        "output": 5,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "max": "max",
+        "minimal": "low",
+        "off": "none",
+        "xhigh": "xhigh"
+      }
+    },
+    {
+      "id": "openai/gpt-6.2-astra",
+      "provider": "stencil",
+      "api": "openai-responses",
+      "compat": {
+        "codeMode": "preferred",
+        "defaultThinkingLevel": "medium",
+        "supportedReasoningEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "supportsReasoningEffort": true,
+        "supportsTemperature": false
+      },
+      "contextTokens": 272000,
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 128000,
+      "name": "GPT-6.2 Astra",
+      "pricing": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "currency": "USD",
+        "input": 8,
+        "output": 40,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "max": "max",
+        "minimal": "low",
+        "off": null,
+        "xhigh": "xhigh"
+      }
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "provider": "stencil",
+      "api": "openai-responses",
+      "compat": {
+        "codeMode": "preferred",
+        "defaultThinkingLevel": "medium",
+        "supportedReasoningEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "supportsReasoningEffort": true,
+        "supportsTemperature": false
+      },
+      "contextTokens": 272000,
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 128000,
+      "name": "GPT-6.2 Sol",
+      "pricing": {
+        "cacheRead": 0.1,
+        "cacheWrite": 2.5,
+        "currency": "USD",
+        "input": 2,
+        "output": 10,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "max": "max",
+        "minimal": "low",
+        "off": null,
+        "xhigh": "xhigh"
+      }
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "provider": "stencil",
+      "api": "openai-responses",
+      "compat": {
+        "defaultThinkingLevel": "medium",
+        "supportedReasoningEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "supportsReasoningEffort": true,
+        "supportsTemperature": false,
+        "supportsTopP": false,
+        "thinkingLevels": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "contextTokens": 272000,
+      "contextWindow": 1050000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 128000,
+      "name": "GPT-6.3 Astra",
+      "pricing": {
+        "cacheRead": 0.4,
+        "cacheWrite": 10,
+        "currency": "USD",
+        "input": 8,
+        "output": 40,
+        "source": "manifest",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true,
+      "thinkingLevelMap": {
+        "max": "max",
+        "minimal": null,
+        "off": null,
+        "xhigh": "xhigh"
+      }
+    },
+    {
       "id": "step-1o-turbo-vision",
       "provider": "stepfun",
       "contextWindow": 32768,
@@ -43076,9 +43637,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
-      "cacheRead": 0.044,
-      "input": 1.32,
-      "output": 3.9600000000000004,
+      "cacheRead": 0.022,
+      "input": 0.66,
+      "output": 1.9800000000000002,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-v4-flash-latest": {
@@ -43353,8 +43914,8 @@
     },
     "openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
-      "input": 0.44,
-      "output": 1.3319999999999999,
+      "input": 0.40299999999999997,
+      "output": 1.2249999999999999,
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0:tee": {
@@ -43852,9 +44413,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
-      "cacheRead": 0.044,
-      "input": 1.32,
-      "output": 3.9600000000000004,
+      "cacheRead": 0.022,
+      "input": 0.66,
+      "output": 1.9800000000000002,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
@@ -43890,7 +44451,7 @@
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
       "input": 0.045,
-      "output": 0.182,
+      "output": 0.19399999999999998,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -49004,6 +49565,23 @@
         "gpt-6-luna"
       ]
     },
+    "stencil": {
+      "api": "openai-completions",
+      "defaultModel": "deepseek/deepseek-v4.1-flash",
+      "recommendedModels": [
+        "anthropic/claude-opus-5-5",
+        "openai/gpt-6.2-sol",
+        "google/gemini-4-carbon",
+        "google/gemini-4-neon",
+        "openai/gpt-6.3-astra",
+        "anthropic/claude-fable-5-2",
+        "anthropic/claude-sonnet-5-5",
+        "deepseek/deepseek-v4.1-flash",
+        "openai/gpt-6-luna",
+        "anthropic/claude-haiku-5-5",
+        "meta/muse-glimmer-1.5"
+      ]
+    },
     "stepfun": {
       "api": "openai-completions",
       "recommendedModels": [
@@ -49178,7 +49756,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "7b5c263a28df0ce18a0f48989777fcea179ee7e3",
+  "sourceCommit": "3d0a1cfa4e65e988e868715695062b0a6ac43d88",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -59057,9 +59635,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
-      "cacheRead": 0.044,
-      "input": 1.32,
-      "output": 3.9600000000000004,
+      "cacheRead": 0.022,
+      "input": 0.66,
+      "output": 1.9800000000000002,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-v4-flash-latest": {
@@ -59334,8 +59912,8 @@
     },
     "openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
-      "input": 0.44,
-      "output": 1.3319999999999999,
+      "input": 0.40299999999999997,
+      "output": 1.2249999999999999,
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0:tee": {
@@ -59833,9 +60411,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
-      "cacheRead": 0.044,
-      "input": 1.32,
-      "output": 3.9600000000000004,
+      "cacheRead": 0.022,
+      "input": 0.66,
+      "output": 1.9800000000000002,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
@@ -59871,7 +60449,7 @@
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
       "input": 0.045,
-      "output": 0.182,
+      "output": 0.19399999999999998,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
