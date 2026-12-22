@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797942678375,
+  "generatedAt": 1797956862849,
   "models": [
     {
       "id": "abliterated-model",
@@ -11531,8 +11531,8 @@
         "cacheRead": 0.025,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.22,
-        "output": 0.22,
+        "input": 0.05,
+        "output": 0.08,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -11552,8 +11552,8 @@
         "cacheRead": 0.295,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.72,
-        "output": 0.72,
+        "input": 0.59,
+        "output": 0.79,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -11574,8 +11574,8 @@
         "cacheRead": 0.17,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.24,
-        "output": 0.97,
+        "input": 0.35,
+        "output": 1,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -11592,6 +11592,50 @@
       ],
       "maxTokens": 16384,
       "name": "Meta: Llama 4 Scout",
+      "pricing": {
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.1,
+        "output": 0.3,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": false
+    },
+    {
+      "id": "meta/llama-4-maverick",
+      "provider": "kilocode",
+      "contextWindow": 128000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 8192,
+      "name": "Meta: Llama 4 Maverick 17B Instruct",
+      "pricing": {
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.24,
+        "output": 0.97,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": false
+    },
+    {
+      "id": "meta/llama-4-scout",
+      "provider": "kilocode",
+      "contextWindow": 128000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 8192,
+      "name": "Meta: Llama 4 Scout 17B Instruct",
       "pricing": {
         "cacheRead": 0,
         "cacheWrite": 0,
@@ -12621,7 +12665,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "kilocode no longer lists this model in its public model inventory."
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -14664,6 +14710,21 @@
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 131072,
+      "name": "Particle AI: Particle-1 (free)",
+      "pricing": {
+        "status": "unknown"
       },
       "reasoning": true
     },
@@ -43625,9 +43686,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.009,
-      "input": 0.034,
-      "output": 0.45999999999999996,
+      "cacheRead": 0.003,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -43914,8 +43975,8 @@
     },
     "openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
-      "input": 0.40299999999999997,
-      "output": 1.2249999999999999,
+      "input": 0.439,
+      "output": 1.322,
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0:tee": {
@@ -44408,8 +44469,8 @@
     },
     "openrouter/deepseek/deepseek-v4-pro": {
       "cacheRead": 0.19999999999999998,
-      "input": 0.888188,
-      "output": 1.5082,
+      "input": 0.84683,
+      "output": 1.5228000000000002,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -44443,15 +44504,15 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.009,
-      "input": 0.034,
-      "output": 0.45999999999999996,
+      "cacheRead": 0.003,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
       "input": 0.045,
-      "output": 0.19399999999999998,
+      "output": 0.162,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -45070,9 +45131,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -45279,18 +45340,6 @@
       "cacheRead": 0.012,
       "input": 0.6,
       "output": 2.4,
-      "source": "openRouter"
-    },
-    "openrouter/nousresearch/hermes-4-405b": {
-      "cacheRead": 0.19999999999999998,
-      "input": 1,
-      "output": 3,
-      "source": "openRouter"
-    },
-    "openrouter/nvidia/nemotron-3-nano-30b-a3b": {
-      "cacheRead": 0.012,
-      "input": 0.06,
-      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3-super-120b-a12b": {
@@ -48972,6 +49021,12 @@
       "output": 0.89,
       "source": "venice"
     },
+    "venice/deepseek-v4-1-flash-1214-unrestricted": {
+      "cacheRead": 0.00375,
+      "input": 0.075,
+      "output": 0.3,
+      "source": "venice"
+    },
     "venice/deepseek-v4-flash-0731": {
       "cacheRead": 0.028,
       "input": 0.13,
@@ -49756,7 +49811,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "3d0a1cfa4e65e988e868715695062b0a6ac43d88",
+  "sourceCommit": "b05ff297d88d73744fc4d6a0a178ae72850fe512",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -50886,6 +50941,13 @@
       "output": 20,
       "source": "modelsDev"
     },
+    "amazon-bedrock/global.anthropic.claude-opus-5-6": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20,
+      "source": "modelsDev"
+    },
     "amazon-bedrock/global.anthropic.claude-sonnet-4-5-20250929-v1:0": {
       "cacheRead": 0.3,
       "cacheWrite": 3.75,
@@ -50908,6 +50970,13 @@
       "source": "modelsDev"
     },
     "amazon-bedrock/global.anthropic.claude-sonnet-5-5": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10,
+      "source": "modelsDev"
+    },
+    "amazon-bedrock/global.anthropic.claude-sonnet-5-6": {
       "cacheRead": 0.1,
       "cacheWrite": 2.5,
       "input": 2,
@@ -51336,6 +51405,13 @@
     },
     "amazon-bedrock/in.anthropic.claude-sonnet-5": {
       "cacheRead": 0.22,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11,
+      "source": "modelsDev"
+    },
+    "amazon-bedrock/in.anthropic.claude-sonnet-5-6": {
+      "cacheRead": 0.11,
       "cacheWrite": 2.75,
       "input": 2.2,
       "output": 11,
@@ -52141,6 +52217,13 @@
       "output": 22,
       "source": "modelsDev"
     },
+    "amazon-bedrock/us.anthropic.claude-opus-5-6": {
+      "cacheRead": 0.22,
+      "cacheWrite": 5.5,
+      "input": 4.4,
+      "output": 22,
+      "source": "modelsDev"
+    },
     "amazon-bedrock/us.anthropic.claude-sonnet-4-5-20250929-v1:0": {
       "cacheRead": 0.33,
       "cacheWrite": 4.125,
@@ -52163,6 +52246,13 @@
       "source": "modelsDev"
     },
     "amazon-bedrock/us.anthropic.claude-sonnet-5-5": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11,
+      "source": "modelsDev"
+    },
+    "amazon-bedrock/us.anthropic.claude-sonnet-5-6": {
       "cacheRead": 0.11,
       "cacheWrite": 2.75,
       "input": 2.2,
@@ -56056,8 +56146,8 @@
     },
     "huggingface/Amazon-FMR/Ergo": {
       "cacheRead": 0.03,
-      "input": 0.9,
-      "output": 2.7,
+      "input": 0.878,
+      "output": 2.668,
       "source": "modelsDev"
     },
     "huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
@@ -56197,9 +56287,9 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.031875,
-      "input": 0.06375,
-      "output": 0.19125,
+      "cacheRead": 0.045,
+      "input": 0.08,
+      "output": 0.22,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
@@ -56597,9 +56687,9 @@
       "source": "modelsDev"
     },
     "huggingface/tencent/Hy4-flash": {
-      "cacheRead": 0.001025,
-      "input": 0.0195,
-      "output": 0.07175,
+      "cacheRead": 0.0015,
+      "input": 0.035,
+      "output": 0.1405,
       "source": "modelsDev"
     },
     "huggingface/thinkingmachines/Inkling": {
@@ -56639,9 +56729,9 @@
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.05,
-      "input": 0.25,
-      "output": 0.8,
+      "cacheRead": 0.003,
+      "input": 0.14,
+      "output": 0.28,
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
@@ -59405,6 +59495,13 @@
       "output": 20,
       "source": "modelsDev"
     },
+    "opencode-go/kimi-k3.2-flash": {
+      "cacheRead": 0.006,
+      "cacheWrite": 0.3,
+      "input": 0.3,
+      "output": 1.2,
+      "source": "modelsDev"
+    },
     "opencode-go/longcat-2.0": {
       "cacheRead": 0.006,
       "input": 0.3,
@@ -59623,9 +59720,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.009,
-      "input": 0.034,
-      "output": 0.45999999999999996,
+      "cacheRead": 0.003,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -59912,8 +60009,8 @@
     },
     "openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
-      "input": 0.40299999999999997,
-      "output": 1.2249999999999999,
+      "input": 0.439,
+      "output": 1.322,
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0:tee": {
@@ -60406,8 +60503,8 @@
     },
     "openrouter/deepseek/deepseek-v4-pro": {
       "cacheRead": 0.19999999999999998,
-      "input": 0.888188,
-      "output": 1.5082,
+      "input": 0.84683,
+      "output": 1.5228000000000002,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -60441,15 +60538,15 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.009,
-      "input": 0.034,
-      "output": 0.45999999999999996,
+      "cacheRead": 0.003,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
       "input": 0.045,
-      "output": 0.19399999999999998,
+      "output": 0.162,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -61068,9 +61165,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -61277,18 +61374,6 @@
       "cacheRead": 0.012,
       "input": 0.6,
       "output": 2.4,
-      "source": "openRouter"
-    },
-    "openrouter/nousresearch/hermes-4-405b": {
-      "cacheRead": 0.19999999999999998,
-      "input": 1,
-      "output": 3,
-      "source": "openRouter"
-    },
-    "openrouter/nvidia/nemotron-3-nano-30b-a3b": {
-      "cacheRead": 0.012,
-      "input": 0.06,
-      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/nvidia/nemotron-3-super-120b-a12b": {
