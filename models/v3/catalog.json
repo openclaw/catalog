@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797986540646,
+  "generatedAt": 1798000142638,
   "models": [
     {
       "id": "abliterated-model",
@@ -10935,14 +10935,14 @@
         "text",
         "image"
       ],
-      "maxTokens": 131072,
+      "maxTokens": 16384,
       "name": "Gemma 3 27B IT",
       "pricing": {
-        "cacheRead": 0.04,
+        "cacheRead": 0,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.08,
-        "output": 0.45,
+        "output": 0.16,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -11082,11 +11082,11 @@
     {
       "id": "inclusionai/ling-3.0-flash",
       "provider": "kilocode",
-      "contextWindow": 262144,
+      "contextWindow": 256000,
       "input": [
         "text"
       ],
-      "maxTokens": 32768,
+      "maxTokens": 32000,
       "name": "inclusionAI: Ling 3.0 Flash",
       "pricing": {
         "cacheRead": 0.0042,
@@ -11661,7 +11661,7 @@
       "name": "Meta: Muse Ember",
       "pricing": {
         "cacheRead": 0.004,
-        "cacheWrite": 0,
+        "cacheWrite": 0.125,
         "currency": "USD",
         "input": 0.1,
         "output": 0.5,
@@ -15154,10 +15154,10 @@
       "input": [
         "text"
       ],
-      "maxTokens": 32768,
+      "maxTokens": 16384,
       "name": "Qwen3-Next 80B-A3B Instruct",
       "pricing": {
-        "cacheRead": 0.07,
+        "cacheRead": 0,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.09,
@@ -15308,14 +15308,14 @@
         "text",
         "image"
       ],
-      "maxTokens": 131072,
+      "maxTokens": 65536,
       "name": "Qwen3.5 35B-A3B",
       "pricing": {
-        "cacheRead": 0.0325,
+        "cacheRead": 0.05,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.065,
-        "output": 0.75,
+        "input": 0.15,
+        "output": 1,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -15682,7 +15682,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 65536,
+      "maxTokens": 131072,
       "name": "Qwen: Qwen3.8 27B (TEE)",
       "pricing": {
         "cacheRead": 0.01632,
@@ -16105,22 +16105,6 @@
       "reasoning": false
     },
     {
-      "id": "scaledown/toolcall-fast:free",
-      "provider": "kilocode",
-      "contextWindow": 100000,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 90000,
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "pricing": {
-        "status": "unknown"
-      },
-      "reasoning": false,
-      "status": "deprecated",
-      "statusReason": "kilocode no longer lists this model in its public model inventory."
-    },
-    {
       "id": "scaledown/toolcall:free",
       "provider": "kilocode",
       "contextWindow": 1000000,
@@ -16292,11 +16276,11 @@
       "maxTokens": 65536,
       "name": "Tencent: Hy4",
       "pricing": {
-        "cacheRead": 0.021,
+        "cacheRead": 0.042,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.417,
-        "output": 1.2505,
+        "input": 0.834,
+        "output": 2.501,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -17088,11 +17072,11 @@
     {
       "id": "z-ai/glm-5.1",
       "provider": "kilocode",
-      "contextWindow": 202752,
+      "contextWindow": 200000,
       "input": [
         "text"
       ],
-      "maxTokens": 65535,
+      "maxTokens": 128000,
       "name": "GLM-5.1",
       "pricing": {
         "cacheRead": 0.26,
@@ -17130,11 +17114,11 @@
     {
       "id": "z-ai/glm-5.2",
       "provider": "kilocode",
-      "contextWindow": 1048576,
+      "contextWindow": 1024000,
       "input": [
         "text"
       ],
-      "maxTokens": 131072,
+      "maxTokens": 128000,
       "name": "GLM-5.2",
       "pricing": {
         "cacheRead": 0.26,
@@ -19431,7 +19415,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "novita no longer lists this model in its public model inventory."
     },
     {
       "id": "inclusionai/ling-3.0-flash-fin",
@@ -19452,7 +19438,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "novita no longer lists this model in its public model inventory."
     },
     {
       "id": "inclusionai/ling-3.0-flash-sante",
@@ -19473,7 +19461,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "novita no longer lists this model in its public model inventory."
     },
     {
       "id": "inclusionai/ling-3.0-flash-vl",
@@ -19495,7 +19485,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "novita no longer lists this model in its public model inventory."
     },
     {
       "id": "inclusionai/ling-3.1-flash",
@@ -34729,7 +34721,7 @@
     {
       "id": "minimax/minimax-m4",
       "provider": "vercel-ai-gateway",
-      "contextWindow": 1000000,
+      "contextWindow": 1048576,
       "input": [
         "text",
         "image"
@@ -38214,19 +38206,19 @@
     {
       "id": "tencent/hy4",
       "provider": "vercel-ai-gateway",
-      "contextWindow": 1024000,
+      "contextWindow": 1048576,
       "input": [
         "text",
         "image"
       ],
-      "maxTokens": 64000,
+      "maxTokens": 131072,
       "name": "Tencent Hy4",
       "pricing": {
-        "cacheRead": 0.021,
+        "cacheRead": 0.042,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.417,
-        "output": 1.2505,
+        "input": 0.834,
+        "output": 2.501,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -38337,6 +38329,48 @@
         "currency": "USD",
         "input": 0.45,
         "output": 1.2,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "upstage/solar-mini-4.5",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 524288,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 131072,
+      "name": "Solar Mini 4.5",
+      "pricing": {
+        "cacheRead": 0.003,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.03,
+        "output": 0.12,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "upstage/solar-pro-4",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 524288,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 131072,
+      "name": "Solar Pro 4",
+      "pricing": {
+        "cacheRead": 0.03,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.15,
+        "output": 0.6,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -43755,9 +43789,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.012,
+      "input": 0.034,
+      "output": 0.45999999999999996,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -43978,9 +44012,9 @@
       ]
     },
     "openrouter/~z-ai/glm-flash-latest": {
-      "cacheRead": 0.02,
-      "input": 0.11,
-      "output": 0.6,
+      "cacheRead": 0.015,
+      "input": 0.075,
+      "output": 0.25,
       "source": "openRouter"
     },
     "openrouter/~z-ai/glm-flash-latest:tee": {
@@ -44551,9 +44585,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.21,
-      "input": 0.638846,
-      "output": 1.5816000000000001,
+      "cacheRead": 0.19999999999999998,
+      "input": 0.888188,
+      "output": 1.5082,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -44587,15 +44621,15 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.012,
+      "input": 0.034,
+      "output": 0.45999999999999996,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
-      "input": 0.043000000000000003,
-      "output": 0.16299999999999998,
+      "input": 0.039,
+      "output": 0.149,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -44957,6 +44991,12 @@
       "output": 7.5,
       "source": "openRouter"
     },
+    "openrouter/google/gemini-nano-banana-3:batch": {
+      "cacheRead": 0.075,
+      "input": 0.75,
+      "output": 3.75,
+      "source": "openRouter"
+    },
     "openrouter/google/gemini-omni-1.1-flash": {
       "input": 1.5,
       "output": 9,
@@ -45209,9 +45249,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -48216,9 +48256,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.2": {
-      "cacheRead": 0.113854,
-      "input": 0.6130599999999999,
-      "output": 1.92676,
+      "cacheRead": 0.14,
+      "input": 0.62,
+      "output": 2.42,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3": {
@@ -48228,9 +48268,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash": {
-      "cacheRead": 0.02,
-      "input": 0.11,
-      "output": 0.6,
+      "cacheRead": 0.015,
+      "input": 0.075,
+      "output": 0.25,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
@@ -49863,7 +49903,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "6a84ba6a93be4940b76f77fda83dcd456cb60f6b",
+  "sourceCommit": "a6cce3d1616333cacf055cac383fc4b4496e738d",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -56197,9 +56237,9 @@
       "source": "modelsDev"
     },
     "huggingface/Amazon-FMR/Ergo": {
-      "cacheRead": 0.03,
-      "input": 0.869,
-      "output": 2.63,
+      "cacheRead": 0.0297,
+      "input": 0.9,
+      "output": 2.7,
       "source": "modelsDev"
     },
     "huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
@@ -56283,9 +56323,9 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
-      "cacheRead": 0.2,
-      "input": 0.814586,
-      "output": 1.5581,
+      "cacheRead": 0.21,
+      "input": 0.65079,
+      "output": 1.5604,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -56339,9 +56379,9 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.225,
+      "cacheRead": 0.031875,
+      "input": 0.06375,
+      "output": 0.19125,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
@@ -56533,9 +56573,9 @@
       "source": "modelsDev"
     },
     "huggingface/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": {
-      "cacheRead": 0.1,
-      "input": 0.25,
-      "output": 2,
+      "cacheRead": 0.06,
+      "input": 0.3,
+      "output": 1.2,
       "source": "modelsDev"
     },
     "huggingface/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": {
@@ -56787,15 +56827,15 @@
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.003,
-      "input": 0.14,
-      "output": 0.28,
+      "cacheRead": 0.0027,
+      "input": 0.126,
+      "output": 0.252,
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
-      "cacheRead": 0.00324,
-      "input": 0.387,
-      "output": 0.783,
+      "cacheRead": 0.00306,
+      "input": 0.3655,
+      "output": 0.7395,
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-4.6": {
@@ -59778,9 +59818,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.012,
+      "input": 0.034,
+      "output": 0.45999999999999996,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -60001,9 +60041,9 @@
       ]
     },
     "openrouter/~z-ai/glm-flash-latest": {
-      "cacheRead": 0.02,
-      "input": 0.11,
-      "output": 0.6,
+      "cacheRead": 0.015,
+      "input": 0.075,
+      "output": 0.25,
       "source": "openRouter"
     },
     "openrouter/~z-ai/glm-flash-latest:tee": {
@@ -60574,9 +60614,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cacheRead": 0.21,
-      "input": 0.638846,
-      "output": 1.5816000000000001,
+      "cacheRead": 0.19999999999999998,
+      "input": 0.888188,
+      "output": 1.5082,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -60610,15 +60650,15 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.012,
+      "input": 0.034,
+      "output": 0.45999999999999996,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
-      "input": 0.043000000000000003,
-      "output": 0.16299999999999998,
+      "input": 0.039,
+      "output": 0.149,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -60980,6 +61020,12 @@
       "output": 7.5,
       "source": "openRouter"
     },
+    "openrouter/google/gemini-nano-banana-3:batch": {
+      "cacheRead": 0.075,
+      "input": 0.75,
+      "output": 3.75,
+      "source": "openRouter"
+    },
     "openrouter/google/gemini-omni-1.1-flash": {
       "input": 1.5,
       "output": 9,
@@ -61232,9 +61278,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -64239,9 +64285,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.2": {
-      "cacheRead": 0.113854,
-      "input": 0.6130599999999999,
-      "output": 1.92676,
+      "cacheRead": 0.14,
+      "input": 0.62,
+      "output": 2.42,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3": {
@@ -64251,9 +64297,9 @@
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash": {
-      "cacheRead": 0.02,
-      "input": 0.11,
-      "output": 0.6,
+      "cacheRead": 0.015,
+      "input": 0.075,
+      "output": 0.25,
       "source": "openRouter"
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
