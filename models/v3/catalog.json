@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798216050367,
+  "generatedAt": 1798230366350,
   "models": [
     {
       "id": "abliterated-model",
@@ -11168,7 +11168,7 @@
         "document"
       ],
       "maxTokens": 65536,
-      "name": "Google: Gemini Helium (new)",
+      "name": "Google: Gemini Helium",
       "pricing": {
         "cacheRead": 0.075,
         "cacheWrite": 0,
@@ -12896,6 +12896,28 @@
         "currency": "USD",
         "input": 4,
         "output": 20,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "provider": "kilocode",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 1048576,
+      "name": "MoonshotAI: Kimi K3.2 Flash (new)",
+      "pricing": {
+        "cacheRead": 0.006,
+        "cacheWrite": 0.3,
+        "currency": "USD",
+        "input": 0.3,
+        "output": 1.2,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -15432,7 +15454,7 @@
       "input": [
         "text"
       ],
-      "maxTokens": 256000,
+      "maxTokens": 235929,
       "name": "Qwen3 Coder Next",
       "pricing": {
         "cacheRead": 0.07,
@@ -15744,7 +15766,7 @@
       "maxTokens": 65536,
       "name": "Qwen: Qwen3.5 Plus 2026-04-20",
       "pricing": {
-        "cacheRead": 0,
+        "cacheRead": 0.03,
         "cacheWrite": 0.375,
         "currency": "USD",
         "input": 0.3,
@@ -15832,7 +15854,7 @@
       "maxTokens": 65536,
       "name": "Qwen3.6 Flash",
       "pricing": {
-        "cacheRead": 0,
+        "cacheRead": 0.01875,
         "cacheWrite": 0.234375,
         "currency": "USD",
         "input": 0.1875,
@@ -16130,12 +16152,12 @@
     {
       "id": "qwen/qwen4-35b-a3b:tee",
       "provider": "kilocode",
-      "contextWindow": 1048576,
+      "contextWindow": 262144,
       "input": [
         "text",
         "image"
       ],
-      "maxTokens": 235929,
+      "maxTokens": 262144,
       "name": "Qwen: Qwen4 35B A3B (TEE)",
       "pricing": {
         "cacheRead": 0.00145,
@@ -35579,6 +35601,28 @@
       "reasoning": true
     },
     {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "provider": "vercel-ai-gateway",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 1048576,
+      "name": "Kimi K3.2 Flash",
+      "pricing": {
+        "cacheRead": 0.006,
+        "cacheWrite": 0.3,
+        "currency": "USD",
+        "input": 0.3,
+        "output": 1.2,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "nvidia/nemotron-3-super-120b-a12b",
       "provider": "vercel-ai-gateway",
       "contextWindow": 256000,
@@ -44230,9 +44274,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.006,
-      "input": 0.013000000000000001,
-      "output": 0.21,
+      "cacheRead": 0.018,
+      "input": 0.02,
+      "output": 0.09999999999999999,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -45038,15 +45082,15 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.002,
-      "input": 0.13,
-      "output": 0.59,
+      "cacheRead": 0.018,
+      "input": 0.049999999999999996,
+      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.0029,
-      "input": 0.098,
-      "output": 0.29400000000000004,
+      "cacheRead": 0.0111,
+      "input": 0.04,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -45062,15 +45106,15 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.006,
-      "input": 0.013000000000000001,
-      "output": 0.21,
+      "cacheRead": 0.018,
+      "input": 0.02,
+      "output": 0.09999999999999999,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.001,
-      "input": 0.027,
-      "output": 0.159,
+      "input": 0.028,
+      "output": 0.16799999999999998,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -45469,9 +45513,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.22499999999999998,
+      "cacheRead": 0.028124999999999997,
+      "input": 0.056249999999999994,
+      "output": 0.16875,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it:tee": {
@@ -48831,11 +48875,25 @@
       "output": 3.74,
       "source": "modelsDev"
     },
+    "qwen-token-plan/mindlab/macaron-v1.1-venti-max": {
+      "cacheRead": 0.2,
+      "cacheWrite": 0.2,
+      "input": 4,
+      "output": 20,
+      "source": "modelsDev"
+    },
     "qwen-token-plan/mindlab/macaron-v1.1-venti-pro": {
       "cacheRead": 0.1,
       "cacheWrite": 0.1,
       "input": 2,
       "output": 10,
+      "source": "modelsDev"
+    },
+    "qwen-token-plan/mindlab/macaron-v1.1-venti-ultra": {
+      "cacheRead": 0.2,
+      "cacheWrite": 0.2,
+      "input": 4,
+      "output": 20,
       "source": "modelsDev"
     },
     "qwen-token-plan/qwen-flash": {
@@ -49247,11 +49305,25 @@
       "output": 3.74,
       "source": "modelsDev"
     },
+    "qwen/mindlab/macaron-v1.1-venti-max": {
+      "cacheRead": 0.2,
+      "cacheWrite": 0.2,
+      "input": 4,
+      "output": 20,
+      "source": "modelsDev"
+    },
     "qwen/mindlab/macaron-v1.1-venti-pro": {
       "cacheRead": 0.1,
       "cacheWrite": 0.1,
       "input": 2,
       "output": 10,
+      "source": "modelsDev"
+    },
+    "qwen/mindlab/macaron-v1.1-venti-ultra": {
+      "cacheRead": 0.2,
+      "cacheWrite": 0.2,
+      "input": 4,
+      "output": 20,
       "source": "modelsDev"
     },
     "qwen/qwen-flash": {
@@ -50378,7 +50450,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "5adb86419d399cce424a332849aac2f0e78e7aba",
+  "sourceCommit": "6e37761ef65615288e99fad9b0802f9aaa2b5087",
   "upstreamPricing": {
     "abliteration-ai/abliterated-model": {
       "cacheRead": 0.1,
@@ -50541,11 +50613,25 @@
       "output": 3.74,
       "source": "modelsDev"
     },
+    "alibaba/mindlab/macaron-v1.1-venti-max": {
+      "cacheRead": 0.2,
+      "cacheWrite": 0.2,
+      "input": 4,
+      "output": 20,
+      "source": "modelsDev"
+    },
     "alibaba/mindlab/macaron-v1.1-venti-pro": {
       "cacheRead": 0.1,
       "cacheWrite": 0.1,
       "input": 2,
       "output": 10,
+      "source": "modelsDev"
+    },
+    "alibaba/mindlab/macaron-v1.1-venti-ultra": {
+      "cacheRead": 0.2,
+      "cacheWrite": 0.2,
+      "input": 4,
+      "output": 20,
       "source": "modelsDev"
     },
     "alibaba/qwen-flash": {
@@ -53740,7 +53826,19 @@
       "output": 0.6,
       "source": "modelsDev"
     },
+    "byteplus/deepseek-v4-1-flash-261214": {
+      "cacheRead": 0.003,
+      "input": 0.15,
+      "output": 0.6,
+      "source": "modelsDev"
+    },
     "byteplus/deepseek-v4-1-flash-economy-261017": {
+      "cacheRead": 0.002,
+      "input": 0.12,
+      "output": 0.48,
+      "source": "modelsDev"
+    },
+    "byteplus/deepseek-v4-1-flash-economy-261214": {
       "cacheRead": 0.002,
       "input": 0.12,
       "output": 0.48,
@@ -53790,6 +53888,12 @@
       "cacheRead": 0.03,
       "input": 0.15,
       "output": 0.5,
+      "source": "modelsDev"
+    },
+    "byteplus/glm-5-4-261123": {
+      "cacheRead": 0.26,
+      "input": 1.4,
+      "output": 4.4,
       "source": "modelsDev"
     },
     "byteplus/seed-2-0-code-preview-260328": {
@@ -56867,9 +56971,9 @@
       "source": "modelsDev"
     },
     "huggingface/Amazon-FMR/Ergo": {
-      "cacheRead": 0.0297,
+      "cacheRead": 0.03,
       "input": 0.9,
-      "output": 2.7,
+      "output": 2.1,
       "source": "modelsDev"
     },
     "huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
@@ -57249,8 +57353,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-14B": {
-      "input": 0.17,
-      "output": 0.34,
+      "input": 0.12,
+      "output": 0.24,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-235B-A22B-Instruct-2507": {
@@ -57485,9 +57589,9 @@
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.3": {
-      "cacheRead": 0.03,
-      "input": 0.4,
-      "output": 0.8,
+      "cacheRead": 0.0765,
+      "input": 0.0774,
+      "output": 1.554,
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.3-Flash": {
@@ -60454,9 +60558,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.006,
-      "input": 0.013000000000000001,
-      "output": 0.21,
+      "cacheRead": 0.018,
+      "input": 0.02,
+      "output": 0.09999999999999999,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -61262,15 +61366,15 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.002,
-      "input": 0.13,
-      "output": 0.59,
+      "cacheRead": 0.018,
+      "input": 0.049999999999999996,
+      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.0029,
-      "input": 0.098,
-      "output": 0.29400000000000004,
+      "cacheRead": 0.0111,
+      "input": 0.04,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -61286,15 +61390,15 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.006,
-      "input": 0.013000000000000001,
-      "output": 0.21,
+      "cacheRead": 0.018,
+      "input": 0.02,
+      "output": 0.09999999999999999,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.001,
-      "input": 0.027,
-      "output": 0.159,
+      "input": 0.028,
+      "output": 0.16799999999999998,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -61693,9 +61797,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.0375,
-      "input": 0.075,
-      "output": 0.22499999999999998,
+      "cacheRead": 0.028124999999999997,
+      "input": 0.056249999999999994,
+      "output": 0.16875,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-26b-a4b-it:tee": {
@@ -65091,11 +65195,25 @@
       "output": 3.74,
       "source": "modelsDev"
     },
+    "qwen-token-plan/mindlab/macaron-v1.1-venti-max": {
+      "cacheRead": 0.2,
+      "cacheWrite": 0.2,
+      "input": 4,
+      "output": 20,
+      "source": "modelsDev"
+    },
     "qwen-token-plan/mindlab/macaron-v1.1-venti-pro": {
       "cacheRead": 0.1,
       "cacheWrite": 0.1,
       "input": 2,
       "output": 10,
+      "source": "modelsDev"
+    },
+    "qwen-token-plan/mindlab/macaron-v1.1-venti-ultra": {
+      "cacheRead": 0.2,
+      "cacheWrite": 0.2,
+      "input": 4,
+      "output": 20,
       "source": "modelsDev"
     },
     "qwen-token-plan/qwen-flash": {
@@ -65634,11 +65752,25 @@
       "output": 3.74,
       "source": "modelsDev"
     },
+    "qwen/mindlab/macaron-v1.1-venti-max": {
+      "cacheRead": 0.2,
+      "cacheWrite": 0.2,
+      "input": 4,
+      "output": 20,
+      "source": "modelsDev"
+    },
     "qwen/mindlab/macaron-v1.1-venti-pro": {
       "cacheRead": 0.1,
       "cacheWrite": 0.1,
       "input": 2,
       "output": 10,
+      "source": "modelsDev"
+    },
+    "qwen/mindlab/macaron-v1.1-venti-ultra": {
+      "cacheRead": 0.2,
+      "cacheWrite": 0.2,
+      "input": 4,
+      "output": 20,
       "source": "modelsDev"
     },
     "qwen/qwen-flash": {
