@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Group routine GitHub Actions updates in Dependabot and wait seven days after release before proposing them.
+
 - Use CodeQL Action 4.39.7 for the upstream fix to token redaction in debug artifacts.
 
 - Add a manual rollback to the publish workflow: it republishes the v1/v2/v3 content of an earlier commit with a fresh `generatedAt`, so clients that cached a bad catalog accept it, and can set an emergency v3 `minVersion`. Scheduled publishing can be paused with `CATALOG_PUBLISH_PAUSED`.
