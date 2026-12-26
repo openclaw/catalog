@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798302402088,
+  "generatedAt": 1798316754518,
   "minVersion": "2026.7.0",
   "pricing": {
     "abliteration-ai/abliterated-model": {
@@ -104,7 +104,7 @@
     },
     "alibaba/mindlab/macaron-v1.1-venti-max": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -116,7 +116,7 @@
     },
     "alibaba/mindlab/macaron-v1.1-venti-ultra": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -2689,6 +2689,11 @@
       "input": 0.03,
       "output": 0.03
     },
+    "chutes/openai/gpt-oss-120b-TEE": {
+      "cacheRead": 0.0315,
+      "input": 0.09,
+      "output": 0.36
+    },
     "chutes/Qwen/Qwen3-30B-A3B-Instruct-2507-TEE": {
       "cacheRead": 0.05,
       "input": 0.1,
@@ -2836,7 +2841,7 @@
     },
     "cloudflare-ai-gateway/alibaba/mindlab/macaron-v1.1-venti-max": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -2848,7 +2853,7 @@
     },
     "cloudflare-ai-gateway/alibaba/mindlab/macaron-v1.1-venti-ultra": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -8365,9 +8370,9 @@
       "output": 0.95
     },
     "cloudflare-ai-gateway/huggingface/deepseek-ai/DeepSeek-V3.2": {
-      "cacheRead": 0.13,
-      "input": 0.26,
-      "output": 0.38
+      "cacheRead": 0.07,
+      "input": 0.63,
+      "output": 1.12
     },
     "cloudflare-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Flash": {
       "cacheRead": 0.014,
@@ -8567,9 +8572,9 @@
       "output": 7.5
     },
     "cloudflare-ai-gateway/huggingface/moonshotai/Kimi-K3.1-Pro": {
-      "cacheRead": 0.059,
-      "input": 0.66,
-      "output": 4.01
+      "cacheRead": 0.081,
+      "input": 0.65,
+      "output": 4.234
     },
     "cloudflare-ai-gateway/huggingface/Motif-Technologies/Motif-3": {
       "cacheRead": 0.06,
@@ -8708,8 +8713,7 @@
       "output": 0.125
     },
     "cloudflare-ai-gateway/huggingface/Qwen/Qwen3.6-27B": {
-      "cacheRead": 0.1,
-      "input": 0.45,
+      "input": 0.32,
       "output": 3.2
     },
     "cloudflare-ai-gateway/huggingface/Qwen/Qwen3.6-35B-A3B": {
@@ -8823,9 +8827,9 @@
       "output": 1.8
     },
     "cloudflare-ai-gateway/huggingface/zai-org/GLM-5.3": {
-      "cacheRead": 0.0765,
-      "input": 0.0774,
-      "output": 1.554
+      "cacheRead": 0.03,
+      "input": 0.4,
+      "output": 0.8
     },
     "cloudflare-ai-gateway/huggingface/zai-org/GLM-5.3-Flash": {
       "cacheRead": 0.041,
@@ -11383,11 +11387,6 @@
       "input": 0.192,
       "output": 15.9
     },
-    "cloudflare-ai-gateway/openrouter/~moonshotai/kimi-latest:tee": {
-      "cacheRead": 0.17411,
-      "input": 2.3,
-      "output": 12
-    },
     "cloudflare-ai-gateway/openrouter/~moonshotai/kimi-pro-latest": {
       "cacheRead": 0.15,
       "input": 0.3,
@@ -12069,8 +12068,8 @@
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.001,
-      "input": 0.031,
-      "output": 0.184
+      "input": 0.026000000000000002,
+      "output": 0.151
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
       "cacheRead": 0.0021000000000000003,
@@ -12674,6 +12673,11 @@
       "input": 0.029,
       "output": 0.03
     },
+    "cloudflare-ai-gateway/openrouter/mistralai/mistral-nemo:tee": {
+      "cacheRead": 0.015,
+      "input": 0.03,
+      "output": 0.03
+    },
     "cloudflare-ai-gateway/openrouter/mistralai/mistral-small-24b-instruct-2501": {
       "input": 0.049999999999999996,
       "output": 0.08
@@ -12729,11 +12733,6 @@
       "cacheRead": 0.228,
       "input": 2.2800000000000002,
       "output": 11.399999999999999
-    },
-    "cloudflare-ai-gateway/openrouter/moonshotai/kimi-k3:tee": {
-      "cacheRead": 0.17411,
-      "input": 2.3,
-      "output": 12
     },
     "cloudflare-ai-gateway/openrouter/moonshotai/kimi-k3.1-pro": {
       "cacheRead": 0.15,
@@ -14564,6 +14563,11 @@
       "input": 0.15,
       "output": 0.6
     },
+    "cloudflare-ai-gateway/openrouter/qwen/qwen3-vl-30b-a3b-instruct:tee": {
+      "cacheRead": 0.08499999999999999,
+      "input": 0.16999999999999998,
+      "output": 0.65
+    },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3-vl-8b-instruct": {
       "cacheRead": 0.12,
       "input": 0.25,
@@ -15510,7 +15514,7 @@
     },
     "cloudflare-ai-gateway/qwen-token-plan/mindlab/macaron-v1.1-venti-max": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -15522,7 +15526,7 @@
     },
     "cloudflare-ai-gateway/qwen-token-plan/mindlab/macaron-v1.1-venti-ultra": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -16007,7 +16011,7 @@
     },
     "cloudflare-ai-gateway/qwen/mindlab/macaron-v1.1-venti-max": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -16019,7 +16023,7 @@
     },
     "cloudflare-ai-gateway/qwen/mindlab/macaron-v1.1-venti-ultra": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -20302,11 +20306,6 @@
       "input": 0.045,
       "output": 0.13499999999999998
     },
-    "deepinfra/inclusionAI/Ling-3.3-flash": {
-      "cacheRead": 0.06,
-      "input": 0.3,
-      "output": 0.9
-    },
     "deepinfra/KoboldAI/LLaMA2-13B-Tiefighter": {
       "input": 0.1,
       "output": 0.1
@@ -22467,9 +22466,9 @@
       "output": 1.75875
     },
     "huggingface/deepseek-ai/DeepSeek-V3.2": {
-      "cacheRead": 0.13,
-      "input": 0.26,
-      "output": 0.38
+      "cacheRead": 0.07,
+      "input": 0.63,
+      "output": 1.12
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Flash": {
       "cacheRead": 0.014,
@@ -22669,9 +22668,9 @@
       "output": 7.5
     },
     "huggingface/moonshotai/Kimi-K3.1-Pro": {
-      "cacheRead": 0.059,
-      "input": 0.66,
-      "output": 4.01
+      "cacheRead": 0.081,
+      "input": 0.65,
+      "output": 4.234
     },
     "huggingface/Motif-Technologies/Motif-3": {
       "cacheRead": 0.06,
@@ -22805,8 +22804,7 @@
       "output": 0.125
     },
     "huggingface/Qwen/Qwen3.6-27B": {
-      "cacheRead": 0.1,
-      "input": 0.45,
+      "input": 0.32,
       "output": 3.2
     },
     "huggingface/Qwen/Qwen3.6-35B-A3B": {
@@ -22920,9 +22918,9 @@
       "output": 1.8
     },
     "huggingface/zai-org/GLM-5.3": {
-      "cacheRead": 0.0765,
-      "input": 0.0774,
-      "output": 1.554
+      "cacheRead": 0.03,
+      "input": 0.4,
+      "output": 0.8
     },
     "huggingface/zai-org/GLM-5.3-Flash": {
       "cacheRead": 0.041,
@@ -23070,7 +23068,7 @@
     },
     "kilocode/alibaba/mindlab/macaron-v1.1-venti-max": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -23082,7 +23080,7 @@
     },
     "kilocode/alibaba/mindlab/macaron-v1.1-venti-ultra": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -28486,9 +28484,9 @@
       "output": 0.95
     },
     "kilocode/huggingface/deepseek-ai/DeepSeek-V3.2": {
-      "cacheRead": 0.13,
-      "input": 0.26,
-      "output": 0.38
+      "cacheRead": 0.07,
+      "input": 0.63,
+      "output": 1.12
     },
     "kilocode/huggingface/deepseek-ai/DeepSeek-V4-Flash": {
       "cacheRead": 0.014,
@@ -28688,9 +28686,9 @@
       "output": 7.5
     },
     "kilocode/huggingface/moonshotai/Kimi-K3.1-Pro": {
-      "cacheRead": 0.059,
-      "input": 0.66,
-      "output": 4.01
+      "cacheRead": 0.081,
+      "input": 0.65,
+      "output": 4.234
     },
     "kilocode/huggingface/Motif-Technologies/Motif-3": {
       "cacheRead": 0.06,
@@ -28829,8 +28827,7 @@
       "output": 0.125
     },
     "kilocode/huggingface/Qwen/Qwen3.6-27B": {
-      "cacheRead": 0.1,
-      "input": 0.45,
+      "input": 0.32,
       "output": 3.2
     },
     "kilocode/huggingface/Qwen/Qwen3.6-35B-A3B": {
@@ -28944,9 +28941,9 @@
       "output": 1.8
     },
     "kilocode/huggingface/zai-org/GLM-5.3": {
-      "cacheRead": 0.0765,
-      "input": 0.0774,
-      "output": 1.554
+      "cacheRead": 0.03,
+      "input": 0.4,
+      "output": 0.8
     },
     "kilocode/huggingface/zai-org/GLM-5.3-Flash": {
       "cacheRead": 0.041,
@@ -31045,11 +31042,6 @@
       "input": 0.192,
       "output": 15.9
     },
-    "kilocode/openrouter/~moonshotai/kimi-latest:tee": {
-      "cacheRead": 0.17411,
-      "input": 2.3,
-      "output": 12
-    },
     "kilocode/openrouter/~moonshotai/kimi-pro-latest": {
       "cacheRead": 0.15,
       "input": 0.3,
@@ -31731,8 +31723,8 @@
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.001,
-      "input": 0.031,
-      "output": 0.184
+      "input": 0.026000000000000002,
+      "output": 0.151
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
       "cacheRead": 0.0021000000000000003,
@@ -32336,6 +32328,11 @@
       "input": 0.029,
       "output": 0.03
     },
+    "kilocode/openrouter/mistralai/mistral-nemo:tee": {
+      "cacheRead": 0.015,
+      "input": 0.03,
+      "output": 0.03
+    },
     "kilocode/openrouter/mistralai/mistral-small-24b-instruct-2501": {
       "input": 0.049999999999999996,
       "output": 0.08
@@ -32391,11 +32388,6 @@
       "cacheRead": 0.228,
       "input": 2.2800000000000002,
       "output": 11.399999999999999
-    },
-    "kilocode/openrouter/moonshotai/kimi-k3:tee": {
-      "cacheRead": 0.17411,
-      "input": 2.3,
-      "output": 12
     },
     "kilocode/openrouter/moonshotai/kimi-k3.1-pro": {
       "cacheRead": 0.15,
@@ -34226,6 +34218,11 @@
       "input": 0.15,
       "output": 0.6
     },
+    "kilocode/openrouter/qwen/qwen3-vl-30b-a3b-instruct:tee": {
+      "cacheRead": 0.08499999999999999,
+      "input": 0.16999999999999998,
+      "output": 0.65
+    },
     "kilocode/openrouter/qwen/qwen3-vl-8b-instruct": {
       "cacheRead": 0.12,
       "input": 0.25,
@@ -35197,7 +35194,7 @@
     },
     "kilocode/qwen-token-plan/mindlab/macaron-v1.1-venti-max": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -35209,7 +35206,7 @@
     },
     "kilocode/qwen-token-plan/mindlab/macaron-v1.1-venti-ultra": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -35694,7 +35691,7 @@
     },
     "kilocode/qwen/mindlab/macaron-v1.1-venti-max": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -35706,7 +35703,7 @@
     },
     "kilocode/qwen/mindlab/macaron-v1.1-venti-ultra": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -41974,11 +41971,6 @@
       "input": 0.192,
       "output": 15.9
     },
-    "openrouter/~moonshotai/kimi-latest:tee": {
-      "cacheRead": 0.17411,
-      "input": 2.3,
-      "output": 12
-    },
     "openrouter/~moonshotai/kimi-pro-latest": {
       "cacheRead": 0.15,
       "input": 0.3,
@@ -42660,8 +42652,8 @@
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.001,
-      "input": 0.031,
-      "output": 0.184
+      "input": 0.026000000000000002,
+      "output": 0.151
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
       "cacheRead": 0.0021000000000000003,
@@ -43265,6 +43257,11 @@
       "input": 0.029,
       "output": 0.03
     },
+    "openrouter/mistralai/mistral-nemo:tee": {
+      "cacheRead": 0.015,
+      "input": 0.03,
+      "output": 0.03
+    },
     "openrouter/mistralai/mistral-small-24b-instruct-2501": {
       "input": 0.049999999999999996,
       "output": 0.08
@@ -43320,11 +43317,6 @@
       "cacheRead": 0.228,
       "input": 2.2800000000000002,
       "output": 11.399999999999999
-    },
-    "openrouter/moonshotai/kimi-k3:tee": {
-      "cacheRead": 0.17411,
-      "input": 2.3,
-      "output": 12
     },
     "openrouter/moonshotai/kimi-k3.1-pro": {
       "cacheRead": 0.15,
@@ -45155,6 +45147,11 @@
       "input": 0.15,
       "output": 0.6
     },
+    "openrouter/qwen/qwen3-vl-30b-a3b-instruct:tee": {
+      "cacheRead": 0.08499999999999999,
+      "input": 0.16999999999999998,
+      "output": 0.65
+    },
     "openrouter/qwen/qwen3-vl-8b-instruct": {
       "cacheRead": 0.12,
       "input": 0.25,
@@ -46075,7 +46072,7 @@
     },
     "qwen-token-plan/mindlab/macaron-v1.1-venti-max": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -46087,7 +46084,7 @@
     },
     "qwen-token-plan/mindlab/macaron-v1.1-venti-ultra": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -46461,7 +46458,7 @@
     },
     "qwen/mindlab/macaron-v1.1-venti-max": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -46473,7 +46470,7 @@
     },
     "qwen/mindlab/macaron-v1.1-venti-ultra": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -49568,7 +49565,7 @@
     },
     "vercel-ai-gateway/alibaba/mindlab/macaron-v1.1-venti-max": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -49580,7 +49577,7 @@
     },
     "vercel-ai-gateway/alibaba/mindlab/macaron-v1.1-venti-ultra": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -54838,9 +54835,9 @@
       "output": 0.95
     },
     "vercel-ai-gateway/huggingface/deepseek-ai/DeepSeek-V3.2": {
-      "cacheRead": 0.13,
-      "input": 0.26,
-      "output": 0.38
+      "cacheRead": 0.07,
+      "input": 0.63,
+      "output": 1.12
     },
     "vercel-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Flash": {
       "cacheRead": 0.014,
@@ -55040,9 +55037,9 @@
       "output": 7.5
     },
     "vercel-ai-gateway/huggingface/moonshotai/Kimi-K3.1-Pro": {
-      "cacheRead": 0.059,
-      "input": 0.66,
-      "output": 4.01
+      "cacheRead": 0.081,
+      "input": 0.65,
+      "output": 4.234
     },
     "vercel-ai-gateway/huggingface/Motif-Technologies/Motif-3": {
       "cacheRead": 0.06,
@@ -55181,8 +55178,7 @@
       "output": 0.125
     },
     "vercel-ai-gateway/huggingface/Qwen/Qwen3.6-27B": {
-      "cacheRead": 0.1,
-      "input": 0.45,
+      "input": 0.32,
       "output": 3.2
     },
     "vercel-ai-gateway/huggingface/Qwen/Qwen3.6-35B-A3B": {
@@ -55296,9 +55292,9 @@
       "output": 1.8
     },
     "vercel-ai-gateway/huggingface/zai-org/GLM-5.3": {
-      "cacheRead": 0.0765,
-      "input": 0.0774,
-      "output": 1.554
+      "cacheRead": 0.03,
+      "input": 0.4,
+      "output": 0.8
     },
     "vercel-ai-gateway/huggingface/zai-org/GLM-5.3-Flash": {
       "cacheRead": 0.041,
@@ -57399,11 +57395,6 @@
       "input": 0.192,
       "output": 15.9
     },
-    "vercel-ai-gateway/openrouter/~moonshotai/kimi-latest:tee": {
-      "cacheRead": 0.17411,
-      "input": 2.3,
-      "output": 12
-    },
     "vercel-ai-gateway/openrouter/~moonshotai/kimi-pro-latest": {
       "cacheRead": 0.15,
       "input": 0.3,
@@ -58085,8 +58076,8 @@
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.001,
-      "input": 0.031,
-      "output": 0.184
+      "input": 0.026000000000000002,
+      "output": 0.151
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
       "cacheRead": 0.0021000000000000003,
@@ -58690,6 +58681,11 @@
       "input": 0.029,
       "output": 0.03
     },
+    "vercel-ai-gateway/openrouter/mistralai/mistral-nemo:tee": {
+      "cacheRead": 0.015,
+      "input": 0.03,
+      "output": 0.03
+    },
     "vercel-ai-gateway/openrouter/mistralai/mistral-small-24b-instruct-2501": {
       "input": 0.049999999999999996,
       "output": 0.08
@@ -58745,11 +58741,6 @@
       "cacheRead": 0.228,
       "input": 2.2800000000000002,
       "output": 11.399999999999999
-    },
-    "vercel-ai-gateway/openrouter/moonshotai/kimi-k3:tee": {
-      "cacheRead": 0.17411,
-      "input": 2.3,
-      "output": 12
     },
     "vercel-ai-gateway/openrouter/moonshotai/kimi-k3.1-pro": {
       "cacheRead": 0.15,
@@ -60580,6 +60571,11 @@
       "input": 0.15,
       "output": 0.6
     },
+    "vercel-ai-gateway/openrouter/qwen/qwen3-vl-30b-a3b-instruct:tee": {
+      "cacheRead": 0.08499999999999999,
+      "input": 0.16999999999999998,
+      "output": 0.65
+    },
     "vercel-ai-gateway/openrouter/qwen/qwen3-vl-8b-instruct": {
       "cacheRead": 0.12,
       "input": 0.25,
@@ -61543,7 +61539,7 @@
     },
     "vercel-ai-gateway/qwen-token-plan/mindlab/macaron-v1.1-venti-max": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -61555,7 +61551,7 @@
     },
     "vercel-ai-gateway/qwen-token-plan/mindlab/macaron-v1.1-venti-ultra": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -62040,7 +62036,7 @@
     },
     "vercel-ai-gateway/qwen/mindlab/macaron-v1.1-venti-max": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -62052,7 +62048,7 @@
     },
     "vercel-ai-gateway/qwen/mindlab/macaron-v1.1-venti-ultra": {
       "cacheRead": 0.2,
-      "cacheWrite": 0.2,
+      "cacheWrite": 4,
       "input": 4,
       "output": 20
     },
@@ -67757,10 +67753,10 @@
         {
           "contextWindow": 131072,
           "cost": {
-            "cacheRead": 0.09999999999999998,
+            "cacheRead": 0.13,
             "cacheWrite": 0,
-            "input": 1,
-            "output": 1
+            "input": 0.26,
+            "output": 0.42
           },
           "id": "deepseek-ai/DeepSeek-V3.2-TEE",
           "input": [
@@ -68983,6 +68979,23 @@
           ],
           "maxTokens": 32768,
           "name": "Ling 3.2 Flash",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 262144,
+          "cost": {
+            "cacheRead": 0.06,
+            "cacheWrite": 0,
+            "input": 0.3,
+            "output": 0.9
+          },
+          "id": "inclusionAI/Ling-3.3-flash",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 262144,
+          "name": "Ling 3.3 Flash",
           "reasoning": true
         },
         {
@@ -73224,7 +73237,9 @@
           ],
           "maxTokens": 65535,
           "name": "MoonshotAI: Kimi Latest (TEE)",
-          "reasoning": true
+          "reasoning": true,
+          "status": "deprecated",
+          "statusReason": "kilocode no longer lists this model in its public model inventory."
         },
         {
           "contextWindow": 1048576,
@@ -73246,10 +73261,10 @@
         {
           "contextWindow": 1048576,
           "cost": {
-            "cacheRead": 0.4,
+            "cacheRead": 0.2,
             "cacheWrite": 0,
-            "input": 4,
-            "output": 20
+            "input": 2,
+            "output": 10
           },
           "id": "~moonshotai/kimi-pro-latest:tee",
           "input": [
@@ -76009,6 +76024,22 @@
           "reasoning": false
         },
         {
+          "contextWindow": 131072,
+          "cost": {
+            "cacheRead": 0.015,
+            "cacheWrite": 0,
+            "input": 0.03,
+            "output": 0.03
+          },
+          "id": "mistralai/mistral-nemo:tee",
+          "input": [
+            "text"
+          ],
+          "maxTokens": 65536,
+          "name": "Mistral: Mistral Nemo (TEE)",
+          "reasoning": false
+        },
+        {
           "contextWindow": 262144,
           "cost": {
             "cacheRead": 0.015,
@@ -76210,7 +76241,9 @@
           ],
           "maxTokens": 65535,
           "name": "MoonshotAI: Kimi K3 (TEE)",
-          "reasoning": true
+          "reasoning": true,
+          "status": "deprecated",
+          "statusReason": "kilocode no longer lists this model in its public model inventory."
         },
         {
           "contextWindow": 1048576,
@@ -76249,10 +76282,10 @@
         {
           "contextWindow": 1048576,
           "cost": {
-            "cacheRead": 0.4,
+            "cacheRead": 0.2,
             "cacheWrite": 0,
-            "input": 4,
-            "output": 20
+            "input": 2,
+            "output": 10
           },
           "id": "moonshotai/kimi-k3.1-pro:tee",
           "input": [
@@ -78173,6 +78206,22 @@
           "reasoning": false
         },
         {
+          "contextWindow": 262144,
+          "cost": {
+            "cacheRead": 0.05,
+            "cacheWrite": 0,
+            "input": 0.1,
+            "output": 0.32
+          },
+          "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+          "input": [
+            "text"
+          ],
+          "maxTokens": 65536,
+          "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+          "reasoning": false
+        },
+        {
           "contextWindow": 128000,
           "cost": {
             "cacheRead": 0,
@@ -78255,6 +78304,22 @@
         {
           "contextWindow": 262144,
           "cost": {
+            "cacheRead": 0.0495,
+            "cacheWrite": 0,
+            "input": 0.11,
+            "output": 0.8
+          },
+          "id": "qwen/qwen3-coder-next:tee",
+          "input": [
+            "text"
+          ],
+          "maxTokens": 65536,
+          "name": "Qwen: Qwen3 Coder Next (TEE)",
+          "reasoning": false
+        },
+        {
+          "contextWindow": 262144,
+          "cost": {
             "cacheRead": 0,
             "cacheWrite": 0,
             "input": 0.09,
@@ -78298,8 +78363,25 @@
             "text",
             "image"
           ],
-          "maxTokens": 32768,
+          "maxTokens": 65536,
           "name": "Qwen3 VL 30B A3B Instruct",
+          "reasoning": false
+        },
+        {
+          "contextWindow": 262144,
+          "cost": {
+            "cacheRead": 0.085,
+            "cacheWrite": 0,
+            "input": 0.17,
+            "output": 0.65
+          },
+          "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 65536,
+          "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
           "reasoning": false
         },
         {
@@ -92329,7 +92411,9 @@
           ],
           "maxTokens": 128000,
           "name": "Claude Opus 4.8 (Fast)",
-          "reasoning": true
+          "reasoning": true,
+          "status": "deprecated",
+          "statusReason": "vercel-ai-gateway no longer lists this model in its public model inventory."
         },
         {
           "contextWindow": 1000000,
@@ -98833,5 +98917,5 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "2684286b947e4d52b38682e6ee15e7c21a92e7f5"
+  "sourceCommit": "174055317bf96a75969caa0024e1693af1579b7a"
 }
