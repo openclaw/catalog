@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798245699973,
+  "generatedAt": 1798259271325,
   "models": [
     {
       "id": "abliterated-model",
@@ -2050,6 +2050,28 @@
       "reasoning": true
     },
     {
+      "id": "moonshotai/Kimi-K3.1-Pro-TEE",
+      "provider": "chutes",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65535,
+      "name": "Kimi K3.1 Pro TEE",
+      "pricing": {
+        "cacheRead": 0.19999999999999996,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 2,
+        "output": 10,
+        "source": "chutes",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE",
       "provider": "chutes",
       "contextWindow": 262144,
@@ -2280,6 +2302,28 @@
         "currency": "USD",
         "input": 0.0306,
         "output": 0.1223,
+        "source": "chutes",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "tencent/Hy4.1-Flash-TEE",
+      "provider": "chutes",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 65536,
+      "name": "Hy4.1 Flash TEE",
+      "pricing": {
+        "cacheRead": 0.014999999999999996,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.15,
+        "output": 0.6,
         "source": "chutes",
         "status": "known",
         "unit": "million_tokens"
@@ -10920,7 +10964,7 @@
       "maxTokens": 131072,
       "name": "Gemma 4 31B IT",
       "pricing": {
-        "cacheRead": 0.034,
+        "cacheRead": 0.044,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.14,
@@ -15248,11 +15292,11 @@
       "maxTokens": 65536,
       "name": "Qwen3.5 397B-A17B",
       "pricing": {
-        "cacheRead": 0.22,
+        "cacheRead": 0.3,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.45,
-        "output": 3,
+        "input": 0.5,
+        "output": 3.6,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -16989,7 +17033,7 @@
     {
       "id": "z-ai/glm-5",
       "provider": "kilocode",
-      "contextWindow": 202800,
+      "contextWindow": 202752,
       "input": [
         "text"
       ],
@@ -17031,7 +17075,7 @@
     {
       "id": "z-ai/glm-5.1",
       "provider": "kilocode",
-      "contextWindow": 204800,
+      "contextWindow": 202752,
       "input": [
         "text"
       ],
@@ -28952,6 +28996,28 @@
       "reasoning": true
     },
     {
+      "id": "kimi-k3-2-flash",
+      "provider": "venice",
+      "contextWindow": 1000000,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 131072,
+      "name": "Kimi K3.2 Flash",
+      "pricing": {
+        "cacheRead": 0.006,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 0.3,
+        "output": 1.2,
+        "source": "venice",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "kimi-k3-fast-api",
       "provider": "venice",
       "contextWindow": 1000000,
@@ -39977,18 +40043,6 @@
       "output": 25,
       "source": "modelsDev"
     },
-    "chutes/moonshotai/Kimi-K3.1-Pro-TEE": {
-      "cacheRead": 0.19999999999999996,
-      "input": 2,
-      "output": 10,
-      "source": "chutes"
-    },
-    "chutes/tencent/Hy4.1-Flash-TEE": {
-      "cacheRead": 0.014999999999999996,
-      "input": 0.15,
-      "output": 0.6,
-      "source": "chutes"
-    },
     "deepinfra/allenai/Olmo-3.1-32B-Instruct": {
       "input": 0.2,
       "output": 0.6,
@@ -43801,8 +43855,8 @@
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.001,
-      "input": 0.027,
-      "output": 0.16299999999999998,
+      "input": 0.026000000000000002,
+      "output": 0.151,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -44420,9 +44474,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -48442,12 +48496,6 @@
         }
       ]
     },
-    "venice/kimi-k3-2-flash": {
-      "cacheRead": 0.006,
-      "input": 0.3,
-      "output": 1.2,
-      "source": "venice"
-    },
     "venice/openai-gpt-4o-2024-11-20": {
       "cacheRead": 1.25,
       "input": 2.5,
@@ -48690,6 +48738,7 @@
         "deepseek-ai/DeepSeek-V4.1-Flash",
         "Qwen/Qwen4-Max",
         "zai-org/GLM-5.4",
+        "moonshotai/Kimi-K3.1-Pro-TEE",
         "deepseek-ai/DeepSeek-V4-Pro",
         "Qwen/Qwen3.8-27B-TEE"
       ]
@@ -48794,6 +48843,7 @@
         "qwen/qwen4-max",
         "z-ai/glm-5.4",
         "moonshotai/kimi-k3.1-pro",
+        "moonshotai/kimi-k3.2-flash",
         "anthropic/claude-haiku-5.5",
         "deepseek/deepseek-v4-pro",
         "stepfun/step-5",
@@ -49034,6 +49084,7 @@
         "qwen-4-max",
         "z-ai-glm-5-4",
         "kimi-k3-1-pro",
+        "kimi-k3-2-flash",
         "claude-haiku-5-5",
         "deepseek-v4-pro-0813",
         "z-ai-glm-5-3-flash",
@@ -49066,6 +49117,7 @@
         "alibaba/qwen4-max",
         "zai/glm-5.4",
         "moonshotai/kimi-k3.1-pro",
+        "moonshotai/kimi-k3.2-flash",
         "anthropic/claude-haiku-5.5",
         "deepseek/deepseek-v4-pro",
         "stepfun/step-5",
@@ -49098,6 +49150,7 @@
         "deepseek-v4.1-flash",
         "glm-5.4",
         "kimi-k3.1-pro",
+        "kimi-k3.2-flash",
         "deepseek-v4-pro",
         "glm-5.3-flash"
       ]
@@ -49130,7 +49183,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "7fc51d68d26b0dc1357faa8d99949e693ed1d574",
+  "sourceCommit": "19e05eb3a4fde0270ff390570d50eafa6abc2428",
   "upstreamPricing": {
     "abliteration-ai/abliterated-model": {
       "cacheRead": 0.1,
@@ -55793,15 +55846,15 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.02275,
-      "input": 0.0455,
-      "output": 0.221,
+      "cacheRead": 0.028125,
+      "input": 0.05625,
+      "output": 0.16875,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
-      "cacheRead": 0.034,
-      "input": 0.069,
-      "output": 0.115,
+      "cacheRead": 0.044,
+      "input": 0.089,
+      "output": 0.148,
       "source": "modelsDev"
     },
     "huggingface/Gryphe/MythoMax-L2-13b": {
@@ -55958,9 +56011,9 @@
       "source": "modelsDev"
     },
     "huggingface/moonshotai/Kimi-K3.1-Pro": {
-      "cacheRead": 0.0793,
-      "input": 0.91,
-      "output": 4.925,
+      "cacheRead": 0.071,
+      "input": 0.82,
+      "output": 4.6,
       "source": "modelsDev"
     },
     "huggingface/Motif-Technologies/Motif-3": {
@@ -56281,9 +56334,9 @@
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.4": {
-      "cacheRead": 0.221,
-      "input": 1.19,
-      "output": 3.74,
+      "cacheRead": 0.18,
+      "input": 0.5,
+      "output": 1.9,
       "source": "modelsDev"
     },
     "kimi-coding/kimi-k2.6": {
@@ -60077,8 +60130,8 @@
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.001,
-      "input": 0.027,
-      "output": 0.16299999999999998,
+      "input": 0.026000000000000002,
+      "output": 0.151,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -60696,9 +60749,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
