@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798230366350,
+  "generatedAt": 1798245699973,
   "models": [
     {
       "id": "abliterated-model",
@@ -41301,6 +41301,18 @@
       "output": 25,
       "source": "modelsDev"
     },
+    "chutes/moonshotai/Kimi-K3.1-Pro-TEE": {
+      "cacheRead": 0.19999999999999996,
+      "input": 2,
+      "output": 10,
+      "source": "chutes"
+    },
+    "chutes/tencent/Hy4.1-Flash-TEE": {
+      "cacheRead": 0.014999999999999996,
+      "input": 0.15,
+      "output": 0.6,
+      "source": "chutes"
+    },
     "deepinfra/allenai/Olmo-3.1-32B-Instruct": {
       "input": 0.2,
       "output": 0.6,
@@ -45088,9 +45100,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.0111,
-      "input": 0.04,
-      "output": 0.3,
+      "cacheRead": 0.0025,
+      "input": 0.045,
+      "output": 0.25,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -45113,8 +45125,8 @@
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.001,
-      "input": 0.028,
-      "output": 0.16799999999999998,
+      "input": 0.027,
+      "output": 0.16299999999999998,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -45525,9 +45537,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.034,
-      "input": 0.06899999999999999,
-      "output": 0.11499999999999999,
+      "cacheRead": 0.044,
+      "input": 0.08900000000000001,
+      "output": 0.148,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it:tee": {
@@ -47880,9 +47892,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-397b-a17b": {
-      "cacheRead": 0.22,
-      "input": 0.44999999999999996,
-      "output": 3,
+      "cacheRead": 0.3,
+      "input": 0.5,
+      "output": 3.5999999999999996,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
@@ -49754,6 +49766,12 @@
         }
       ]
     },
+    "venice/kimi-k3-2-flash": {
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2,
+      "source": "venice"
+    },
     "venice/openai-gpt-4o-2024-11-20": {
       "cacheRead": 1.25,
       "input": 2.5,
@@ -50450,7 +50468,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "6e37761ef65615288e99fad9b0802f9aaa2b5087",
+  "sourceCommit": "7fc51d68d26b0dc1357faa8d99949e693ed1d574",
   "upstreamPricing": {
     "abliteration-ai/abliterated-model": {
       "cacheRead": 0.1,
@@ -61372,9 +61390,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-      "cacheRead": 0.0111,
-      "input": 0.04,
-      "output": 0.3,
+      "cacheRead": 0.0025,
+      "input": 0.045,
+      "output": 0.25,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -61397,8 +61415,8 @@
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.001,
-      "input": 0.028,
-      "output": 0.16799999999999998,
+      "input": 0.027,
+      "output": 0.16299999999999998,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -61809,9 +61827,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.034,
-      "input": 0.06899999999999999,
-      "output": 0.11499999999999999,
+      "cacheRead": 0.044,
+      "input": 0.08900000000000001,
+      "output": 0.148,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it:tee": {
@@ -64164,9 +64182,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-397b-a17b": {
-      "cacheRead": 0.22,
-      "input": 0.44999999999999996,
-      "output": 3,
+      "cacheRead": 0.3,
+      "input": 0.5,
+      "output": 3.5999999999999996,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
