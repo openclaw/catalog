@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798288175835,
+  "generatedAt": 1798302402088,
   "models": [
     {
       "id": "abliterated-model",
@@ -1785,12 +1785,16 @@
       "maxTokens": 65536,
       "name": "DeepSeek V3.2 TEE",
       "pricing": {
+        "cacheRead": 0.09999999999999998,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1,
+        "output": 1,
         "source": "chutes",
-        "status": "unavailable"
+        "status": "known",
+        "unit": "million_tokens"
       },
-      "reasoning": true,
-      "status": "deprecated",
-      "statusReason": "chutes no longer lists this model in its public model inventory."
+      "reasoning": true
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -10106,7 +10110,7 @@
       "input": [
         "text"
       ],
-      "maxTokens": 384000,
+      "maxTokens": 393216,
       "name": "DeepSeek V4 Pro",
       "pricing": {
         "cacheRead": 0.132,
@@ -40065,6 +40069,30 @@
       "output": 25,
       "source": "modelsDev"
     },
+    "chutes/mistralai/Mistral-Nemo-Instruct-2407-TEE": {
+      "cacheRead": 0.015,
+      "input": 0.03,
+      "output": 0.03,
+      "source": "chutes"
+    },
+    "chutes/Qwen/Qwen3-30B-A3B-Instruct-2507-TEE": {
+      "cacheRead": 0.05,
+      "input": 0.1,
+      "output": 0.32,
+      "source": "chutes"
+    },
+    "chutes/Qwen/Qwen3-Coder-Next-TEE": {
+      "cacheRead": 0.049499999999999995,
+      "input": 0.11,
+      "output": 0.8,
+      "source": "chutes"
+    },
+    "chutes/Qwen/Qwen3-VL-30B-A3B-Instruct-TEE": {
+      "cacheRead": 0.085,
+      "input": 0.17,
+      "output": 0.65,
+      "source": "chutes"
+    },
     "deepinfra/allenai/Olmo-3.1-32B-Instruct": {
       "input": 0.2,
       "output": 0.6,
@@ -43110,9 +43138,9 @@
       "source": "openRouter"
     },
     "openrouter/~moonshotai/kimi-pro-latest:tee": {
-      "cacheRead": 0.39999999999999997,
-      "input": 4,
-      "output": 20,
+      "cacheRead": 0.19999999999999998,
+      "input": 2,
+      "output": 10,
       "source": "openRouter"
     },
     "openrouter/~openai/gpt-astra-latest": {
@@ -43327,8 +43355,8 @@
     },
     "openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
-      "input": 0.48500000000000004,
-      "output": 1.466,
+      "input": 0.5,
+      "output": 1.286,
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0:tee": {
@@ -43877,8 +43905,8 @@
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.001,
-      "input": 0.026000000000000002,
-      "output": 0.151,
+      "input": 0.031,
+      "output": 0.184,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -44496,9 +44524,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -44675,9 +44703,9 @@
       "source": "openRouter"
     },
     "openrouter/moonshotai/kimi-k3.1-pro:tee": {
-      "cacheRead": 0.39999999999999997,
-      "input": 4,
-      "output": 20,
+      "cacheRead": 0.19999999999999998,
+      "input": 2,
+      "output": 10,
       "source": "openRouter"
     },
     "openrouter/moonshotai/kimi-k3.2-flash": {
@@ -46538,6 +46566,12 @@
       "output": 0.3,
       "source": "openRouter"
     },
+    "openrouter/qwen/qwen3-30b-a3b-instruct-2507:tee": {
+      "cacheRead": 0.049999999999999996,
+      "input": 0.09999999999999999,
+      "output": 0.32,
+      "source": "openRouter"
+    },
     "openrouter/qwen/qwen3-32b": {
       "input": 0.08,
       "output": 0.28,
@@ -46595,6 +46629,12 @@
     "openrouter/qwen/qwen3-coder-next": {
       "cacheRead": 0.07,
       "input": 0.12,
+      "output": 0.7999999999999999,
+      "source": "openRouter"
+    },
+    "openrouter/qwen/qwen3-coder-next:tee": {
+      "cacheRead": 0.0495,
+      "input": 0.11,
       "output": 0.7999999999999999,
       "source": "openRouter"
     },
@@ -49210,7 +49250,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "006622e17302ad25b8708dc0c566b7313546a67a",
+  "sourceCommit": "2684286b947e4d52b38682e6ee15e7c21a92e7f5",
   "upstreamPricing": {
     "abliteration-ai/abliterated-model": {
       "cacheRead": 0.1,
@@ -55823,9 +55863,9 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
-      "cacheRead": 0.045,
-      "input": 0.8,
-      "output": 2.4,
+      "cacheRead": 0.1,
+      "input": 1.3,
+      "output": 2.6,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4.1-Flash": {
@@ -55950,9 +55990,9 @@
       "source": "modelsDev"
     },
     "huggingface/meta-models/Muse-Glimmer-1.5-30B": {
-      "cacheRead": 0.035,
-      "input": 0.25,
-      "output": 1.1,
+      "cacheRead": 0.039,
+      "input": 0.29,
+      "output": 1.2,
       "source": "modelsDev"
     },
     "huggingface/meta-models/Muse-Glimmer-30B": {
@@ -56113,8 +56153,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-14B": {
-      "input": 0.17,
-      "output": 0.34,
+      "input": 0.12,
+      "output": 0.24,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3-235B-A22B-Instruct-2507": {
@@ -56211,7 +56251,8 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.6-27B": {
-      "input": 0.32,
+      "cacheRead": 0.1,
+      "input": 0.45,
       "output": 3.2,
       "source": "modelsDev"
     },
@@ -56343,15 +56384,15 @@
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.2": {
-      "cacheRead": 0.1,
-      "input": 0.55,
+      "cacheRead": 0.105,
+      "input": 0.5625,
       "output": 1.8,
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.3": {
-      "cacheRead": 0.03,
-      "input": 0.4,
-      "output": 0.8,
+      "cacheRead": 0.0765,
+      "input": 0.0774,
+      "output": 1.554,
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.3-Flash": {
@@ -59390,9 +59431,9 @@
       "source": "openRouter"
     },
     "openrouter/~moonshotai/kimi-pro-latest:tee": {
-      "cacheRead": 0.39999999999999997,
-      "input": 4,
-      "output": 20,
+      "cacheRead": 0.19999999999999998,
+      "input": 2,
+      "output": 10,
       "source": "openRouter"
     },
     "openrouter/~openai/gpt-astra-latest": {
@@ -59607,8 +59648,8 @@
     },
     "openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
-      "input": 0.48500000000000004,
-      "output": 1.466,
+      "input": 0.5,
+      "output": 1.286,
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0:tee": {
@@ -60157,8 +60198,8 @@
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.001,
-      "input": 0.026000000000000002,
-      "output": 0.151,
+      "input": 0.031,
+      "output": 0.184,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -60776,9 +60817,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -60955,9 +60996,9 @@
       "source": "openRouter"
     },
     "openrouter/moonshotai/kimi-k3.1-pro:tee": {
-      "cacheRead": 0.39999999999999997,
-      "input": 4,
-      "output": 20,
+      "cacheRead": 0.19999999999999998,
+      "input": 2,
+      "output": 10,
       "source": "openRouter"
     },
     "openrouter/moonshotai/kimi-k3.2-flash": {
@@ -62818,6 +62859,12 @@
       "output": 0.3,
       "source": "openRouter"
     },
+    "openrouter/qwen/qwen3-30b-a3b-instruct-2507:tee": {
+      "cacheRead": 0.049999999999999996,
+      "input": 0.09999999999999999,
+      "output": 0.32,
+      "source": "openRouter"
+    },
     "openrouter/qwen/qwen3-32b": {
       "input": 0.08,
       "output": 0.28,
@@ -62875,6 +62922,12 @@
     "openrouter/qwen/qwen3-coder-next": {
       "cacheRead": 0.07,
       "input": 0.12,
+      "output": 0.7999999999999999,
+      "source": "openRouter"
+    },
+    "openrouter/qwen/qwen3-coder-next:tee": {
+      "cacheRead": 0.0495,
+      "input": 0.11,
       "output": 0.7999999999999999,
       "source": "openRouter"
     },
