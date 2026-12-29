@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798547527636,
+  "generatedAt": 1798561696206,
   "models": [
     {
       "id": "abliterated-model",
@@ -11518,7 +11518,7 @@
       "maxTokens": 131072,
       "name": "Gemma 4 31B IT",
       "pricing": {
-        "cacheRead": 0.041,
+        "cacheRead": 0.042,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.14,
@@ -16437,12 +16437,12 @@
     {
       "id": "qwen/qwen4-35b-a3b:tee",
       "provider": "kilocode",
-      "contextWindow": 1048576,
+      "contextWindow": 262144,
       "input": [
         "text",
         "image"
       ],
-      "maxTokens": 235929,
+      "maxTokens": 262144,
       "name": "Qwen: Qwen4 35B A3B (TEE)",
       "pricing": {
         "cacheRead": 0.00145,
@@ -20219,7 +20219,7 @@
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.35,
-        "output": 1.35,
+        "output": 1.4,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -40375,6 +40375,29 @@
       "reasoning": true
     },
     {
+      "id": "kimi-k3-2-flash-261221",
+      "provider": "volcengine",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image",
+        "document"
+      ],
+      "maxTokens": 1048576,
+      "name": "Kimi K3.2 Flash",
+      "pricing": {
+        "cacheRead": 0.00598,
+        "cacheWrite": 0.29888,
+        "currency": "USD",
+        "input": 0.29888,
+        "output": 1.19553,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "ark-code-latest",
       "provider": "volcengine-plan",
       "contextWindow": 256000,
@@ -46048,9 +46071,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -50729,6 +50752,7 @@
         "deepseek-v4-1-flash-260910",
         "glm-5-4-261123",
         "kimi-k3-1-pro-261024",
+        "kimi-k3-2-flash-261221",
         "deepseek-v4-pro-260425",
         "glm-5-3-flash-260828"
       ]
@@ -50773,7 +50797,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "69a02f351c2b0ce286d5390fc236558c2f707b3a",
+  "sourceCommit": "e6926c42072f306bba48f803b0deb2c18a113f4d",
   "upstreamPricing": {
     "abliteration-ai/abliterated-model": {
       "cacheRead": 0.1,
@@ -57424,8 +57448,8 @@
     },
     "huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
       "cacheRead": 0.018,
-      "input": 0.02,
-      "output": 0.1,
+      "input": 0.05,
+      "output": 0.15,
       "source": "modelsDev"
     },
     "huggingface/dphn/Dolphin-Mistral-24B-Venice-Edition": {
@@ -57455,15 +57479,15 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.031875,
-      "input": 0.06375,
-      "output": 0.19125,
+      "cacheRead": 0.02275,
+      "input": 0.0455,
+      "output": 0.221,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
-      "cacheRead": 0.045,
-      "input": 0.09,
-      "output": 0.15,
+      "cacheRead": 0.042,
+      "input": 0.083,
+      "output": 0.139,
       "source": "modelsDev"
     },
     "huggingface/Gryphe/MythoMax-L2-13b": {
@@ -57532,8 +57556,8 @@
       "source": "modelsDev"
     },
     "huggingface/meta-models/Muse-Glimmer-1.5-30B": {
-      "cacheRead": 0.036,
-      "input": 0.27,
+      "cacheRead": 0.035,
+      "input": 0.26,
       "output": 1.08,
       "source": "modelsDev"
     },
@@ -57868,8 +57892,8 @@
     },
     "huggingface/thinkingmachines/Inkling-2-Small": {
       "cacheRead": 0.03,
-      "input": 0.15,
-      "output": 0.5,
+      "input": 0.3,
+      "output": 1,
       "source": "modelsDev"
     },
     "huggingface/tngtech/DeepSeek-TNG-R1T2-Chimera": {
@@ -58586,7 +58610,7 @@
     "novita-ai/inclusionai/ling-3.3-flash": {
       "cacheRead": 0.035,
       "input": 0.35,
-      "output": 1.35,
+      "output": 1.4,
       "source": "modelsDev"
     },
     "novita-ai/meta-llama/llama-3.1-8b-instruct": {
@@ -59172,7 +59196,7 @@
     "novita/inclusionai/ling-3.3-flash": {
       "cacheRead": 0.035,
       "input": 0.35,
-      "output": 1.35,
+      "output": 1.4,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
@@ -62348,9 +62372,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.015,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0075,
+      "input": 0.075,
+      "output": 0.3,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -70402,6 +70426,14 @@
       "cacheRead": 0.19463,
       "input": 1.94631,
       "output": 10.18071,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "volcengine/kimi-k3-2-flash-261221": {
+      "cacheRead": 0.00598,
+      "cacheWrite": 0.29888,
+      "input": 0.29888,
+      "output": 1.19553,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
