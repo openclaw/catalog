@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798534382631,
+  "generatedAt": 1798547527636,
   "models": [
     {
       "id": "abliterated-model",
@@ -3652,16 +3652,12 @@
       "maxTokens": 8192,
       "name": "Gemma 4 31B IT",
       "pricing": {
-        "cacheRead": 0,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.26999999999999996,
-        "output": 0.76,
         "source": "deepinfra",
-        "status": "known",
-        "unit": "million_tokens"
+        "status": "unavailable"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "deepinfra no longer lists this model in its public model inventory."
     },
     {
       "id": "inclusionAI/Ling-3.2-flash",
@@ -4096,16 +4092,12 @@
       "maxTokens": 131072,
       "name": "GPT OSS 120B",
       "pricing": {
-        "cacheRead": 0,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.2,
-        "output": 0.9500000000000001,
         "source": "deepinfra",
-        "status": "known",
-        "unit": "million_tokens"
+        "status": "unavailable"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "deepinfra no longer lists this model in its public model inventory."
     },
     {
       "id": "openai/gpt-oss-20b",
@@ -4544,11 +4536,11 @@
       "maxTokens": 262144,
       "name": "Qwen4 35B-A3B",
       "pricing": {
-        "cacheRead": 0.0030000000000000005,
+        "cacheRead": 0.0024000000000000007,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.060000000000000005,
-        "output": 0.36,
+        "input": 0.04800000000000001,
+        "output": 0.288,
         "source": "deepinfra",
         "status": "known",
         "unit": "million_tokens"
@@ -45843,9 +45835,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.032,
-      "input": 0.063,
-      "output": 0.106,
+      "cacheRead": 0.041999999999999996,
+      "input": 0.083,
+      "output": 0.13899999999999998,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it:tee": {
@@ -50781,7 +50773,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "3eb11bdff66af446d0ca7d9cc09a03c3eccb2196",
+  "sourceCommit": "69a02f351c2b0ce286d5390fc236558c2f707b3a",
   "upstreamPricing": {
     "abliteration-ai/abliterated-model": {
       "cacheRead": 0.1,
@@ -62143,9 +62135,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.032,
-      "input": 0.063,
-      "output": 0.106,
+      "cacheRead": 0.041999999999999996,
+      "input": 0.083,
+      "output": 0.13899999999999998,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it:tee": {

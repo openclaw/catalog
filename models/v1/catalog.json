@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798534382631,
+  "generatedAt": 1798547527636,
   "minVersion": "2026.7.0",
   "pricing": {
     "abliteration-ai/abliterated-model": {
@@ -12402,9 +12402,9 @@
       "output": 0.117
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.032,
-      "input": 0.063,
-      "output": 0.106
+      "cacheRead": 0.041999999999999996,
+      "input": 0.083,
+      "output": 0.13899999999999998
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-4-31b-it:tee": {
       "cacheRead": 0.05605,
@@ -32058,9 +32058,9 @@
       "output": 0.117
     },
     "kilocode/openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.032,
-      "input": 0.063,
-      "output": 0.106
+      "cacheRead": 0.041999999999999996,
+      "input": 0.083,
+      "output": 0.13899999999999998
     },
     "kilocode/openrouter/google/gemma-4-31b-it:tee": {
       "cacheRead": 0.05605,
@@ -42968,9 +42968,9 @@
       "output": 0.117
     },
     "openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.032,
-      "input": 0.063,
-      "output": 0.106
+      "cacheRead": 0.041999999999999996,
+      "input": 0.083,
+      "output": 0.13899999999999998
     },
     "openrouter/google/gemma-4-31b-it:tee": {
       "cacheRead": 0.05605,
@@ -58379,9 +58379,9 @@
       "output": 0.117
     },
     "vercel-ai-gateway/openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.032,
-      "input": 0.063,
-      "output": 0.106
+      "cacheRead": 0.041999999999999996,
+      "input": 0.083,
+      "output": 0.13899999999999998
     },
     "vercel-ai-gateway/openrouter/google/gemma-4-31b-it:tee": {
       "cacheRead": 0.05605,
@@ -68999,12 +68999,6 @@
         },
         {
           "contextWindow": 131072,
-          "cost": {
-            "cacheRead": 0,
-            "cacheWrite": 0,
-            "input": 0.26999999999999996,
-            "output": 0.76
-          },
           "id": "google/gemma-4-31B-it-Ultra",
           "input": [
             "text",
@@ -69012,7 +69006,9 @@
           ],
           "maxTokens": 8192,
           "name": "Gemma 4 31B IT",
-          "reasoning": true
+          "reasoning": true,
+          "status": "deprecated",
+          "statusReason": "deepinfra no longer lists this model in its public model inventory."
         },
         {
           "contextWindow": 262144,
@@ -69344,19 +69340,15 @@
         },
         {
           "contextWindow": 131072,
-          "cost": {
-            "cacheRead": 0,
-            "cacheWrite": 0,
-            "input": 0.2,
-            "output": 0.9500000000000001
-          },
           "id": "openai/gpt-oss-120b-Ultra",
           "input": [
             "text"
           ],
           "maxTokens": 131072,
           "name": "GPT OSS 120B",
-          "reasoning": true
+          "reasoning": true,
+          "status": "deprecated",
+          "statusReason": "deepinfra no longer lists this model in its public model inventory."
         },
         {
           "contextWindow": 131072,
@@ -69687,10 +69679,10 @@
         {
           "contextWindow": 1048576,
           "cost": {
-            "cacheRead": 0.0030000000000000005,
+            "cacheRead": 0.0024000000000000007,
             "cacheWrite": 0,
-            "input": 0.060000000000000005,
-            "output": 0.36
+            "input": 0.04800000000000001,
+            "output": 0.288
           },
           "id": "Qwen/Qwen4-35B-A3B",
           "input": [
@@ -98994,5 +98986,5 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "3eb11bdff66af446d0ca7d9cc09a03c3eccb2196"
+  "sourceCommit": "69a02f351c2b0ce286d5390fc236558c2f707b3a"
 }
