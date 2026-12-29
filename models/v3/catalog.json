@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798505501085,
+  "generatedAt": 1798519070931,
   "models": [
     {
       "id": "abliterated-model",
@@ -4641,7 +4641,9 @@
         "status": "known",
         "unit": "million_tokens"
       },
-      "reasoning": true
+      "reasoning": true,
+      "status": "deprecated",
+      "statusReason": "deepinfra no longer lists this model in its public model inventory."
     },
     {
       "id": "tencent/Hy4.1-flash",
@@ -11524,7 +11526,7 @@
       "maxTokens": 131072,
       "name": "Gemma 4 31B IT",
       "pricing": {
-        "cacheRead": 0,
+        "cacheRead": 0.04,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.14,
@@ -12464,7 +12466,7 @@
     {
       "id": "minimax/minimax-m3",
       "provider": "kilocode",
-      "contextWindow": 1048576,
+      "contextWindow": 1000000,
       "input": [
         "text",
         "image"
@@ -15537,11 +15539,11 @@
       "maxTokens": 16384,
       "name": "Qwen: Qwen3 235B A22B Instruct 2507",
       "pricing": {
-        "cacheRead": 0.05,
+        "cacheRead": 0,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.14,
-        "output": 0.8,
+        "input": 0.09,
+        "output": 0.55,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -15788,7 +15790,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 16384,
+      "maxTokens": 32768,
       "name": "Qwen3 VL 30B A3B Instruct",
       "pricing": {
         "cacheRead": 0,
@@ -17792,11 +17794,11 @@
     {
       "id": "z-ai/glm-5.2",
       "provider": "kilocode",
-      "contextWindow": 1024000,
+      "contextWindow": 1000000,
       "input": [
         "text"
       ],
-      "maxTokens": 943718,
+      "maxTokens": 128000,
       "name": "GLM-5.2",
       "pricing": {
         "cacheRead": 0.14,
@@ -42864,8 +42866,8 @@
       "source": "modelsDev"
     },
     "kilocode/cognitivecomputations/dolphin-mistral-24b-venice-edition": {
-      "input": 0.2,
-      "output": 0.9,
+      "input": 0.1,
+      "output": 0.45,
       "source": "modelsDev"
     },
     "kilocode/google/gemini-2.5-flash": {
@@ -46054,9 +46056,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
@@ -50780,7 +50782,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "70383097a78e8660e8dfa4d4c554529a0cb07883",
+  "sourceCommit": "3ac1c54a0c5dee8584acdfd225df3fc69490db64",
   "upstreamPricing": {
     "abliteration-ai/abliterated-model": {
       "cacheRead": 0.1,
@@ -57407,8 +57409,8 @@
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro": {
       "cacheRead": 0.2,
-      "input": 0.89,
-      "output": 1.5069,
+      "input": 0.85866,
+      "output": 1.5217,
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -57436,8 +57438,8 @@
       "source": "modelsDev"
     },
     "huggingface/dphn/Dolphin-Mistral-24B-Venice-Edition": {
-      "input": 0.2,
-      "output": 0.9,
+      "input": 0.1,
+      "output": 0.45,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-2-27b-it": {
@@ -57462,15 +57464,15 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.02275,
-      "input": 0.0455,
-      "output": 0.221,
+      "cacheRead": 0.031875,
+      "input": 0.06375,
+      "output": 0.19125,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
-      "cacheRead": 0.04,
-      "input": 0.08,
-      "output": 0.133,
+      "cacheRead": 0.056,
+      "input": 0.113,
+      "output": 0.189,
       "source": "modelsDev"
     },
     "huggingface/Gryphe/MythoMax-L2-13b": {
@@ -62355,9 +62357,9 @@
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m3.1-flash": {
-      "cacheRead": 0.0075,
-      "input": 0.075,
-      "output": 0.3,
+      "cacheRead": 0.015,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/minimax/minimax-m4": {
