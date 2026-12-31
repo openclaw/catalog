@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798734476205,
+  "generatedAt": 1798748823525,
   "models": [
     {
       "id": "abliterated-model",
@@ -6747,7 +6747,7 @@
       "maxTokens": 1048573,
       "name": "Kimi K3.2 Flash Flex",
       "pricing": {
-        "cacheRead": 0.003,
+        "cacheRead": 0,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.15,
@@ -9653,7 +9653,8 @@
       "provider": "kilocode",
       "contextWindow": 1048576,
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "maxTokens": 943718,
       "name": "Z.ai: GLM Latest (TEE)",
@@ -18246,6 +18247,28 @@
       "reasoning": true
     },
     {
+      "id": "z-ai/glm-5.4:tee",
+      "provider": "kilocode",
+      "contextWindow": 262144,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 131072,
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "pricing": {
+        "cacheRead": 0.25998,
+        "cacheWrite": 0,
+        "currency": "USD",
+        "input": 1.4,
+        "output": 4.4,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
       "id": "z-ai/glm-5v-turbo",
       "provider": "kilocode",
       "contextWindow": 200000,
@@ -20029,7 +20052,7 @@
         "currency": "USD",
         "input": 0.95,
         "output": 4,
-        "source": "modelsDev",
+        "source": "manifest",
         "status": "known",
         "unit": "million_tokens"
       },
@@ -20065,7 +20088,7 @@
         "currency": "USD",
         "input": 1.9,
         "output": 8,
-        "source": "modelsDev",
+        "source": "manifest",
         "status": "known",
         "unit": "million_tokens"
       },
@@ -28454,27 +28477,6 @@
       "reasoning": true
     },
     {
-      "id": "hy3-202608",
-      "provider": "tencent-tokenplan",
-      "contextWindow": 256000,
-      "input": [
-        "text"
-      ],
-      "maxTokens": 128000,
-      "name": "Hy3 (202608)",
-      "pricing": {
-        "cacheRead": 0.037429,
-        "cacheWrite": 0,
-        "currency": "USD",
-        "input": 0.149716,
-        "output": 0.598865,
-        "source": "modelsDev",
-        "status": "known",
-        "unit": "million_tokens"
-      },
-      "reasoning": true
-    },
-    {
       "id": "hy4",
       "provider": "tencent-tokenplan",
       "compat": {
@@ -28649,6 +28651,28 @@
         "currency": "USD",
         "input": 1.946312,
         "output": 10.180709,
+        "source": "modelsDev",
+        "status": "known",
+        "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "provider": "tencent-tokenplan",
+      "contextWindow": 1048576,
+      "input": [
+        "text",
+        "image"
+      ],
+      "maxTokens": 1048576,
+      "name": "Kimi K3.2 Flash",
+      "pricing": {
+        "cacheRead": 0.005992,
+        "cacheWrite": 0.299607,
+        "currency": "USD",
+        "input": 0.299607,
+        "output": 1.198429,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -43358,9 +43382,8 @@
       "source": "modelsDev"
     },
     "kilocode/google/gemma-3-4b-it": {
-      "cacheRead": 0.02,
-      "input": 0.04,
-      "output": 0.05,
+      "input": 0.05,
+      "output": 0.1,
       "source": "modelsDev"
     },
     "kilocode/gryphe/mythomax-l2-13b": {
@@ -43393,11 +43416,6 @@
     "kilocode/meta-llama/llama-guard-4-12b": {
       "input": 0.18,
       "output": 0.18,
-      "source": "modelsDev"
-    },
-    "kilocode/microsoft/phi-4": {
-      "input": 0.07,
-      "output": 0.14,
       "source": "modelsDev"
     },
     "kilocode/mistralai/mistral-small-24b-instruct-2501": {
@@ -43564,24 +43582,6 @@
       "output": 2.5,
       "source": "modelsDev"
     },
-    "kimi-coding/kimi-k2.6": {
-      "cacheRead": 0.16,
-      "input": 0.95,
-      "output": 4,
-      "source": "modelsDev"
-    },
-    "kimi-coding/kimi-k2.7-code": {
-      "cacheRead": 0.19,
-      "input": 0.95,
-      "output": 4,
-      "source": "modelsDev"
-    },
-    "kimi-coding/kimi-k2.7-code-highspeed": {
-      "cacheRead": 0.38,
-      "input": 1.9,
-      "output": 8,
-      "source": "modelsDev"
-    },
     "kimi-coding/kimi-k3": {
       "cacheRead": 0.3,
       "cacheWrite": 3,
@@ -43610,24 +43610,6 @@
       "output": 1.2,
       "source": "modelsDev"
     },
-    "kimi/kimi-k2.6": {
-      "cacheRead": 0.16,
-      "input": 0.95,
-      "output": 4,
-      "source": "modelsDev"
-    },
-    "kimi/kimi-k2.7-code": {
-      "cacheRead": 0.19,
-      "input": 0.95,
-      "output": 4,
-      "source": "modelsDev"
-    },
-    "kimi/kimi-k2.7-code-highspeed": {
-      "cacheRead": 0.38,
-      "input": 1.9,
-      "output": 8,
-      "source": "modelsDev"
-    },
     "kimi/kimi-k3": {
       "cacheRead": 0.3,
       "cacheWrite": 3,
@@ -43654,12 +43636,6 @@
       "cacheWrite": 0.3,
       "input": 0.3,
       "output": 1.2,
-      "source": "modelsDev"
-    },
-    "moonshot/kimi-k2.6": {
-      "cacheRead": 0.16,
-      "input": 0.95,
-      "output": 4,
       "source": "modelsDev"
     },
     "opencode/amazon-ergo-1.0": {
@@ -45881,9 +45857,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.002,
-      "input": 0.13,
-      "output": 0.59,
+      "cacheRead": 0.024,
+      "input": 0.049999999999999996,
+      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
@@ -46277,9 +46253,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.029,
-      "input": 0.059,
-      "output": 0.098,
+      "cacheRead": 0.039,
+      "input": 0.079,
+      "output": 0.13199999999999998,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it:tee": {
@@ -51077,6 +51053,7 @@
         "hy4",
         "glm-5.4",
         "kimi-k3.1-pro",
+        "kimi-k3.2-flash",
         "deepseek-v4-pro-0813",
         "step-5",
         "glm-5.3-flash",
@@ -51218,7 +51195,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "6bbc01ec57b101132567604536530fd1b376081d",
+  "sourceCommit": "52d3e1a7bd66c9c7e1589247cac518e03da0266a",
   "upstreamPricing": {
     "abliteration-ai/abliterated-model": {
       "cacheRead": 0.1,
@@ -55285,7 +55262,6 @@
       "source": "modelsDev"
     },
     "fireworks-ai/accounts/fireworks/routers/kimi-k3p2-flash-flex": {
-      "cacheRead": 0.003,
       "input": 0.15,
       "output": 0.6,
       "source": "modelsDev"
@@ -55859,7 +55835,6 @@
       "source": "modelsDev"
     },
     "fireworks/accounts/fireworks/routers/kimi-k3p2-flash-flex": {
-      "cacheRead": 0.003,
       "input": 0.15,
       "output": 0.6,
       "passthroughOnly": true,
@@ -57945,9 +57920,9 @@
       "source": "modelsDev"
     },
     "huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-      "cacheRead": 0.0036,
-      "input": 0.03,
-      "output": 0.1,
+      "cacheRead": 0.0091,
+      "input": 0.07,
+      "output": 0.12,
       "source": "modelsDev"
     },
     "huggingface/dphn/Dolphin-Mistral-24B-Venice-Edition": {
@@ -57977,9 +57952,9 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.02275,
-      "input": 0.0455,
-      "output": 0.221,
+      "cacheRead": 0.022,
+      "input": 0.043,
+      "output": 0.156,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
@@ -58326,9 +58301,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.8-27B": {
-      "cacheRead": 0.02,
-      "input": 0.1,
-      "output": 1.1,
+      "cacheRead": 0.027,
+      "input": 0.09,
+      "output": 1.15,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen4-35B-A3B": {
@@ -58465,24 +58440,6 @@
       "output": 0.9,
       "source": "modelsDev"
     },
-    "kimi-coding/kimi-k2.6": {
-      "cacheRead": 0.16,
-      "input": 0.95,
-      "output": 4,
-      "source": "modelsDev"
-    },
-    "kimi-coding/kimi-k2.7-code": {
-      "cacheRead": 0.19,
-      "input": 0.95,
-      "output": 4,
-      "source": "modelsDev"
-    },
-    "kimi-coding/kimi-k2.7-code-highspeed": {
-      "cacheRead": 0.38,
-      "input": 1.9,
-      "output": 8,
-      "source": "modelsDev"
-    },
     "kimi-coding/kimi-k3": {
       "cacheRead": 0.3,
       "cacheWrite": 3,
@@ -58509,24 +58466,6 @@
       "cacheWrite": 0.3,
       "input": 0.3,
       "output": 1.2,
-      "source": "modelsDev"
-    },
-    "kimi/kimi-k2.6": {
-      "cacheRead": 0.16,
-      "input": 0.95,
-      "output": 4,
-      "source": "modelsDev"
-    },
-    "kimi/kimi-k2.7-code": {
-      "cacheRead": 0.19,
-      "input": 0.95,
-      "output": 4,
-      "source": "modelsDev"
-    },
-    "kimi/kimi-k2.7-code-highspeed": {
-      "cacheRead": 0.38,
-      "input": 1.9,
-      "output": 8,
       "source": "modelsDev"
     },
     "kimi/kimi-k3": {
@@ -58894,26 +58833,6 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
-    "moonshot/kimi-k2.6": {
-      "cacheRead": 0.16,
-      "input": 0.95,
-      "output": 4,
-      "source": "modelsDev"
-    },
-    "moonshot/kimi-k2.7-code": {
-      "cacheRead": 0.19,
-      "input": 0.95,
-      "output": 4,
-      "passthroughOnly": true,
-      "source": "modelsDev"
-    },
-    "moonshot/kimi-k2.7-code-highspeed": {
-      "cacheRead": 0.38,
-      "input": 1.9,
-      "output": 8,
-      "passthroughOnly": true,
-      "source": "modelsDev"
-    },
     "moonshot/kimi-k3": {
       "cacheRead": 0.3,
       "cacheWrite": 3,
@@ -58944,26 +58863,6 @@
       "input": 0.3,
       "output": 1.2,
       "passthroughOnly": true,
-      "source": "modelsDev"
-    },
-    "moonshotai/kimi-k2.6": {
-      "cacheRead": 0.16,
-      "input": 0.95,
-      "output": 4,
-      "passthroughOnly": true,
-      "source": "modelsDev"
-    },
-    "moonshotai/kimi-k2.7-code": {
-      "cacheRead": 0.19,
-      "input": 0.95,
-      "output": 4,
-      "passthroughOnly": true,
-      "source": "modelsDev"
-    },
-    "moonshotai/kimi-k2.7-code-highspeed": {
-      "cacheRead": 0.38,
-      "input": 1.9,
-      "output": 8,
       "source": "modelsDev"
     },
     "moonshotai/kimi-k3": {
@@ -62261,9 +62160,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.002,
-      "input": 0.13,
-      "output": 0.59,
+      "cacheRead": 0.024,
+      "input": 0.049999999999999996,
+      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
@@ -62657,9 +62556,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.029,
-      "input": 0.059,
-      "output": 0.098,
+      "cacheRead": 0.039,
+      "input": 0.079,
+      "output": 0.13199999999999998,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it:tee": {
@@ -69978,12 +69877,6 @@
       "output": 4.192057,
       "source": "modelsDev"
     },
-    "tencent-token-plan/hy3-202608": {
-      "cacheRead": 0.037429,
-      "input": 0.149716,
-      "output": 0.598865,
-      "source": "modelsDev"
-    },
     "tencent-token-plan/hy4": {
       "cacheRead": 0.044915,
       "input": 0.898298,
@@ -70020,6 +69913,13 @@
       "cacheWrite": 1.946312,
       "input": 1.946312,
       "output": 10.180709,
+      "source": "modelsDev"
+    },
+    "tencent-token-plan/kimi-k3.2-flash": {
+      "cacheRead": 0.005992,
+      "cacheWrite": 0.299607,
+      "input": 0.299607,
+      "output": 1.198429,
       "source": "modelsDev"
     },
     "tencent-token-plan/mimo-v2.6-flash": {
@@ -70426,13 +70326,6 @@
       "passthroughOnly": true,
       "source": "modelsDev"
     },
-    "tencent-tokenplan/hy3-202608": {
-      "cacheRead": 0.037429,
-      "input": 0.149716,
-      "output": 0.598865,
-      "passthroughOnly": true,
-      "source": "modelsDev"
-    },
     "tencent-tokenplan/hy4": {
       "cacheRead": 0.044915,
       "input": 0.898298,
@@ -70474,6 +70367,14 @@
       "cacheWrite": 1.946312,
       "input": 1.946312,
       "output": 10.180709,
+      "passthroughOnly": true,
+      "source": "modelsDev"
+    },
+    "tencent-tokenplan/kimi-k3.2-flash": {
+      "cacheRead": 0.005992,
+      "cacheWrite": 0.299607,
+      "input": 0.299607,
+      "output": 1.198429,
       "passthroughOnly": true,
       "source": "modelsDev"
     },
