@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798691369356,
+  "generatedAt": 1798705770865,
   "minVersion": "2026.7.0",
   "pricing": {
     "abliteration-ai/abliterated-model": {
@@ -11372,9 +11372,9 @@
       "output": 10
     },
     "cloudflare-ai-gateway/openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2
     },
     "cloudflare-ai-gateway/openrouter/~deepseek/deepseek-flash-latest:tee": {
       "cacheRead": 0.0021000000000000003,
@@ -11626,8 +11626,8 @@
     },
     "cloudflare-ai-gateway/openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
-      "input": 0.458,
-      "output": 1.3379999999999999
+      "input": 0.5,
+      "output": 1.498
     },
     "cloudflare-ai-gateway/openrouter/amazon/ergo-1.0:tee": {
       "cacheRead": 0.0544,
@@ -12075,9 +12075,9 @@
       "output": 3.9600000000000004
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.002,
-      "input": 0.13,
-      "output": 0.59
+      "cacheRead": 0.024,
+      "input": 0.049999999999999996,
+      "output": 0.24
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "cacheRead": 0.0111,
@@ -12095,9 +12095,9 @@
       "output": 1.2
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "input": 0.049999999999999996,
@@ -12407,9 +12407,9 @@
       "output": 0.049999999999999996
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.009225,
-      "input": 0.032878,
-      "output": 0.12055300000000001
+      "cacheRead": 0.02275,
+      "input": 0.0455,
+      "output": 0.221
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-4-26b-a4b-it:tee": {
       "cacheRead": 0.00864,
@@ -12417,9 +12417,9 @@
       "output": 0.117
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.054,
-      "input": 0.10700000000000001,
-      "output": 0.18
+      "cacheRead": 0.038000000000000006,
+      "input": 0.07600000000000001,
+      "output": 0.127
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-4-31b-it:tee": {
       "cacheRead": 0.05605,
@@ -14849,9 +14849,8 @@
       "output": 0.47
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen4-35b-a3b": {
-      "cacheRead": 0.003,
-      "input": 0.06,
-      "output": 0.36
+      "input": 0.02,
+      "output": 0.15
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen4-35b-a3b:batch": {
       "cacheRead": 0.002,
@@ -18657,6 +18656,195 @@
       "cacheRead": 0.05,
       "input": 1,
       "output": 2.7
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-haiku-4-5": {
+      "cacheRead": 0.1,
+      "cacheWrite": 1.25,
+      "input": 1,
+      "output": 5
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-haiku-4-5@europe-west1": {
+      "cacheRead": 0.11,
+      "cacheWrite": 1.375,
+      "input": 1.1,
+      "output": 5.5
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-haiku-4-5@us-east5": {
+      "cacheRead": 0.11,
+      "cacheWrite": 1.375,
+      "input": 1.1,
+      "output": 5.5
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-haiku-5-5@eu": {
+      "cacheRead": 0.02,
+      "cacheWrite": 0.14,
+      "input": 0.11,
+      "output": 0.55,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.02,
+          "cacheWrite": 0.14,
+          "input": 0.11,
+          "output": 0.55,
+          "range": [
+            0,
+            100001
+          ]
+        },
+        {
+          "cacheRead": 0.06,
+          "cacheWrite": 0.69,
+          "input": 0.55,
+          "output": 2.75,
+          "range": [
+            100001
+          ]
+        }
+      ]
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-4-5": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-4-5@europe-west1": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-4-5@us-east5": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-4-6": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-4-7": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-4-7@eu": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-4-8": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-4-8@eu": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-5": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-5-5": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-5-5@eu": {
+      "cacheRead": 0.22,
+      "cacheWrite": 5.5,
+      "input": 4.4,
+      "output": 22
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-5-5@us": {
+      "cacheRead": 0.22,
+      "cacheWrite": 5.5,
+      "input": 4.4,
+      "output": 22
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-5-6": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-opus-5@eu": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-sonnet-4-6": {
+      "cacheRead": 0.3,
+      "cacheWrite": 3.75,
+      "input": 3,
+      "output": 15
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-sonnet-4-6@europe-west1": {
+      "cacheRead": 0.33,
+      "cacheWrite": 4.125,
+      "input": 3.3,
+      "output": 16.5
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-sonnet-4-6@us-east5": {
+      "cacheRead": 0.33,
+      "cacheWrite": 4.125,
+      "input": 3.3,
+      "output": 16.5
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-sonnet-5": {
+      "cacheRead": 0.2,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-sonnet-5-5": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-sonnet-5-5@eu": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-sonnet-5-5@us": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-sonnet-5-6": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-sonnet-5@eu": {
+      "cacheRead": 0.22,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
+    "cloudflare-ai-gateway/requesty/vertex/claude-sonnet-5@us": {
+      "cacheRead": 0.22,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
     },
     "cloudflare-ai-gateway/stepfun-ai/deepseek-v4.1-flash": {
       "cacheRead": 0.003,
@@ -31058,9 +31246,9 @@
       "output": 10
     },
     "kilocode/openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2
     },
     "kilocode/openrouter/~deepseek/deepseek-flash-latest:tee": {
       "cacheRead": 0.0021000000000000003,
@@ -31312,8 +31500,8 @@
     },
     "kilocode/openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
-      "input": 0.458,
-      "output": 1.3379999999999999
+      "input": 0.5,
+      "output": 1.498
     },
     "kilocode/openrouter/amazon/ergo-1.0:tee": {
       "cacheRead": 0.0544,
@@ -31761,9 +31949,9 @@
       "output": 3.9600000000000004
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.002,
-      "input": 0.13,
-      "output": 0.59
+      "cacheRead": 0.024,
+      "input": 0.049999999999999996,
+      "output": 0.24
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "cacheRead": 0.0111,
@@ -31781,9 +31969,9 @@
       "output": 1.2
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "input": 0.049999999999999996,
@@ -32093,9 +32281,9 @@
       "output": 0.049999999999999996
     },
     "kilocode/openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.009225,
-      "input": 0.032878,
-      "output": 0.12055300000000001
+      "cacheRead": 0.02275,
+      "input": 0.0455,
+      "output": 0.221
     },
     "kilocode/openrouter/google/gemma-4-26b-a4b-it:tee": {
       "cacheRead": 0.00864,
@@ -32103,9 +32291,9 @@
       "output": 0.117
     },
     "kilocode/openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.054,
-      "input": 0.10700000000000001,
-      "output": 0.18
+      "cacheRead": 0.038000000000000006,
+      "input": 0.07600000000000001,
+      "output": 0.127
     },
     "kilocode/openrouter/google/gemma-4-31b-it:tee": {
       "cacheRead": 0.05605,
@@ -34535,9 +34723,8 @@
       "output": 0.47
     },
     "kilocode/openrouter/qwen/qwen4-35b-a3b": {
-      "cacheRead": 0.003,
-      "input": 0.06,
-      "output": 0.36
+      "input": 0.02,
+      "output": 0.15
     },
     "kilocode/openrouter/qwen/qwen4-35b-a3b:batch": {
       "cacheRead": 0.002,
@@ -38107,6 +38294,195 @@
       "cacheRead": 0.05,
       "input": 1,
       "output": 2.7
+    },
+    "kilocode/requesty/vertex/claude-haiku-4-5": {
+      "cacheRead": 0.1,
+      "cacheWrite": 1.25,
+      "input": 1,
+      "output": 5
+    },
+    "kilocode/requesty/vertex/claude-haiku-4-5@europe-west1": {
+      "cacheRead": 0.11,
+      "cacheWrite": 1.375,
+      "input": 1.1,
+      "output": 5.5
+    },
+    "kilocode/requesty/vertex/claude-haiku-4-5@us-east5": {
+      "cacheRead": 0.11,
+      "cacheWrite": 1.375,
+      "input": 1.1,
+      "output": 5.5
+    },
+    "kilocode/requesty/vertex/claude-haiku-5-5@eu": {
+      "cacheRead": 0.02,
+      "cacheWrite": 0.14,
+      "input": 0.11,
+      "output": 0.55,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.02,
+          "cacheWrite": 0.14,
+          "input": 0.11,
+          "output": 0.55,
+          "range": [
+            0,
+            100001
+          ]
+        },
+        {
+          "cacheRead": 0.06,
+          "cacheWrite": 0.69,
+          "input": 0.55,
+          "output": 2.75,
+          "range": [
+            100001
+          ]
+        }
+      ]
+    },
+    "kilocode/requesty/vertex/claude-opus-4-5": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "kilocode/requesty/vertex/claude-opus-4-5@europe-west1": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "kilocode/requesty/vertex/claude-opus-4-5@us-east5": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "kilocode/requesty/vertex/claude-opus-4-6": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "kilocode/requesty/vertex/claude-opus-4-7": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "kilocode/requesty/vertex/claude-opus-4-7@eu": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "kilocode/requesty/vertex/claude-opus-4-8": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "kilocode/requesty/vertex/claude-opus-4-8@eu": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "kilocode/requesty/vertex/claude-opus-5": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "kilocode/requesty/vertex/claude-opus-5-5": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
+    "kilocode/requesty/vertex/claude-opus-5-5@eu": {
+      "cacheRead": 0.22,
+      "cacheWrite": 5.5,
+      "input": 4.4,
+      "output": 22
+    },
+    "kilocode/requesty/vertex/claude-opus-5-5@us": {
+      "cacheRead": 0.22,
+      "cacheWrite": 5.5,
+      "input": 4.4,
+      "output": 22
+    },
+    "kilocode/requesty/vertex/claude-opus-5-6": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
+    "kilocode/requesty/vertex/claude-opus-5@eu": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "kilocode/requesty/vertex/claude-sonnet-4-6": {
+      "cacheRead": 0.3,
+      "cacheWrite": 3.75,
+      "input": 3,
+      "output": 15
+    },
+    "kilocode/requesty/vertex/claude-sonnet-4-6@europe-west1": {
+      "cacheRead": 0.33,
+      "cacheWrite": 4.125,
+      "input": 3.3,
+      "output": 16.5
+    },
+    "kilocode/requesty/vertex/claude-sonnet-4-6@us-east5": {
+      "cacheRead": 0.33,
+      "cacheWrite": 4.125,
+      "input": 3.3,
+      "output": 16.5
+    },
+    "kilocode/requesty/vertex/claude-sonnet-5": {
+      "cacheRead": 0.2,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "kilocode/requesty/vertex/claude-sonnet-5-5": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "kilocode/requesty/vertex/claude-sonnet-5-5@eu": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
+    "kilocode/requesty/vertex/claude-sonnet-5-5@us": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
+    "kilocode/requesty/vertex/claude-sonnet-5-6": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "kilocode/requesty/vertex/claude-sonnet-5@eu": {
+      "cacheRead": 0.22,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
+    "kilocode/requesty/vertex/claude-sonnet-5@us": {
+      "cacheRead": 0.22,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
     },
     "kilocode/ricursiveai/ripple-65b-preview": {
       "cacheRead": 0.02,
@@ -41995,9 +42371,9 @@
       "output": 10
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
       "cacheRead": 0.0021000000000000003,
@@ -42249,8 +42625,8 @@
     },
     "openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
-      "input": 0.458,
-      "output": 1.3379999999999999
+      "input": 0.5,
+      "output": 1.498
     },
     "openrouter/amazon/ergo-1.0:tee": {
       "cacheRead": 0.0544,
@@ -42698,9 +43074,9 @@
       "output": 3.9600000000000004
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.002,
-      "input": 0.13,
-      "output": 0.59
+      "cacheRead": 0.024,
+      "input": 0.049999999999999996,
+      "output": 0.24
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "cacheRead": 0.0111,
@@ -42718,9 +43094,9 @@
       "output": 1.2
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "input": 0.049999999999999996,
@@ -43030,9 +43406,9 @@
       "output": 0.049999999999999996
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.009225,
-      "input": 0.032878,
-      "output": 0.12055300000000001
+      "cacheRead": 0.02275,
+      "input": 0.0455,
+      "output": 0.221
     },
     "openrouter/google/gemma-4-26b-a4b-it:tee": {
       "cacheRead": 0.00864,
@@ -43040,9 +43416,9 @@
       "output": 0.117
     },
     "openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.054,
-      "input": 0.10700000000000001,
-      "output": 0.18
+      "cacheRead": 0.038000000000000006,
+      "input": 0.07600000000000001,
+      "output": 0.127
     },
     "openrouter/google/gemma-4-31b-it:tee": {
       "cacheRead": 0.05605,
@@ -45472,9 +45848,8 @@
       "output": 0.47
     },
     "openrouter/qwen/qwen4-35b-a3b": {
-      "cacheRead": 0.003,
-      "input": 0.06,
-      "output": 0.36
+      "input": 0.02,
+      "output": 0.15
     },
     "openrouter/qwen/qwen4-35b-a3b:batch": {
       "cacheRead": 0.002,
@@ -48996,6 +49371,195 @@
       "cacheRead": 0.05,
       "input": 1,
       "output": 2.7
+    },
+    "requesty/vertex/claude-haiku-4-5": {
+      "cacheRead": 0.1,
+      "cacheWrite": 1.25,
+      "input": 1,
+      "output": 5
+    },
+    "requesty/vertex/claude-haiku-4-5@europe-west1": {
+      "cacheRead": 0.11,
+      "cacheWrite": 1.375,
+      "input": 1.1,
+      "output": 5.5
+    },
+    "requesty/vertex/claude-haiku-4-5@us-east5": {
+      "cacheRead": 0.11,
+      "cacheWrite": 1.375,
+      "input": 1.1,
+      "output": 5.5
+    },
+    "requesty/vertex/claude-haiku-5-5@eu": {
+      "cacheRead": 0.02,
+      "cacheWrite": 0.14,
+      "input": 0.11,
+      "output": 0.55,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.02,
+          "cacheWrite": 0.14,
+          "input": 0.11,
+          "output": 0.55,
+          "range": [
+            0,
+            100001
+          ]
+        },
+        {
+          "cacheRead": 0.06,
+          "cacheWrite": 0.69,
+          "input": 0.55,
+          "output": 2.75,
+          "range": [
+            100001
+          ]
+        }
+      ]
+    },
+    "requesty/vertex/claude-opus-4-5": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "requesty/vertex/claude-opus-4-5@europe-west1": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "requesty/vertex/claude-opus-4-5@us-east5": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "requesty/vertex/claude-opus-4-6": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "requesty/vertex/claude-opus-4-7": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "requesty/vertex/claude-opus-4-7@eu": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "requesty/vertex/claude-opus-4-8": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "requesty/vertex/claude-opus-4-8@eu": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "requesty/vertex/claude-opus-5": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "requesty/vertex/claude-opus-5-5": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
+    "requesty/vertex/claude-opus-5-5@eu": {
+      "cacheRead": 0.22,
+      "cacheWrite": 5.5,
+      "input": 4.4,
+      "output": 22
+    },
+    "requesty/vertex/claude-opus-5-5@us": {
+      "cacheRead": 0.22,
+      "cacheWrite": 5.5,
+      "input": 4.4,
+      "output": 22
+    },
+    "requesty/vertex/claude-opus-5-6": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
+    "requesty/vertex/claude-opus-5@eu": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "requesty/vertex/claude-sonnet-4-6": {
+      "cacheRead": 0.3,
+      "cacheWrite": 3.75,
+      "input": 3,
+      "output": 15
+    },
+    "requesty/vertex/claude-sonnet-4-6@europe-west1": {
+      "cacheRead": 0.33,
+      "cacheWrite": 4.125,
+      "input": 3.3,
+      "output": 16.5
+    },
+    "requesty/vertex/claude-sonnet-4-6@us-east5": {
+      "cacheRead": 0.33,
+      "cacheWrite": 4.125,
+      "input": 3.3,
+      "output": 16.5
+    },
+    "requesty/vertex/claude-sonnet-5": {
+      "cacheRead": 0.2,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "requesty/vertex/claude-sonnet-5-5": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "requesty/vertex/claude-sonnet-5-5@eu": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
+    "requesty/vertex/claude-sonnet-5-5@us": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
+    "requesty/vertex/claude-sonnet-5-6": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "requesty/vertex/claude-sonnet-5@eu": {
+      "cacheRead": 0.22,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
+    "requesty/vertex/claude-sonnet-5@us": {
+      "cacheRead": 0.22,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
     },
     "stepfun-ai/deepseek-v4.1-flash": {
       "cacheRead": 0.003,
@@ -57437,9 +58001,9 @@
       "output": 10
     },
     "vercel-ai-gateway/openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2
     },
     "vercel-ai-gateway/openrouter/~deepseek/deepseek-flash-latest:tee": {
       "cacheRead": 0.0021000000000000003,
@@ -57691,8 +58255,8 @@
     },
     "vercel-ai-gateway/openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
-      "input": 0.458,
-      "output": 1.3379999999999999
+      "input": 0.5,
+      "output": 1.498
     },
     "vercel-ai-gateway/openrouter/amazon/ergo-1.0:tee": {
       "cacheRead": 0.0544,
@@ -58140,9 +58704,9 @@
       "output": 3.9600000000000004
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.002,
-      "input": 0.13,
-      "output": 0.59
+      "cacheRead": 0.024,
+      "input": 0.049999999999999996,
+      "output": 0.24
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "cacheRead": 0.0111,
@@ -58160,9 +58724,9 @@
       "output": 1.2
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6
+      "cacheRead": 0.006,
+      "input": 0.3,
+      "output": 1.2
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "input": 0.049999999999999996,
@@ -58472,9 +59036,9 @@
       "output": 0.049999999999999996
     },
     "vercel-ai-gateway/openrouter/google/gemma-4-26b-a4b-it": {
-      "cacheRead": 0.009225,
-      "input": 0.032878,
-      "output": 0.12055300000000001
+      "cacheRead": 0.02275,
+      "input": 0.0455,
+      "output": 0.221
     },
     "vercel-ai-gateway/openrouter/google/gemma-4-26b-a4b-it:tee": {
       "cacheRead": 0.00864,
@@ -58482,9 +59046,9 @@
       "output": 0.117
     },
     "vercel-ai-gateway/openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.054,
-      "input": 0.10700000000000001,
-      "output": 0.18
+      "cacheRead": 0.038000000000000006,
+      "input": 0.07600000000000001,
+      "output": 0.127
     },
     "vercel-ai-gateway/openrouter/google/gemma-4-31b-it:tee": {
       "cacheRead": 0.05605,
@@ -60914,9 +61478,8 @@
       "output": 0.47
     },
     "vercel-ai-gateway/openrouter/qwen/qwen4-35b-a3b": {
-      "cacheRead": 0.003,
-      "input": 0.06,
-      "output": 0.36
+      "input": 0.02,
+      "output": 0.15
     },
     "vercel-ai-gateway/openrouter/qwen/qwen4-35b-a3b:batch": {
       "cacheRead": 0.002,
@@ -64739,6 +65302,195 @@
       "cacheRead": 0.05,
       "input": 1,
       "output": 2.7
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-haiku-4-5": {
+      "cacheRead": 0.1,
+      "cacheWrite": 1.25,
+      "input": 1,
+      "output": 5
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-haiku-4-5@europe-west1": {
+      "cacheRead": 0.11,
+      "cacheWrite": 1.375,
+      "input": 1.1,
+      "output": 5.5
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-haiku-4-5@us-east5": {
+      "cacheRead": 0.11,
+      "cacheWrite": 1.375,
+      "input": 1.1,
+      "output": 5.5
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-haiku-5-5@eu": {
+      "cacheRead": 0.02,
+      "cacheWrite": 0.14,
+      "input": 0.11,
+      "output": 0.55,
+      "tieredPricing": [
+        {
+          "cacheRead": 0.02,
+          "cacheWrite": 0.14,
+          "input": 0.11,
+          "output": 0.55,
+          "range": [
+            0,
+            100001
+          ]
+        },
+        {
+          "cacheRead": 0.06,
+          "cacheWrite": 0.69,
+          "input": 0.55,
+          "output": 2.75,
+          "range": [
+            100001
+          ]
+        }
+      ]
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-4-5": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-4-5@europe-west1": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-4-5@us-east5": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-4-6": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-4-7": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-4-7@eu": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-4-8": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-4-8@eu": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-5": {
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "input": 5,
+      "output": 25
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-5-5": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-5-5@eu": {
+      "cacheRead": 0.22,
+      "cacheWrite": 5.5,
+      "input": 4.4,
+      "output": 22
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-5-5@us": {
+      "cacheRead": 0.22,
+      "cacheWrite": 5.5,
+      "input": 4.4,
+      "output": 22
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-5-6": {
+      "cacheRead": 0.2,
+      "cacheWrite": 5,
+      "input": 4,
+      "output": 20
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-opus-5@eu": {
+      "cacheRead": 0.55,
+      "cacheWrite": 6.875,
+      "input": 5.5,
+      "output": 27.5
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-sonnet-4-6": {
+      "cacheRead": 0.3,
+      "cacheWrite": 3.75,
+      "input": 3,
+      "output": 15
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-sonnet-4-6@europe-west1": {
+      "cacheRead": 0.33,
+      "cacheWrite": 4.125,
+      "input": 3.3,
+      "output": 16.5
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-sonnet-4-6@us-east5": {
+      "cacheRead": 0.33,
+      "cacheWrite": 4.125,
+      "input": 3.3,
+      "output": 16.5
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-sonnet-5": {
+      "cacheRead": 0.2,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-sonnet-5-5": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-sonnet-5-5@eu": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-sonnet-5-5@us": {
+      "cacheRead": 0.11,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-sonnet-5-6": {
+      "cacheRead": 0.1,
+      "cacheWrite": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-sonnet-5@eu": {
+      "cacheRead": 0.22,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
+    },
+    "vercel-ai-gateway/requesty/vertex/claude-sonnet-5@us": {
+      "cacheRead": 0.22,
+      "cacheWrite": 2.75,
+      "input": 2.2,
+      "output": 11
     },
     "vercel-ai-gateway/scaledown/extract-1": {
       "input": 0.05,
@@ -89086,7 +89838,7 @@
           "compat": {
             "codeMode": "capable"
           },
-          "contextWindow": 262144,
+          "contextWindow": 1048575,
           "cost": {
             "cacheRead": 0.26,
             "cacheWrite": 0,
@@ -99367,5 +100119,5 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "77d9c18456d27fba9757a4b8954c2c7f6bee6fe1"
+  "sourceCommit": "3ab68f8cad30eea937ad8171ff28010c86582053"
 }
