@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798777794431,
+  "generatedAt": 1798792220898,
   "models": [
     {
       "id": "abliterated-model",
@@ -10219,11 +10219,11 @@
     {
       "id": "deepseek/deepseek-chat",
       "provider": "kilocode",
-      "contextWindow": 128000,
+      "contextWindow": 163840,
       "input": [
         "text"
       ],
-      "maxTokens": 16000,
+      "maxTokens": 16384,
       "name": "DeepSeek Chat",
       "pricing": {
         "cacheRead": 0,
@@ -12587,7 +12587,7 @@
       "input": [
         "text"
       ],
-      "maxTokens": 128000,
+      "maxTokens": 104857,
       "name": "Mistral Nemo",
       "pricing": {
         "cacheRead": 0,
@@ -14938,7 +14938,7 @@
       "maxTokens": 65536,
       "name": "GPT OSS Safeguard 20B",
       "pricing": {
-        "cacheRead": 0.09,
+        "cacheRead": 0,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.07,
@@ -15422,7 +15422,7 @@
     {
       "id": "qwen/qwen3-32b",
       "provider": "kilocode",
-      "contextWindow": 128000,
+      "contextWindow": 40960,
       "input": [
         "text"
       ],
@@ -15690,8 +15690,8 @@
         "cacheRead": 0,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 0.26,
-        "output": 2.6,
+        "input": 0.195,
+        "output": 1.56,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -16251,12 +16251,12 @@
     {
       "id": "qwen/qwen4-35b-a3b:tee",
       "provider": "kilocode",
-      "contextWindow": 262144,
+      "contextWindow": 1048576,
       "input": [
         "text",
         "image"
       ],
-      "maxTokens": 262144,
+      "maxTokens": 235929,
       "name": "Qwen: Qwen4 35B A3B (TEE)",
       "pricing": {
         "cacheRead": 0.00145,
@@ -43733,9 +43733,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0006,
+      "input": 0.03,
+      "output": 0.12,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -44016,8 +44016,8 @@
     },
     "openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
-      "input": 0.44,
-      "output": 1.317,
+      "input": 0.40900000000000003,
+      "output": 1.226,
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0:tee": {
@@ -44558,9 +44558,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0006,
+      "input": 0.03,
+      "output": 0.12,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
@@ -44763,45 +44763,45 @@
       "source": "openRouter"
     },
     "openrouter/google/gemini-3.6-flash": {
-      "cacheRead": 0.075,
-      "cacheWrite": 0.0416666666666667,
-      "input": 0.75,
-      "output": 3.75,
+      "cacheRead": 0.15,
+      "cacheWrite": 0.0833333333333333,
+      "input": 1.5,
+      "output": 7.5,
       "source": "openRouter"
     },
     "openrouter/google/gemini-3.6-flash:batch": {
-      "cacheRead": 0.0375,
-      "cacheWrite": 0.0416666666666667,
-      "input": 0.375,
-      "output": 1.875,
-      "source": "openRouter"
-    },
-    "openrouter/google/gemini-3.7-flash": {
       "cacheRead": 0.075,
-      "cacheWrite": 0.0416666666666667,
+      "cacheWrite": 0.0833333333333333,
       "input": 0.75,
       "output": 3.75,
       "source": "openRouter"
     },
+    "openrouter/google/gemini-3.7-flash": {
+      "cacheRead": 0.15,
+      "cacheWrite": 0.0833333333333333,
+      "input": 1.5,
+      "output": 7.5,
+      "source": "openRouter"
+    },
     "openrouter/google/gemini-3.7-flash:batch": {
-      "cacheRead": 0.0375,
-      "cacheWrite": 0.0416666666666667,
-      "input": 0.375,
-      "output": 1.875,
+      "cacheRead": 0.075,
+      "cacheWrite": 0.0833333333333333,
+      "input": 0.75,
+      "output": 3.75,
       "source": "openRouter"
     },
     "openrouter/google/gemini-3.8-flash": {
-      "cacheRead": 0.0825,
-      "cacheWrite": 0.0416666666666667,
-      "input": 0.8250000000000001,
-      "output": 4.125,
+      "cacheRead": 0.165,
+      "cacheWrite": 0.0833333333333333,
+      "input": 1.6500000000000001,
+      "output": 8.25,
       "source": "openRouter"
     },
     "openrouter/google/gemini-3.8-flash:batch": {
-      "cacheRead": 0.0375,
-      "cacheWrite": 0.0416666666666667,
-      "input": 0.375,
-      "output": 1.875,
+      "cacheRead": 0.075,
+      "cacheWrite": 0.0833333333333333,
+      "input": 0.75,
+      "output": 3.75,
       "source": "openRouter"
     },
     "openrouter/google/gemini-4-argon": {
@@ -44931,9 +44931,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.039,
-      "input": 0.079,
-      "output": 0.13199999999999998,
+      "cacheRead": 0.029,
+      "input": 0.059,
+      "output": 0.098,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it:tee": {
@@ -47048,9 +47048,8 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-safeguard-20b": {
-      "cacheRead": 0.09,
-      "input": 0.16999999999999998,
-      "output": 0.36,
+      "input": 0.07,
+      "output": 0.19999999999999998,
       "source": "openRouter"
     },
     "openrouter/particle-ai/particle-1": {
@@ -49853,7 +49852,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "f08e88e6d1ab55e53d53e8fa73cfa51e890f34da",
+  "sourceCommit": "360b2028a53123d5b27f88322e87551d93a192ae",
   "upstreamPricing": {
     "abliteration-ai/abliterated-model": {
       "cacheRead": 0.1,
@@ -56624,15 +56623,15 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.02,
-      "input": 0.039,
-      "output": 0.141,
+      "cacheRead": 0.025,
+      "input": 0.049,
+      "output": 0.177,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
-      "cacheRead": 0.029,
-      "input": 0.059,
-      "output": 0.098,
+      "cacheRead": 0.039,
+      "input": 0.079,
+      "output": 0.132,
       "source": "modelsDev"
     },
     "huggingface/Gryphe/MythoMax-L2-13b": {
@@ -56783,9 +56782,9 @@
       "source": "modelsDev"
     },
     "huggingface/moonshotai/Kimi-K3": {
-      "cacheRead": 0.243,
-      "input": 0.517,
-      "output": 10.656,
+      "cacheRead": 0.15,
+      "input": 1.5,
+      "output": 7.5,
       "source": "modelsDev"
     },
     "huggingface/moonshotai/Kimi-K3.1-Pro": {
@@ -56973,9 +56972,9 @@
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen3.8-27B": {
-      "cacheRead": 0.042,
-      "input": 0.14,
-      "output": 1.1,
+      "cacheRead": 0.025,
+      "input": 0.118,
+      "output": 1.078,
       "source": "modelsDev"
     },
     "huggingface/Qwen/Qwen4-35B-A3B": {
@@ -57037,7 +57036,7 @@
       "source": "modelsDev"
     },
     "huggingface/thinkingmachines/Inkling-2-Small": {
-      "cacheRead": 0.03,
+      "cacheRead": 0.029,
       "input": 0.3,
       "output": 1,
       "source": "modelsDev"
@@ -60031,9 +60030,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0006,
+      "input": 0.03,
+      "output": 0.12,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -60314,8 +60313,8 @@
     },
     "openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
-      "input": 0.44,
-      "output": 1.317,
+      "input": 0.40900000000000003,
+      "output": 1.226,
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0:tee": {
@@ -60856,9 +60855,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.003,
-      "input": 0.15,
-      "output": 0.6,
+      "cacheRead": 0.0006,
+      "input": 0.03,
+      "output": 0.12,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
@@ -61061,45 +61060,45 @@
       "source": "openRouter"
     },
     "openrouter/google/gemini-3.6-flash": {
-      "cacheRead": 0.075,
-      "cacheWrite": 0.0416666666666667,
-      "input": 0.75,
-      "output": 3.75,
+      "cacheRead": 0.15,
+      "cacheWrite": 0.0833333333333333,
+      "input": 1.5,
+      "output": 7.5,
       "source": "openRouter"
     },
     "openrouter/google/gemini-3.6-flash:batch": {
-      "cacheRead": 0.0375,
-      "cacheWrite": 0.0416666666666667,
-      "input": 0.375,
-      "output": 1.875,
-      "source": "openRouter"
-    },
-    "openrouter/google/gemini-3.7-flash": {
       "cacheRead": 0.075,
-      "cacheWrite": 0.0416666666666667,
+      "cacheWrite": 0.0833333333333333,
       "input": 0.75,
       "output": 3.75,
       "source": "openRouter"
     },
+    "openrouter/google/gemini-3.7-flash": {
+      "cacheRead": 0.15,
+      "cacheWrite": 0.0833333333333333,
+      "input": 1.5,
+      "output": 7.5,
+      "source": "openRouter"
+    },
     "openrouter/google/gemini-3.7-flash:batch": {
-      "cacheRead": 0.0375,
-      "cacheWrite": 0.0416666666666667,
-      "input": 0.375,
-      "output": 1.875,
+      "cacheRead": 0.075,
+      "cacheWrite": 0.0833333333333333,
+      "input": 0.75,
+      "output": 3.75,
       "source": "openRouter"
     },
     "openrouter/google/gemini-3.8-flash": {
-      "cacheRead": 0.0825,
-      "cacheWrite": 0.0416666666666667,
-      "input": 0.8250000000000001,
-      "output": 4.125,
+      "cacheRead": 0.165,
+      "cacheWrite": 0.0833333333333333,
+      "input": 1.6500000000000001,
+      "output": 8.25,
       "source": "openRouter"
     },
     "openrouter/google/gemini-3.8-flash:batch": {
-      "cacheRead": 0.0375,
-      "cacheWrite": 0.0416666666666667,
-      "input": 0.375,
-      "output": 1.875,
+      "cacheRead": 0.075,
+      "cacheWrite": 0.0833333333333333,
+      "input": 0.75,
+      "output": 3.75,
       "source": "openRouter"
     },
     "openrouter/google/gemini-4-argon": {
@@ -61229,9 +61228,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.039,
-      "input": 0.079,
-      "output": 0.13199999999999998,
+      "cacheRead": 0.029,
+      "input": 0.059,
+      "output": 0.098,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it:tee": {
@@ -63346,9 +63345,8 @@
       "source": "openRouter"
     },
     "openrouter/openai/gpt-oss-safeguard-20b": {
-      "cacheRead": 0.09,
-      "input": 0.16999999999999998,
-      "output": 0.36,
+      "input": 0.07,
+      "output": 0.19999999999999998,
       "source": "openRouter"
     },
     "openrouter/particle-ai/particle-1": {
