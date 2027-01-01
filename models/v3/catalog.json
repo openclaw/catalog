@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798820789004,
+  "generatedAt": 1798835184163,
   "models": [
     {
       "id": "abliterated-model",
@@ -6712,7 +6712,7 @@
       "maxTokens": 1048573,
       "name": "Kimi K3.2 Flash Flex",
       "pricing": {
-        "cacheRead": 0,
+        "cacheRead": 0.003,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.15,
@@ -9616,19 +9616,19 @@
     {
       "id": "~z-ai/glm-latest:tee",
       "provider": "kilocode",
-      "contextWindow": 1048576,
+      "contextWindow": 262144,
       "input": [
         "text",
         "image"
       ],
-      "maxTokens": 943718,
+      "maxTokens": 131072,
       "name": "Z.ai: GLM Latest (TEE)",
       "pricing": {
-        "cacheRead": 0.45,
+        "cacheRead": 0.25998,
         "cacheWrite": 0,
         "currency": "USD",
-        "input": 1.8,
-        "output": 5.75,
+        "input": 1.4,
+        "output": 4.4,
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
@@ -11703,7 +11703,7 @@
       "maxTokens": 131072,
       "name": "Gemma 4 31B IT",
       "pricing": {
-        "cacheRead": 0.029,
+        "cacheRead": 0.039,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.14,
@@ -12471,7 +12471,7 @@
         "image",
         "document"
       ],
-      "maxTokens": 131072,
+      "maxTokens": 1048576,
       "name": "Muse Spark 1.1",
       "pricing": {
         "cacheRead": 0.15,
@@ -12958,7 +12958,7 @@
       "input": [
         "text"
       ],
-      "maxTokens": 104857,
+      "maxTokens": 128000,
       "name": "Mistral Nemo",
       "pricing": {
         "cacheRead": 0,
@@ -13310,7 +13310,7 @@
         "image"
       ],
       "maxTokens": 1048576,
-      "name": "MoonshotAI: Kimi K3.2 Flash (new)",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
       "pricing": {
         "cacheRead": 0.006,
         "cacheWrite": 0,
@@ -13420,6 +13420,20 @@
         "source": "modelsDev",
         "status": "known",
         "unit": "million_tokens"
+      },
+      "reasoning": true
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "provider": "kilocode",
+      "contextWindow": 1000000,
+      "input": [
+        "text"
+      ],
+      "maxTokens": 65536,
+      "name": "NVIDIA: Nemotron 3 Ultra (free)",
+      "pricing": {
+        "status": "unknown"
       },
       "reasoning": true
     },
@@ -15967,7 +15981,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 16384,
+      "maxTokens": 32768,
       "name": "Qwen3 VL 30B A3B Instruct",
       "pricing": {
         "cacheRead": 0,
@@ -16255,7 +16269,7 @@
         "text",
         "image"
       ],
-      "maxTokens": 81920,
+      "maxTokens": 235929,
       "name": "Qwen3.6 27B",
       "pricing": {
         "cacheRead": 0,
@@ -43474,6 +43488,12 @@
       "output": 0.6,
       "source": "modelsDev"
     },
+    "kilocode/river/river-1-base": {
+      "cacheRead": 0.1,
+      "input": 1,
+      "output": 5,
+      "source": "modelsDev"
+    },
     "kilocode/sao10k/l3-lunaris-8b": {
       "input": 0.04,
       "output": 0.05,
@@ -46220,9 +46240,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.020999999999999998,
-      "input": 0.041,
-      "output": 0.06899999999999999,
+      "cacheRead": 0.015,
+      "input": 0.029,
+      "output": 0.049,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it:tee": {
@@ -46464,15 +46484,15 @@
       "source": "openRouter"
     },
     "openrouter/mistralai/mistral-5-flash": {
-      "cacheRead": 0.01,
-      "input": 0.08399999999999999,
-      "output": 0.24,
+      "cacheRead": 0.02,
+      "input": 0.16799999999999998,
+      "output": 0.48,
       "source": "openRouter"
     },
     "openrouter/mistralai/mistral-5-nano": {
-      "cacheRead": 0.005,
-      "input": 0.041999999999999996,
-      "output": 0.12,
+      "cacheRead": 0.01,
+      "input": 0.08399999999999999,
+      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/mistralai/mistral-large-2512": {
@@ -51160,7 +51180,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "695ab5cf4eaab7cac695bba1f0c8f393092bbb77",
+  "sourceCommit": "ca428472aaffc4e998c6b599361413cc3b1ad754",
   "upstreamPricing": {
     "abliteration-ai/abliterated-model": {
       "cacheRead": 0.1,
@@ -55241,6 +55261,7 @@
       "source": "modelsDev"
     },
     "fireworks-ai/accounts/fireworks/routers/kimi-k3p2-flash-flex": {
+      "cacheRead": 0.003,
       "input": 0.15,
       "output": 0.6,
       "source": "modelsDev"
@@ -55814,6 +55835,7 @@
       "source": "modelsDev"
     },
     "fireworks/accounts/fireworks/routers/kimi-k3p2-flash-flex": {
+      "cacheRead": 0.003,
       "input": 0.15,
       "output": 0.6,
       "passthroughOnly": true,
@@ -57790,7 +57812,7 @@
     },
     "huggingface/Amazon-FMR/Ergo": {
       "cacheRead": 0.03,
-      "input": 0.6,
+      "input": 0.9,
       "output": 2.1,
       "source": "modelsDev"
     },
@@ -57931,9 +57953,9 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.017,
-      "input": 0.035,
-      "output": 0.125,
+      "cacheRead": 0.02275,
+      "input": 0.0455,
+      "output": 0.221,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
@@ -58043,9 +58065,9 @@
       "source": "modelsDev"
     },
     "huggingface/MiniMaxAI/MiniMax-M3.1-Flash": {
-      "cacheRead": 0.009,
-      "input": 0.09,
-      "output": 0.38,
+      "cacheRead": 0.00975,
+      "input": 0.0975,
+      "output": 0.39,
       "source": "modelsDev"
     },
     "huggingface/mistralai/Mistral-Large-4-1T-A52B": {
@@ -58357,9 +58379,9 @@
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.0014,
-      "input": 0.07,
-      "output": 0.14,
+      "cacheRead": 0.05,
+      "input": 0.25,
+      "output": 0.8,
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
@@ -58403,9 +58425,9 @@
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.3-Flash": {
-      "cacheRead": 0.041,
-      "input": 0.042,
-      "output": 0.184,
+      "cacheRead": 0.03,
+      "input": 0.05,
+      "output": 0.1,
       "source": "modelsDev"
     },
     "huggingface/zai-org/GLM-5.4": {
@@ -62531,9 +62553,9 @@
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it": {
-      "cacheRead": 0.020999999999999998,
-      "input": 0.041,
-      "output": 0.06899999999999999,
+      "cacheRead": 0.015,
+      "input": 0.029,
+      "output": 0.049,
       "source": "openRouter"
     },
     "openrouter/google/gemma-4-31b-it:tee": {
@@ -62775,15 +62797,15 @@
       "source": "openRouter"
     },
     "openrouter/mistralai/mistral-5-flash": {
-      "cacheRead": 0.01,
-      "input": 0.08399999999999999,
-      "output": 0.24,
+      "cacheRead": 0.02,
+      "input": 0.16799999999999998,
+      "output": 0.48,
       "source": "openRouter"
     },
     "openrouter/mistralai/mistral-5-nano": {
-      "cacheRead": 0.005,
-      "input": 0.041999999999999996,
-      "output": 0.12,
+      "cacheRead": 0.01,
+      "input": 0.08399999999999999,
+      "output": 0.24,
       "source": "openRouter"
     },
     "openrouter/mistralai/mistral-large-2512": {
