@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798864057850,
+  "generatedAt": 1798878441465,
   "models": [
     {
       "id": "abliterated-model",
@@ -11561,7 +11561,7 @@
     {
       "id": "google/gemini-nano-banana-2.1",
       "provider": "kilocode",
-      "contextWindow": 131072,
+      "contextWindow": 65536,
       "input": [
         "image",
         "text",
@@ -11703,7 +11703,7 @@
       "maxTokens": 131072,
       "name": "Gemma 4 31B IT",
       "pricing": {
-        "cacheRead": 0.039,
+        "cacheRead": 0.029,
         "cacheWrite": 0,
         "currency": "USD",
         "input": 0.14,
@@ -12958,7 +12958,7 @@
       "input": [
         "text"
       ],
-      "maxTokens": 128000,
+      "maxTokens": 104857,
       "name": "Mistral Nemo",
       "pricing": {
         "cacheRead": 0,
@@ -20226,7 +20226,7 @@
       "reasoning": true
     },
     {
-      "id": "drex-max-v1.1",
+      "id": "drex-max-v2.5",
       "provider": "nace",
       "inference": {
         "chat": false,
@@ -20268,7 +20268,7 @@
       "input": [
         "text"
       ],
-      "name": "Drex Max v1.1",
+      "name": "Drex Max v2.5",
       "pricing": {
         "status": "unknown"
       }
@@ -43557,6 +43557,12 @@
       "output": 2.625,
       "source": "modelsDev"
     },
+    "kilocode/upstage/solar-mini4": {
+      "cacheRead": 0.005,
+      "input": 0.05,
+      "output": 0.2,
+      "source": "modelsDev"
+    },
     "kilocode/writer/palmyra-x5": {
       "input": 0.6,
       "output": 6,
@@ -45843,9 +45849,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.024,
-      "input": 0.049999999999999996,
-      "output": 0.24,
+      "cacheRead": 0.002,
+      "input": 0.13,
+      "output": 0.59,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
@@ -49162,6 +49168,12 @@
       "output": 0.12,
       "source": "openRouter"
     },
+    "openrouter/upstage/solar-mini4": {
+      "cacheRead": 0.005,
+      "input": 0.049999999999999996,
+      "output": 0.19999999999999998,
+      "source": "openRouter"
+    },
     "openrouter/upstage/solar-pro-4-contributor": {
       "cacheRead": 0.018,
       "input": 0.09,
@@ -51190,7 +51202,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "83e3f268cfa836ff5a0675b0765c8ab143340ea7",
+  "sourceCommit": "877dec6098620fe18e867ea34193afff1cba0b0c",
   "upstreamPricing": {
     "abliteration-ai/abliterated-model": {
       "cacheRead": 0.1,
@@ -57963,9 +57975,9 @@
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-26B-A4B-it": {
-      "cacheRead": 0.017,
-      "input": 0.034,
-      "output": 0.122,
+      "cacheRead": 0.024,
+      "input": 0.049,
+      "output": 0.175,
       "source": "modelsDev"
     },
     "huggingface/google/gemma-4-31B-it": {
@@ -58123,9 +58135,9 @@
       "source": "modelsDev"
     },
     "huggingface/moonshotai/Kimi-K3.1-Pro": {
-      "cacheRead": 0.1,
-      "input": 1,
-      "output": 5,
+      "cacheRead": 0.15,
+      "input": 1.2,
+      "output": 4.5,
       "source": "modelsDev"
     },
     "huggingface/Motif-Technologies/Motif-3": {
@@ -58140,15 +58152,15 @@
       "source": "modelsDev"
     },
     "huggingface/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": {
-      "cacheRead": 0.1,
-      "input": 0.25,
-      "output": 2,
+      "cacheRead": 0.06,
+      "input": 0.3,
+      "output": 1.2,
       "source": "modelsDev"
     },
     "huggingface/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": {
-      "cacheRead": 0.01,
-      "input": 0.05,
-      "output": 0.16,
+      "cacheRead": 0.005,
+      "input": 0.025,
+      "output": 0.1,
       "source": "modelsDev"
     },
     "huggingface/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
@@ -58371,7 +58383,7 @@
       "source": "modelsDev"
     },
     "huggingface/thinkingmachines/Inkling-2-Small": {
-      "cacheRead": 0.029,
+      "cacheRead": 0.03,
       "input": 0.3,
       "output": 1,
       "source": "modelsDev"
@@ -62166,9 +62178,9 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.024,
-      "input": 0.049999999999999996,
-      "output": 0.24,
+      "cacheRead": 0.002,
+      "input": 0.13,
+      "output": 0.59,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
@@ -65483,6 +65495,12 @@
       "cacheRead": 0.003,
       "input": 0.03,
       "output": 0.12,
+      "source": "openRouter"
+    },
+    "openrouter/upstage/solar-mini4": {
+      "cacheRead": 0.005,
+      "input": 0.049999999999999996,
+      "output": 0.19999999999999998,
       "source": "openRouter"
     },
     "openrouter/upstage/solar-pro-4-contributor": {
